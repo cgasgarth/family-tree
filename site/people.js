@@ -6,8 +6,8 @@ const PEOPLE = {
   given: "Connor",
   last: "Gasgarth",
   story: [
-    "This chart holds 72 of your ancestors, across nine generations counting you. Among them are a mill girl who was spinning cotton at ten, a man whose doughnut machine stopped traffic, soldiers from both sides of the Civil War, and several preachers.",
-    "Your mother’s Houston and Rich lines and your father’s Overman line are the best documented. The Gasgarth line still stops at one missing link: the father of Donald Sr. is likely, but not confirmed."
+    "This chart holds 80 of your ancestors, across nine generations counting you. One of them put a doughnut machine in his shop window and drew such crowds that the police ordered him to stop. Another worked in a Rhode Island iron foundry and was later found drowned in New York’s East River. There is also a mill girl who was spinning cotton at ten, and there are soldiers from both sides of the Civil War.",
+    "Your mother’s Houston and Rich lines and your father’s Overman line are the best documented, while the Gasgarth line is still broken at one link, because the father of Donald Sr. is likely but not confirmed."
   ]
 },
 2: {
@@ -30,7 +30,7 @@ const PEOPLE = {
   last: "Gasgarth Sr.",
   conf: "high",
   story: [
-    "Founder of Gasgarth Ford in Port Charlotte, Florida. The family thinks he came from Ontario, Canada."
+    "Donald Sr. founded Gasgarth Ford, a car dealership in Port Charlotte, Florida. The family’s account is that he came from Ontario, Canada."
   ],
   next: "His long-form birth certificate may name both parents.",
   src: [
@@ -59,12 +59,12 @@ const PEOPLE = {
   face: "A6-1",
   conf: "high",
   story: [
-    "Richard, known as Dick, was born in Brooklyn, New York. He served in the Marine Corps and later settled in Marietta, Georgia.",
-    "They share a grave site in Georgia National Cemetery."
+    "Richard, known as Dick, served in the Marine Corps. He was born in Brooklyn, New York, and later settled in Marietta, Georgia.",
+    "He and his wife, Joyce, share a grave site in Georgia National Cemetery."
   ],
   events: [
-    ["1936","Born October 29 in Brooklyn, New York."],
-    ["2017","Died August 3 in Marietta, Georgia. Buried in Georgia National Cemetery."]
+    ["1936","He was born in Brooklyn, New York, on October 29."],
+    ["2017","He died in Marietta, Georgia, on August 3 and was buried in Georgia National Cemetery."]
   ],
   next: "His parents are likely but rest on grave pages and an index. A birth record would confirm them.",
   photos: [
@@ -85,13 +85,13 @@ const PEOPLE = {
   face: "A7-1",
   conf: "high",
   story: [
-    "Joyce grew up in Cobb County as one of five children. In 1950, when she was 10, her father was a car mechanic and her mother kept house. She was the second oldest at home.",
-    "She married Richard Datz, a Marine Corps veteran. They share a grave site in Georgia National Cemetery."
+    "Joyce grew up in Cobb County, one of five children. In 1950, when she was 10, her father worked as a car mechanic and her mother kept house. Joyce was the second oldest child at home.",
+    "She married Richard Datz, who had served in the Marine Corps. They share a grave site in Georgia National Cemetery."
   ],
   events: [
     ["1939","Born May 9 in Georgia."],
-    ["1950","Aged 10, living in Cobb County with her parents, Leo and Mary, a brother and three sisters."],
-    ["2012","Died December 1 in Marietta. Buried with Richard in Georgia National Cemetery."]
+    ["1950","Lived in Cobb County at age 10 with her parents, Leo and Mary, a brother and three sisters."],
+    ["2012","Died December 1 in Marietta and was buried with Richard in Georgia National Cemetery."]
   ],
   photos: [
     ["A7-1","Joyce Houston Datz"],
@@ -110,32 +110,44 @@ const PEOPLE = {
   line: "gasgarth",
   given: "Donald",
   last: "Gasgarth",
-  full: "Donald Gasgarth (probably Donald John)",
+  full: "Donald John Gasgarth",
+  years: "1917–1994",
   open: true,
   conf: "medium",
   story: [
-    "Bette divorced a Donald Gasgarth in Broward County, Florida, in 1958. He is probably Donald John Gasgarth, who was born in Boston in 1917 and died there in 1994. That man’s father was an English-born fireman in Waltham, Massachusetts, and his mother came from Ireland.",
-    "A Donald Gasgarth worked in the Toronto flower trade in the 1940s, rising from clerk to secretary-treasurer of Concord Floral. The surname is very rare, so he may be the same man. No record yet names him as Donald Sr.’s father."
+    "Donald sold flowers for a living, and later worked in Boston’s hotels and kitchens. He was born in Boston and taken to Canada as a child. He grew up at his widowed mother’s house at 115½ Mutual Street in Toronto.",
+    "He started as a clerk at Concord Floral, a flower company, and was its secretary-treasurer by 1943. The 1944 and 1945 city directories mark him “act ser”, which we read as active military service. Which force he served in is not known. He then worked as a salesman for a wholesale florist until about 1951, and after that he is gone from Toronto.",
+    "In August 1958 he and Betty Gasgarth were divorced in Broward County, Florida. Only an index of that divorce has been seen. At the start of 1959 he was living in Illinois. By 1960 he was back in Boston, where he worked in hotels and as a cook until he retired. He died there in April 1994. He was buried about ten weeks later, in a lot belonging to the Society of St Vincent de Paul, a Catholic charity.",
+    "We are confident that the Toronto, Florida and Boston records are all the same man. That he was Donald Sr.’s father is less certain: it is likely, but no record we have read names a son."
   ],
   events: [
-    ["1917","Donald John Gasgarth born March 3 in Boston."],
-    ["1920","Aged 2, living in Waltham, Massachusetts, if this is Donald John."],
-    ["1940","A Donald Gasgarth is a clerk at Concord Floral in Toronto."],
-    ["1943","He is secretary-treasurer of the same company."],
-    ["1951","He is a salesman, rooming in Toronto."],
-    ["1958","Donald and Betty Gasgarth divorce in Broward County, Florida."],
-    ["1994","Donald John Gasgarth dies April 15. Last residence Boston."]
+    ["1917","Born March 3 in Boston."],
+    ["1920","Aged 2, living in Waltham, Massachusetts, with his parents and two half-brothers."],
+    ["1938","A clerk at Concord Floral in Toronto, living at his mother’s house on Mutual Street."],
+    ["1943","Secretary-treasurer of Concord Floral."],
+    ["1944","Marked in the Toronto directory as on active service, and again in 1945."],
+    ["1949","A salesman for Central Wholesale Florists in Toronto."],
+    ["1951","Rooming at 78 Petman in Toronto."],
+    ["1958","Divorced from Betty Gasgarth in Broward County, Florida, in August."],
+    ["1959","Living in Illinois on January 1."],
+    ["1960","A hotel worker living on Dartmouth Street in Boston."],
+    ["1964","A cook in Boston."],
+    ["1974","Retired, living on Norway Street in Boston."],
+    ["1994","Died in April. One record says April 15 and his grave memorial says April 7."],
+    ["1994","Buried June 21 at St Joseph Cemetery, West Roxbury."]
   ],
-  next: "The 1958 Broward divorce file, or an Ontario marriage record about 1940-45, would confirm him and give Bette’s birth name.",
+  next: "A birth notice, obituary or probate file naming his son would settle the last link.",
+  photos: [
+    ["A8-1938","Toronto directory, 1938: Donald, a Concord Floral clerk, and his widowed mother Mary at the same address and telephone","doc"]
+  ],
   leads: [
-    {"conf":"low","chain":["May Gasgarth (widow of Wm T)","Donald Gasgarth, Toronto florist"],"note":"Verified on directory images: May is a widow in 1928; Donald is a Concord Floral clerk in 1940, secretary-treasurer in 1943 (h C10, 56 Maitland), a salesman rooming at 78 Petman in 1951; Betty alone at 34-414 Jarvis in 1953-54. Nothing links them to Donald Sr.","src":[["Toronto directory, 1943","https://archive.org/details/torontocitydirectory1943"],["Toronto directory, 1953","https://archive.org/details/torontocitydirectory1953"]]},
-    {"conf":"low","chain":["William R Gasgarth + Mary, Waltham 1921","May Gasgarth, Toronto widow 1928"],"note":"The Waltham annual listing (image read) puts William R (45, foreman) and Mary (29) at 85 Pond Street. The 1920 census image shows William and Clement Douglas as Mae’s stepsons - her sons by an earlier marriage - so the Ancestry stub that makes them William’s sons is wrong.","src":[["Waltham listing, 1921","https://archive.org/details/walthamannuallis1921walt/page/n36"]]},
-    {"conf":"low","chain":["William Rood Gasgarth + Mae Lawler","Donald John Gasgarth (1917–1994)"],"note":"A Boston-born Gasgarth whose parents’ names match the Toronto couple. He is buried at St Joseph Cemetery, West Roxbury. This is a guess, not a link.","src":[["Find a Grave","https://www.findagrave.com/memorial/241297138/donald-gasgarth"]]},
-    {"conf":"low","chain":["Jane Gasgarth (widow) + John Blackler","William Rood Blackler (b. 1876 Southampton)","William Rood Gasgarth"],"note":"FreeBMD shows Peter Gasgarth died in 1873, and Jane Gasgarth married in West Derby in 1875 on the same page as John Blackler. A Royal Navy record for William Rood Blackler (birth day 29 March) corroborates it. If it holds, the Gasgarth line is a surname descent only. The GRO birth certificate would decide.","src":[["TNA record","https://discovery.nationalarchives.gov.uk/details/r/D7086557"]]}
+    {"conf":"medium","chain":["Donald John Gasgarth (1917–1994)","Donald Gasgarth Sr."],"note":"Everything fits: the rare surname, Betty Gasgarth alone in his Toronto flat in 1953 and in Fort Lauderdale in 1958, the Broward divorce that August, and the family account of an Ontario father. No record read names a son.","src":[["Fort Lauderdale phone book, 1958","https://www.loc.gov/item/usteledirec06910/"],["Toronto directory, 1953","https://archive.org/details/torontocitydirectory1953"]]}
   ],
   src: [
-    ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
-    ["Toronto directory, 1943","https://archive.org/details/torontocitydirectory1943"]
+    ["Toronto directory, 1938","https://archive.org/details/torontocitydirectory1938"],
+    ["Toronto directory, 1944","https://archive.org/details/torontocitydirectory1944"],
+    ["Boston residents, 1960","https://archive.org/details/listofresidents604bost"],
+    ["Find a Grave","https://www.findagrave.com/memorial/241297138/donald-gasgarth"]
   ]
 },
 9: {
@@ -146,15 +158,15 @@ const PEOPLE = {
   years: "1920–2010",
   conf: "medium",
   story: [
-    "Bette was married twice. Her marriage to Donald Gasgarth ended in 1958 in Broward County, Florida. In 1971 she married William H. Buckley, and they were together for 35 years.",
-    "She died in Punta Gorda, Florida, at 89. Her surname at birth is not known, so a whole branch of the family is still missing."
+    "We do not know the name Bette was born with. Because of that, a whole branch of the family is still missing.",
+    "She was married twice. Her marriage to Donald Gasgarth ended in divorce in Broward County, Florida, in 1958. The divorce index calls his wife Betty. In 1971 she married William H. Buckley in the same county, and his obituary says they were together for 35 years."
   ],
   events: [
-    ["1920","Born August 23."],
-    ["1958","Divorced Donald Gasgarth in Broward County, Florida."],
-    ["1971","Married William H. Buckley in Broward County on May 29."],
-    ["2006","William died. His obituary says they were married 35 years."],
-    ["2010","Died March 25 in Punta Gorda, Florida."]
+    ["1920","She was born on August 23."],
+    ["1958","She and Donald Gasgarth were divorced in Broward County, Florida."],
+    ["1971","She married William H. Buckley in Broward County on May 29."],
+    ["2006","William died."],
+    ["2010","She died in Punta Gorda, Florida, on March 25."]
   ],
   next: "An Ontario marriage record about 1940-45, or her sons’ birth registrations, would give her birth name.",
   leads: [
@@ -172,18 +184,19 @@ const PEOPLE = {
   years: "1913–1998",
   conf: "high",
   story: [
-    "Earl was the youngest son of an Indianapolis streetcar man. In 1939 he was driving a bus for the same transit company, Indianapolis Railways, and living with his parents. That April he married Addellyce Austin.",
-    "He held a science degree and became a teacher. The city directories place him at Beech Grove High School in 1949 and Lawrence Central High School in 1956. He died in Florida and is buried beside Addellyce in Avon Park."
+    "Before he was a teacher, Earl drove a bus. In 1939 he worked for Indianapolis Railways, the company where his father ran streetcars, and he was living with his parents.",
+    "A Peterborough, Ontario, newspaper placed him at the Austin family’s summer cottage in 1938. He married Addellyce Austin in Indianapolis the next April, on Easter Monday, and his brother stood up with him.",
+    "The wedding notice says he held a science degree. The city directories show him teaching at Beech Grove High School in 1949 and at Lawrence Central High School in 1956. He died in Florida and is buried beside Addellyce in Avon Park."
   ],
   events: [
     ["1913","Born June 18 in Scottsburg, Indiana."],
     ["1934","Listed as a student in Indianapolis."],
-    ["1939","Married Addellyce Austin in Indianapolis on April 10, Easter Monday. The notice gives him a B.Sc. degree. His brother stood up with him."],
-    ["1939","Bus operator for Indianapolis Railways."],
-    ["1940","Living in Thorntown, Indiana. His draft card names Addellyce."],
-    ["1949","Teaching at Beech Grove High School."],
-    ["1956","Teaching at Lawrence Central High School."],
-    ["1998","Died in Highlands County, Florida. Buried in Avon Park."]
+    ["1939","Worked as a bus operator for Indianapolis Railways."],
+    ["1939","Married Addellyce Austin in Indianapolis on April 10."],
+    ["1940","Lived in Thorntown, Indiana, where his draft card named Addellyce."],
+    ["1949","Taught at Beech Grove High School."],
+    ["1956","Taught at Lawrence Central High School."],
+    ["1998","Died in Highlands County, Florida, and was buried in Avon Park."]
   ],
   next: "Berle’s birth record or the 1950 census would confirm that he is Berle’s father.",
   photos: [
@@ -204,17 +217,17 @@ const PEOPLE = {
   years: "1916–2004",
   conf: "high",
   story: [
-    "Addellyce was called Bessie. She was born in Brooklyn while her father was working in New York. By 1923 she was a schoolgirl in Peterborough, Ontario, where he ran a doughnut shop and tea room. She later went to school in Indianapolis and came home for the summers.",
-    "In 1938 Earl Overman joined the family at their summer cottage. They married in Indianapolis the next spring. The bride wore dawn-blue crepe with gardenias and white iris. The “Mrs. Austin” named in the wedding notice was Bertha, who was probably her stepmother."
+    "Addellyce was called Bessie. As a girl she moved between two places. In 1923 she was a pupil in Peterborough, Ontario, where her father ran a doughnut shop and tea room. She later went to school in Indianapolis and came home for the summers.",
+    "In 1938 Earl Overman joined the family at their summer cottage. Bessie and Earl married in Indianapolis the next spring. The bride wore dawn-blue crepe with gardenias and white iris. The “Mrs. Austin” named in the wedding notice was Bertha, who was probably her stepmother."
   ],
   events: [
-    ["1916","Born in October in Brooklyn, New York."],
-    ["1923","A pupil at school in Peterborough, Ontario."],
-    ["1927","At school in Indianapolis, home in Peterborough for the summer."],
-    ["1937","Listed as a student in the Indianapolis directory."],
-    ["1938","Spent the summer at the family cottage with Earl Overman."],
-    ["1939","Married Earl on April 10 in a dawn-blue crepe dress, with gardenias and white iris."],
-    ["2004","Died in July in Ocala, Florida."]
+    ["1916","She was born in Brooklyn, New York, in October."],
+    ["1923","She was a pupil at school in Peterborough, Ontario."],
+    ["1927","She was at school in Indianapolis and home in Peterborough for the summer."],
+    ["1937","She was listed as a student in the Indianapolis directory."],
+    ["1938","She spent the summer at the family cottage, where Earl Overman joined them."],
+    ["1939","She married Earl in Indianapolis on April 10."],
+    ["2004","She died in Ocala, Florida, in July."]
   ],
   next: "Her 1916 Brooklyn birth certificate would document her parents.",
   photos: [
@@ -234,13 +247,13 @@ const PEOPLE = {
   years: "1910–1985",
   conf: "medium",
   story: [
-    "Vladimir was born in New York and died in Brooklyn. In the early 1960s the telephone book listed him in Greenpoint, a Brooklyn neighborhood. His full name was Vladimir William Melko Datz.",
-    "He shares a gravestone with George and Julia Basalyga. How they were related is not known."
+    "In the early 1960s the telephone book listed Vladimir in Greenpoint, a neighborhood in Brooklyn. His full name was Vladimir William Melko Datz. He was born in New York and died in Brooklyn.",
+    "He shares a gravestone with George and Julia Basalyga. We do not know how they were related."
   ],
   events: [
-    ["1910","Born April 4 in New York."],
-    ["1962","Listed in the Brooklyn telephone book about this year."],
-    ["1985","Died January 11 in Brooklyn. Buried in Mount Olivet Cemetery, Maspeth, under a stone shared with George and Julia Basalyga."]
+    ["1910","He was born in New York on April 4."],
+    ["1962","He was listed in the Brooklyn telephone book about this year."],
+    ["1985","He died in Brooklyn on January 11 and was buried in Mount Olivet Cemetery, Maspeth."]
   ],
   next: "His birth certificate or Social Security application should name his parents. Julia Basalyga may be his mother, but that is only a guess.",
   src: [
@@ -255,14 +268,14 @@ const PEOPLE = {
   years: "1916–1997",
   conf: "high",
   story: [
-    "Mary grew up in a Polish-speaking home in the mill town of Central Falls, Rhode Island. In 1920 she was three, the second youngest of five children. Her father worked in an iron foundry and her mother was a weaver.",
-    "She was 19 when her father drowned in New York. She later married Vincent Giglio and is buried in Pawtucket, in the same cemetery as her parents."
+    "Mary grew up in a Polish-speaking home in the mill town of Central Falls, Rhode Island. Her father worked in an iron foundry and her mother was a weaver. In 1920 Mary was three, the second youngest of five children.",
+    "She was 19 when her father drowned in New York. She later married Vincent Giglio. She is buried in Pawtucket, in the same cemetery as her parents."
   ],
   events: [
-    ["1916","Born January 5 in Rhode Island, probably in Central Falls."],
-    ["1920","Aged 3, living in Central Falls with her parents, three sisters and a brother."],
-    ["1935","Her father drowned in New York when she was 19."],
-    ["1997","Died June 23. Buried in Notre Dame Cemetery, Pawtucket."]
+    ["1916","She was born in Rhode Island on January 5, probably in Central Falls."],
+    ["1920","She was living in Central Falls with her parents, three sisters and a brother."],
+    ["1935","Her father drowned in New York."],
+    ["1997","She died on June 23 and was buried in Notre Dame Cemetery, Pawtucket."]
   ],
   next: "Her 1916 Rhode Island birth record.",
   photos: [
@@ -281,19 +294,20 @@ const PEOPLE = {
   years: "1895–1975",
   conf: "high",
   story: [
-    "Leo grew up in Coweta County, where his father oversaw road work. His father died when he was 14. The 1930 census marks him as a First World War veteran.",
-    "By 1930 he owned a car repair shop in Cobb County. His mother lived with him, and his wife’s brother worked as a mechanic. His first wife, Jimmie Susie Crain, died in January 1934. He married Mary the next year and they raised five children. At 54 he was still working as a mechanic."
+    "Leo worked on cars. By 1930 he owned an auto repair shop in Cobb County, and at 54 he was still working as a mechanic, 44 hours a week. In 1930 his widowed mother lived with him, and his wife’s brother worked as a mechanic.",
+    "He grew up in Coweta County, where his father oversaw road work. His father died when Leo was 14. The 1930 census taker marked Leo as a veteran of the First World War.",
+    "His first wife, Jimmie Susie Crain, died in January 1934. The next year he married Mary, who was then Mrs. Mary Davis, and they raised five children."
   ],
   events: [
-    ["1895","Born February 26 in Georgia. The 1900 census also says February 1895."],
-    ["1900","Aged 5, living in Coweta County with Rigdon and Jennie."],
+    ["1895","Born February 26 in Georgia, and the 1900 census also says February 1895."],
+    ["1900","Lived in Coweta County at age 5 with his parents, Rigdon and Jennie."],
     ["1909","His father died."],
     ["1923","Married Jimmie Susie Crain in Heard County on December 9."],
-    ["1930","Owns an auto repair shop in Cobb County. His mother lives with him and his wife’s brother works as a mechanic. The census marks him as a World War veteran."],
+    ["1930","Owned an auto repair shop in Cobb County, with his mother living in his home."],
     ["1934","Jimmie died on January 25, aged 36."],
-    ["1935","Married Mary, then Mrs. Mary Davis, on October 7."],
-    ["1950","Auto mechanic, 54, working 44 hours a week."],
-    ["1975","Died March 17 in DeKalb County. Buried in Kennesaw Memorial Park."]
+    ["1935","Married Mrs. Mary Davis on October 7."],
+    ["1950","Worked as an auto mechanic at age 54."],
+    ["1975","Died March 17 in DeKalb County and was buried in Kennesaw Memorial Park."]
   ],
   next: "His military service record would confirm what he did in the First World War.",
   photos: [
@@ -317,15 +331,16 @@ const PEOPLE = {
   years: "1911–1987",
   conf: "high",
   story: [
-    "Mary grew up in a working family in Cobb County. By 18 she was running a machine in a knitting mill while her father worked at a marble mill nearby. She married Harvey Davis that summer. What became of him is not known.",
-    "In 1935 she married Leo Houston, a widowed garage owner from the same small town. In 1950 they had five children at home. When her mother died in 1976, Mary was the one who gave the family details for the death certificate."
+    "At 18, Mary was running a machine in a knitting mill in Cobb County. Her father was a laborer at a marble mill. A Mary Rich married Harvey Davis that July, and this appears to be her. What became of him is not known.",
+    "In 1935, as Mrs. Mary Davis, she married Leo Houston, a widowed garage owner from the same small town. By 1950 they had five children at home.",
+    "When her mother died in 1976, it was Mary who gave the family details for the death certificate."
   ],
   events: [
     ["1911","Born September 27 in Georgia."],
-    ["1930","A Mary E. Rich, 18, runs a machine in a knitting mill in Cobb County and lives with Andrew and Betsy Rich."],
+    ["1930","A Mary E. Rich, 18, was running a machine in a knitting mill in Cobb County and living with Andrew and Betsy Rich."],
     ["1930","A Mary Rich married Harvey Davis on July 26."],
     ["1935","Married Leo Houston on October 7 as Mrs. Mary Davis."],
-    ["1950","Raising five children in Cobb County. She had finished ninth grade."],
+    ["1950","Was raising five children in Cobb County. She had finished ninth grade."],
     ["1976","Gave the details for her mother’s death certificate."],
     ["1987","Died June 22 in Fulton County. Buried with Leo in Kennesaw Memorial Park."]
   ],
@@ -342,22 +357,90 @@ const PEOPLE = {
     ["Find a Grave","https://www.findagrave.com/memorial/80259618"]
   ]
 },
+16: {
+  key: "william-rood-gasgarth",
+  line: "gasgarth",
+  given: "William Rood",
+  last: "Gasgarth",
+  years: "1876–1927",
+  conf: "high",
+  story: [
+    "William was registered at birth as William Rood Blackler. He lived most of his life as William Gasgarth. Gasgarth was the name of his mother’s second husband, who had died three years before William was born.",
+    "He was born at Southampton in 1876 and grew up in hotels his mother kept in Guernsey. He appears to have served in the Royal Navy under his birth name. The Navy entry gives Liverpool and 1877, not Southampton and 1876, but the names, day and month match.",
+    "He went to the United States in 1910 and was Gasgarth again. He sold goods as a traveller, then worked as a fireman in Boston and in the Waltham fire department. In 1920 he lived in Waltham with his wife Mae, two stepsons and his son Donald.",
+    "By 1925 he was in Toronto, working as an engineer for Canada Life. He seems to have died there in 1927, aged about 51. An index lists a “William Read Gargarth”, which looks like a misreading of Rood Gasgarth. The death record itself has not been seen."
+  ],
+  events: [
+    ["1876","Born March 29 and registered at Southampton as William Rood Blackler."],
+    ["1881","A boy of 5 named William Gasgarth, at the York Hotel in Guernsey."],
+    ["1891","At 15, a scholar living at the Albion Hotel in Guernsey."],
+    ["1904","Apparently joined the Royal Navy as William Rood Blackler."],
+    ["1910","Immigrated to the United States."],
+    ["1915","A commercial traveller in Springfield, Massachusetts, who later moved to Boston."],
+    ["1916","By now a fireman in Boston."],
+    ["1920","A fireman in the Waltham fire department, living with Mae and three boys."],
+    ["1925","An engineer for Canada Life in Toronto."],
+    ["1927","Probably died in York, Ontario."]
+  ],
+  next: "The 1927 Ontario death registration, and the 1876 birth certificate that should name his father.",
+  photos: [
+    ["A16-1920","1920 census, Waltham: William, Mae, the two Douglas stepsons and Donald","strip"]
+  ],
+  src: [
+    ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
+    ["Waltham listing, 1921","https://archive.org/details/walthamannuallis1921walt/page/n36"],
+    ["Royal Navy record","https://discovery.nationalarchives.gov.uk/details/r/D7086557"]
+  ]
+},
+17: {
+  key: "mae-lawler",
+  line: "gasgarth",
+  given: "Mae Theresa",
+  last: "Lawler",
+  years: "about 1891–1939",
+  conf: "high",
+  story: [
+    "Mae was born in Ireland and came to America in 1908. An index shows that she married Clement R. Douglas in Windham County, Vermont. Her son Clement was born in Brattleboro in 1912. She later married William Gasgarth.",
+    "By 1920 Mae and William were living at 85 Pond Street in Waltham, Massachusetts. With them were her sons William and Clement Douglas, aged 8 and 7 and born in Vermont, and young Donald Gasgarth, born in Massachusetts. A Waltham list from 1921 calls her Mary and gives her age as 29. That year she also ran a bakery at 89 Moody Street.",
+    "She appears in Toronto after that. From 1928 the city directories call her William’s widow. She kept the house at 115½ Mutual Street for more than ten years. She appears to have taken lodgers, since people with many other surnames shared her telephone.",
+    "She died in 1939 in York, Ontario. An index lists her both as Molly Gasgarth and as Molly Lawlor. The marriage and death records themselves have not been seen."
+  ],
+  events: [
+    ["1908","Arrived in the United States from Ireland."],
+    ["1912","Her son Clement Douglas born August 9 in Brattleboro, Vermont."],
+    ["1917","Her son Donald born in Massachusetts."],
+    ["1920","Aged 28, living at 85 Pond Street, Waltham, with her husband and three boys."],
+    ["1921","Listed in Waltham as Mary, aged 29, and as manager of a bakery on Moody Street."],
+    ["1928","Named in Toronto as William’s widow, living on Mutual Street."],
+    ["1939","Died in York, Ontario, according to an index."]
+  ],
+  next: "Her Vermont marriage record and her Irish birthplace.",
+  photos: [
+    ["A16-1920","1920 census, Waltham: Mae on the second line, born Ireland, arrived 1908","strip"],
+    ["A8-1938","Toronto directory, 1938: “Mary (wid Wm)” at 115½ Mutual Street, with her son Donald","doc"]
+  ],
+  src: [
+    ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
+    ["Toronto directory, 1938","https://archive.org/details/torontocitydirectory1938"]
+  ]
+},
 20: {
   given: "Charles H.",
   last: "Overman",
   years: "1877–1967",
   conf: "high",
   story: [
-    "Charles spent about twenty years on the Indianapolis streetcars. The directories first call him a conductor and later a car operator. He was still working in 1945, when he was about 67.",
-    "He and Leota raised ten children: Edna, Blanche, Freda, Delma, Noel, Thomas, Bernice, James, Earl and Daisy. What he did before the 1920s is not known."
+    "Charles spent about twenty years on the Indianapolis streetcars. The city directories first call him a conductor and later a car operator. He was still at work in 1945, when he was about 67.",
+    "He and Leota raised ten children: Edna, Blanche, Freda, Delma, Noel, Thomas, Bernice, James, Earl and Daisy. In 1930 Bernice was living with them and working as a glove maker. In 1939 Earl was still at home and driving a bus for the same company as his father.",
+    "What Charles did before the 1920s is not known."
   ],
   events: [
     ["1877","Born in Scottsburg, Indiana."],
     ["1899","Married Leota Mount on March 1."],
-    ["1928","Streetcar conductor in Indianapolis."],
-    ["1936","Listed as a car operator."],
-    ["1939","Living in Indianapolis when his youngest son, Earl, married."],
-    ["1945","Still an operator for Indianapolis Railways."],
+    ["1928","Worked as a streetcar conductor in Indianapolis."],
+    ["1936","Was listed as a car operator."],
+    ["1939","Was living in Indianapolis when his youngest son, Earl, married."],
+    ["1945","Still worked as an operator for Indianapolis Railways."],
     ["1967","Died in Indianapolis."]
   ],
   next: "The 1900 and 1910 census, to show his earlier work in Scott County.",
@@ -373,14 +456,14 @@ const PEOPLE = {
   years: "1879–1950",
   conf: "high",
   story: [
-    "Leota was a one-year-old on her parents’ farm in Finley Township when the census taker called in 1880. He spelled her name “Leotie”.",
-    "She married Charles Overman at 20 and raised ten children. By the late 1920s the family was in Indianapolis, where Charles worked on the streetcars."
+    "Leota was one year old and living on her parents’ farm in Finley Township when the census taker called in 1880. He wrote her name as “Leotie”.",
+    "She married Charles Overman when she was about 20, and they raised ten children. By the late 1920s the family was in Indianapolis, where Charles worked on the streetcars."
   ],
   events: [
     ["1879","Born in Scott County, Indiana."],
-    ["1880","Aged 1, on the farm with her parents and her sister Olive, 2."],
+    ["1880","Lived on the farm, aged 1, with her parents and her sister Olive, 2."],
     ["1899","Married Charles Overman on March 1."],
-    ["1930","Living in Indianapolis with Charles."],
+    ["1930","Lived in Indianapolis with Charles."],
     ["1950","Died in Indianapolis."]
   ],
   photos: [
@@ -396,17 +479,19 @@ const PEOPLE = {
   last: "Austin",
   conf: "medium",
   story: [
-    "Edward knew how to draw a crowd. In August 1922 he opened a doughnut shop in Peterborough, Ontario, with the machine working in the window. So many people stopped to watch that the police ordered him to shut it down. He told the newspaper he had put on displays like that as New York manager of the Beechnut Packing Company, and that his lawyers now had the matter.",
-    "The Downyflake grew into a tea room, then banquet rooms, and by 1929 it was Austin’s Dining Rooms, where local clubs held their dances. One winter he called off his weekly dance to make way for a relief benefit. By the late 1930s the restaurant was behind him and he was working at Outboard Marine."
+    "Edward knew how to draw a crowd. In August 1922 he had just opened a doughnut shop on George Street in Peterborough, Ontario, with the doughnut machine working in the window. So many people stopped to watch that they blocked the pavement, and the police ordered him to shut the display down.",
+    "He told the newspaper that he had put on window displays like that in New York, as New York manager of the Beechnut Packing Company. He also said that his lawyers now had the matter.",
+    "His Downyflake shop grew into a tea room and then banquet rooms. By 1929 it was called Austin’s Dining Rooms, and local clubs held their dances there. One winter he called off his weekly dance to make way for a relief benefit. By the late 1930s the restaurant was behind him and he was working at Outboard Marine."
   ],
   events: [
     ["1916","His daughter Addellyce was born in Brooklyn."],
-    ["1922","Opened the Downyflake doughnut shop in Peterborough. Police stopped his window display because of the crowds."],
-    ["1927","Opened new banquet and dining rooms in April."],
-    ["1929","Renamed the business Austin’s Dining Rooms."],
-    ["1930","Called to Indianapolis by the death of his mother."],
-    ["1939","His daughter married in Indianapolis. He was working at Outboard Marine about this time."],
-    ["1946","Last listed in the Peterborough directory."]
+    ["1922","He opened the Downyflake doughnut shop in Peterborough, and police stopped his window display because of the crowds."],
+    ["1927","He opened new banquet and dining rooms in April."],
+    ["1929","He renamed the business Austin’s Dining Rooms."],
+    ["1930","The death of his mother called him to Indianapolis."],
+    ["1939","His daughter married in Indianapolis."],
+    ["1939","He was working at Outboard Marine about this time."],
+    ["1946","He was last listed in the Peterborough directory."]
   ],
   next: "A 1900 or 1910 census that shows his parents and birthplace.",
   leads: [
@@ -424,8 +509,8 @@ const PEOPLE = {
   last: "Gouy",
   conf: "medium",
   story: [
-    "Only her name is known. It comes from her daughter’s Social Security entry.",
-    "She was probably gone from Edward’s life by the 1920s. The Mrs. Austin who lived with him in Peterborough was Bertha Telford, a former New York nurse who had served in France in the First World War. Whether Addellyce died or the couple parted is not known."
+    "Almost nothing about Addellyce has survived. We have her name, from her daughter’s Social Security entry, and we know that her daughter was born in Brooklyn.",
+    "She was probably gone from Edward’s life by the 1920s. The Mrs. Austin who lived with him in Peterborough was Bertha Telford, a former New York nurse who had served in France in the First World War. We do not know whether Addellyce died or the couple parted."
   ],
   events: [
     ["1916","Her daughter Addellyce was born in Brooklyn in October."]
@@ -442,14 +527,16 @@ const PEOPLE = {
   years: "1886–1935",
   conf: "high",
   story: [
-    "Felix was a Polish speaker from the Vilnius area, which was then part of the Russian Empire. He came to America in 1907. In 1920 he was working in an iron foundry in Central Falls, Rhode Island, and renting a home for his wife, five children and a boarder from the same part of the world.",
+    "Felix worked in an iron foundry in Central Falls, Rhode Island. In 1920 he rented a home on Cross Street for his wife, Karolina, their five children and a boarder from the same part of the world. Karolina worked as a weaver in a mill. The census taker wrote that Felix could write but not read, and that he did not speak English.",
+    "He was a Polish speaker from the Vilnius area, which was then part of the Russian Empire. He came to America in 1907.",
     "In January 1935 he was found drowned in the East River in Manhattan, far from his home in Pawtucket. The medical examiner could not say how it happened. His last job was listed as kitchen man. He was brought back to Pawtucket for burial."
   ],
   events: [
-    ["1886","Born September 26 in Vilna, by an index."],
-    ["1907","Came to the United States, by the 1920 census."],
-    ["1920","Working in an iron foundry in Central Falls, Rhode Island."],
-    ["1935","Died about January 8, drowned in the East River at 22nd Street, Manhattan. Buried in Notre Dame Cemetery, Pawtucket."]
+    ["1886","He was born in Vilna on September 26, according to an index."],
+    ["1907","He came to the United States, according to the 1920 census."],
+    ["1920","He was working in an iron foundry in Central Falls, Rhode Island."],
+    ["1935","He drowned in the East River at 22nd Street, Manhattan, and died about January 8."],
+    ["1935","He was buried in Notre Dame Cemetery, Pawtucket."]
   ],
   next: "His Rhode Island naturalization papers should give his birthplace in full.",
   photos: [
@@ -468,16 +555,17 @@ const PEOPLE = {
   years: "about 1887–1976",
   conf: "high",
   story: [
-    "Karolina was born in Galicia, a Polish region then ruled by Austria. She came to America in 1906. In 1920 she was a weaver in a mill while raising five children, the youngest six months old.",
-    "She was widowed in 1935 and lived until 1976. Two newspaper obituaries, as quoted on grave pages, give her maiden name as Herhel or Herchel. One index says Wojcik, which has less support."
+    "In 1920 Karolina was weaving in a mill while raising five children, the youngest six months old. The family lived in Central Falls, Rhode Island. The census taker wrote that she could read and write but did not speak English.",
+    "She was born in Galicia, a Polish region then ruled by Austria, and came to America in 1906. She was widowed in 1935 and lived until 1976.",
+    "Two newspaper obituaries, as quoted on grave pages, give her maiden name as Herhel or Herchel. One index says Wojcik, which has less support."
   ],
   events: [
-    ["1887","Born about this year in Galicia. The 1920 census suggests about 1890."],
-    ["1906","Came to the United States."],
+    ["1887","She was born in Galicia about this year, though the 1920 census suggests about 1890."],
+    ["1906","She came to the United States."],
     ["1916","Her daughter Mary was born in Rhode Island."],
-    ["1920","Weaving in a mill in Central Falls, Rhode Island, with five children at home."],
-    ["1935","Widowed."],
-    ["1976","Died. Buried in Notre Dame Cemetery, Pawtucket."]
+    ["1920","She was weaving in a mill in Central Falls, Rhode Island, with five children at home."],
+    ["1935","She was widowed."],
+    ["1976","She died and was buried in Notre Dame Cemetery, Pawtucket."]
   ],
   next: "Mary’s birth record, to settle her maiden name.",
   photos: [
@@ -494,17 +582,18 @@ const PEOPLE = {
   years: "1859–1909",
   conf: "high",
   story: [
-    "Rigdon grew up on a farm in Coweta County, next door to his grandfather Appleton Melson. At 12 he was in school. By 22 he had a wife of 18 and a baby girl.",
-    "In 1900 he was a road overseer, renting a house for Jennie and four children. He died in December 1909. The local correspondent for the Newnan paper called it a sad death and sent the family the neighborhood’s sympathy."
+    "Rigdon grew up on his parents’ farm in Coweta County, next door to his grandfather Appleton Melson. At 12 he was going to school. By 22 he had a household of his own, with a wife of 18 and a baby girl.",
+    "In 1900 he was a road overseer. He rented a house for Jennie and their four children.",
+    "He died in December 1909. A local correspondent for the Newnan paper called it a sad death and sent the family the neighborhood’s sympathy."
   ],
   events: [
-    ["1859","Born August 31, by his gravestone. Census ages suggest a year or two earlier."],
-    ["1870","Aged 12, at school, living with Leonidas and Penelope."],
+    ["1859","Born August 31, by his gravestone, though census ages suggest a year or two earlier."],
+    ["1870","Attended school at age 12 while living with Leonidas and Penelope."],
     ["1879","Married Jennie about this year."],
-    ["1880","Aged 22, with Jennie and a seven-month-old daughter."],
+    ["1880","Lived at age 22 with Jennie and their seven-month-old daughter."],
     ["1895","His son Leo was born."],
-    ["1900","Road overseer in Coweta County."],
-    ["1909","Died December 2. Buried in Corinth Cemetery, Heard County."]
+    ["1900","Worked as a road overseer in Coweta County."],
+    ["1909","Died December 2 and was buried in Corinth Cemetery, Heard County."]
   ],
   next: "His full obituary, and the 1880 census page itself.",
   photos: [
@@ -528,18 +617,18 @@ const PEOPLE = {
   years: "1862–1934",
   conf: "high",
   story: [
-    "Jennie was the youngest of seven children at home in 1870, when she was 8 and going to school. Her father kept a general store. She was married and a mother by 18.",
-    "She had six children, but only four were living in 1900. After Rigdon died she moved in with her son Leo, and was still with him in Cobb County at 68."
+    "Jennie grew up in a full house. In 1870, when she was 8 and going to school, she was the youngest of seven children at home. Her father kept a general store. By 18 she was married and had a baby.",
+    "She had six children, but only four were living in 1900. After Rigdon died she made her home with her son Leo. In 1928 a Franklin newspaper reported that she and Leo and his wife, of Marietta, were visiting at Cooksville. She was still living with Leo in Cobb County at 68."
   ],
   events: [
-    ["1862","Born in September. The 1900 census page is overwritten and could read 1862 or 1863."],
-    ["1870","Aged 8, at school in Heard County, living with Isaac and Mary Pitman."],
+    ["1862","Born in September, though the overwritten 1900 census page could read 1862 or 1863."],
+    ["1870","Attended school in Heard County at age 8, living with Isaac and Mary Pitman."],
     ["1879","Married Rigdon about this year."],
-    ["1880","Aged 18, with Rigdon and a baby daughter."],
-    ["1900","Living in Coweta County with four children."],
-    ["1909","Widowed."],
-    ["1930","Living with Leo in Cobb County, aged 68."],
-    ["1934","Died. Buried in Corinth."]
+    ["1880","Lived at age 18 with Rigdon and their baby daughter."],
+    ["1900","Lived in Coweta County with Rigdon and four children."],
+    ["1909","Was widowed."],
+    ["1930","Lived with Leo in Cobb County at age 68."],
+    ["1934","Died and was buried in Corinth."]
   ],
   next: "Her 1934 Georgia death certificate.",
   photos: [
@@ -563,14 +652,15 @@ const PEOPLE = {
   years: "1886–1969",
   conf: "high",
   story: [
-    "Andrew was a farm boy from the hills of north Georgia. At 13 he was already listed as a farm laborer for his father. At 19 he married Dollie Reece, a former mill child.",
-    "In 1930 he was a laborer at a marble mill in Cobb County, with seven children at home and one son working beside him. He became known as Rev. Andrew Rich, the title on his widow’s death certificate. Which church he served is not yet known."
+    "In 1930 Andrew was a laborer at a marble mill in Cobb County. He had seven children at home, and his son James worked at the mill too.",
+    "He had started work young. At 13 he was already listed as a farm laborer for his father, in the hills of north Georgia. At 19 he married Dollie Reece, who had worked in a cotton mill as a child.",
+    "He became known as Rev. Andrew Rich. That is the title on his widow’s death certificate, and a Marietta newspaper used it in 1971. Which church he served is not yet known."
   ],
   events: [
     ["1886","Born in October in Pickens County, Georgia."],
-    ["1900","Aged 13, working on his father’s farm."],
+    ["1900","Was working on his father’s farm at age 13."],
     ["1906","Married Dollie Reece on February 21, by a family tree."],
-    ["1930","Laborer at a marble mill in Cobb County. His son James works there too."],
+    ["1930","Was a laborer at a marble mill in Cobb County, where his son James also worked."],
     ["1969","Died January 9. Buried at Noonday Baptist Church Cemetery."]
   ],
   next: "The name of his church, and his January 1969 obituary.",
@@ -592,15 +682,16 @@ const PEOPLE = {
   years: "1889–1976",
   conf: "high",
   story: [
-    "At ten years old Dollie was a spinner in a cotton mill near Atlanta. Five of her brothers and sisters worked in a mill too. The census taker wrote that she could not read or write. Her father died that same summer.",
-    "She married Andrew Rich at 16 and raised a large family in Cobb County. She died at 86. Her funeral notice counted 31 grandchildren and 63 great-grandchildren."
+    "At ten years old, Dollie was a spinner in a cotton mill near Atlanta. Five of her brothers and sisters were working in a cotton mill too. The census taker wrote that she could not read or write. Her father died that same summer.",
+    "She married Andrew Rich at 16 and raised a large family in Cobb County.",
+    "She died at 86. Her funeral was at Noonday Baptist Church, and her grandsons carried her coffin. The funeral notice counted 31 grandchildren and 63 great-grandchildren."
   ],
   events: [
     ["1889","Born September 14, by her death certificate. The 1900 census says December."],
-    ["1900","Aged 10, spinning in a cotton mill in Fulton County. Her father died in July."],
+    ["1900","Was spinning in a cotton mill in Fulton County at age 10. Her father died in July."],
     ["1906","Married Andrew Rich."],
-    ["1930","Living in Cobb County with seven children and a daughter-in-law."],
-    ["1969","Widowed."],
+    ["1930","Was living in Cobb County with seven children and a daughter-in-law."],
+    ["1969","Was widowed."],
     ["1976","Died January 15 in Marietta. Her funeral was at Noonday Baptist Church, with her grandsons as pallbearers."]
   ],
   next: "Her 1906 marriage record from Pickens County.",
@@ -617,23 +708,80 @@ const PEOPLE = {
     ["Family tree, FamilySearch","https://ancestors.familysearch.org/en/KD12-LPK/bessie-melinda-dollie-reece-1889-1976"]
   ]
 },
+32: {
+  key: "john-blackler",
+  line: "gasgarth",
+  given: "John",
+  last: "Blackler",
+  open: true,
+  conf: "medium",
+  story: [
+    "John Blackler married Jane at St Mary’s, Walton, Liverpool, in 1875. She was then the widow of Peter Gasgarth. The next year her son was registered at Southampton as William Rood Blackler. John was probably the father, though paper records alone cannot prove it.",
+    "Almost nothing else is known about him. By 1881 Jane was calling herself a widow and using the name Gasgarth again. The reason is unknown. He may have died or left, or the marriage may not have been valid.",
+    "He may have been a seaman, but this is only a weak guess. Two men from Devon named John Blackler held officers’ certificates in the 1850s. No record joins either of them to Jane."
+  ],
+  events: [
+    ["1875","Married Jane Gasgarth at Walton, Liverpool."],
+    ["1876","William Rood Blackler, probably his son, was born at Southampton."],
+    ["1881","Jane was living in Guernsey as a widow named Gasgarth."]
+  ],
+  next: "The 1875 marriage certificate, which gives his age, trade and father’s name.",
+  leads: [
+    {"conf":"low","chain":["John Blackler, master mariner, born Harberton 1824","John Blackler who married Jane Rood"],"note":"He was certified as a master at Guernsey in 1850, which is where Jane later kept hotels. A second candidate, born Torbryan in 1832, took a mate’s certificate at Liverpool in 1854 and is closer to her age. Neither is tied to her by any record.","src":[["Crew list index, masters","https://crewlist.org.uk/people/BT124masters"]]}
+  ],
+  src: [
+    ["Lancashire marriage index","https://www.lancashirebmd.org.uk/"],
+    ["FreeBMD","https://www.freebmd.org.uk/cgi/search.pl"]
+  ]
+},
+33: {
+  key: "jane-rood",
+  line: "gasgarth",
+  given: "Jane",
+  last: "Rood",
+  years: "about 1835–1901",
+  conf: "high",
+  story: [
+    "Jane married three times and then ran hotels in Guernsey. She was a sea captain’s daughter from Liverpool. Her first husband, Thomas Belcher, died and left her with three children.",
+    "In 1869 she married Peter Gasgarth and had three more. Peter died in 1873. In 1875 she married John Blackler, and her son William was born the next year.",
+    "By 1881 she was keeping the York Hotel in St Peter Port, and calling herself a widow named Gasgarth. Ten years later she was at the Albion Hotel. She died in Guernsey in 1901 and was buried at Foulon Cemetery.",
+    "Much of this comes from one family tree that types out the old records. The originals have not been checked here."
+  ],
+  events: [
+    ["1835","Was born about this year in West Derby, Liverpool."],
+    ["1851","Married Thomas Belcher at Walton."],
+    ["1861","Was a widow living at her father’s house in Liverpool."],
+    ["1869","Married Peter Gasgarth at Birkenhead."],
+    ["1873","Was widowed when Peter died."],
+    ["1875","Married John Blackler."],
+    ["1881","Kept the York Hotel in St Peter Port, Guernsey."],
+    ["1891","Kept the Albion Hotel in St Peter Port."],
+    ["1901","Died in Guernsey and was buried at Foulon Cemetery."]
+  ],
+  next: "The Guernsey census images, to replace the typed copies used here.",
+  src: [
+    ["Compiled family tree","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"],
+    ["Liverpool Mercury marriage notices, 1869","http://www.old-merseytimes.co.uk/marriages1869.html"]
+  ]
+},
 40: {
   given: "Patrick Henry",
   last: "Overman",
   years: "1839–1913",
   conf: "high",
   story: [
-    "Patrick lost his mother when he was about 8. At 11 he was living near Charlestown, Indiana, with his father and a young stepmother.",
-    "He married Nancy Coker on the last day of 1861. Less than three years later he was drafted into the Union army. His regiment marched across Georgia to the sea and then through the Carolinas, though no record shows exactly when he joined it. He came home in May 1865 and worked as a wagon maker. He and Nancy had seven children."
+    "Patrick was about 8 when his mother died. At 11 he was living near Charlestown, Indiana, with his father, a young stepmother and four other children.",
+    "He married Nancy Coker on the last day of 1861. Less than three years later he was drafted into the Union army. His regiment, the 59th Indiana, marched across Georgia to the sea and then through the Carolinas. No record seen shows when Patrick joined it or which of those marches he made.",
+    "He was mustered out in May 1865. His death certificate is reported to give his work as wagon maker, though the certificate itself has not been seen. Late in life, Congress raised his pension to $40 a month. He and Nancy had seven children."
   ],
   events: [
     ["1839","Born in Clark County, Indiana."],
-    ["1850","Aged 11, living with his father Samuel and stepmother Hannah."],
+    ["1850","Lived with his father Samuel and stepmother Hannah, aged 11."],
     ["1861","Married Nancy Coker on December 31."],
-    ["1864","Drafted on September 20 into Company E, 59th Indiana Infantry."],
-    ["1865","Mustered out on May 8."],
+    ["1864","Was drafted on September 20 into Company E, 59th Indiana Infantry."],
+    ["1865","Was mustered out on May 8."],
     ["1865","Settled in Scott County."],
-    ["1909","Congress raised his pension to $40 a month, in the 1909–1911 session."],
+    ["1909","Had his pension raised to $40 a month by Congress, in the 1909–1911 session."],
     ["1913","Died in Scottsburg."]
   ],
   next: "His Union pension file, which should describe his service and health.",
@@ -652,17 +800,18 @@ const PEOPLE = {
   years: "1838–1930",
   conf: "high",
   story: [
-    "Nancy was a preacher’s daughter. Her family came north from Kentucky on the last day of 1854, when she was 16. She had already joined the Baptist church there.",
-    "She married Patrick on another New Year’s Eve, in 1861, and saw him drafted in 1864. They had seven children. Her obituary remembered her for looking after the sick and people in distress. She lived to 92."
+    "Nancy’s obituary remembered her for looking after the sick and people in distress. It also says that she suffered greatly in her own last years. She lived to 92.",
+    "She was a preacher’s daughter. She joined the Baptist church in Kentucky, and her family came north to Indiana on the last day of 1854, when she was 16.",
+    "She married Patrick on another New Year’s Eve, in 1861, and saw him drafted in 1864. They had seven children. In 1865 they were living in Scott County, and she joined Bethel Baptist Church. Around 1910 she moved her membership to the Baptist church in Scottsburg."
   ],
   events: [
     ["1838","Born in Calloway County, Kentucky."],
     ["1853","Joined Sinking Spring Baptist Church in Kentucky."],
     ["1854","Arrived in Clark County, Indiana, on December 31."],
     ["1861","Married Patrick Overman on December 31."],
-    ["1864","Patrick was drafted, less than three years after the wedding."],
+    ["1864","Saw Patrick drafted into the Union army."],
     ["1865","Moved to Scott County and joined Bethel Baptist Church."],
-    ["1930","Died May 19, aged 92. Five of her seven children were still living."]
+    ["1930","Died on May 19, aged 92, with five of her seven children still living."]
   ],
   src: [
     ["Nancy’s obituary, 1930 (typed copy)","https://www.findagrave.com/memorial/107752067"],
@@ -675,11 +824,12 @@ const PEOPLE = {
   years: "1850–1934",
   conf: "high",
   story: [
-    "In 1880 Thomas was a 29-year-old farmer in Finley Township, with a young wife and two little girls. The next household was that of George Mount. He died in Indianapolis at about 84."
+    "In 1880 Thomas was a 29-year-old farmer in Finley Township, with a young wife and two little girls, Olive and Leota. The next household was that of George Mount.",
+    "A family tree on Find a Grave lists three more children: Albert, James and Mary Pearl. Thomas later moved to Indianapolis, though when and why are not known. He died there at about 83."
   ],
   events: [
     ["1850","Born in Scott County, Indiana."],
-    ["1880","Farming in Finley Township, Scott County, with Mary, Olive and Leota."],
+    ["1880","Farmed in Finley Township, Scott County, and lived with Mary, Olive and Leota."],
     ["1934","Died in Indianapolis."]
   ],
   next: "His marriage record, and what brought him to Indianapolis.",
@@ -697,11 +847,12 @@ const PEOPLE = {
   years: "1857–1942",
   conf: "high",
   story: [
-    "At 22 Mary was keeping house on a farm in Finley Township with two daughters under three. She lived to about 85. Her parents are not known, though other Stark families lived close by."
+    "At 22 Mary was keeping house on a farm in Finley Township, with two daughters under three.",
+    "The census says that she and both her parents were born in Indiana. Who her parents were is not known, though other Stark families lived close by. Her age in 1880 suggests she may have been born in 1858 rather than 1857."
   ],
   events: [
     ["1857","Born."],
-    ["1880","Aged 22, on the farm with Thomas, Olive and Leota."],
+    ["1880","Lived on the farm, aged 22, with Thomas, Olive and Leota."],
     ["1942","Died."]
   ],
   next: "The 1860 or 1870 census, which should show her parents.",
@@ -718,7 +869,7 @@ const PEOPLE = {
   last: "Babul",
   conf: "medium",
   story: [
-    "Felix’s 1935 death certificate names his father as Dominick, born in Poland. The 1920 census adds that Felix’s parents came from the Vilnius area and spoke Polish. Nothing else is known about him yet."
+    "Dominick is known mainly as a name on his son Felix’s death certificate of 1935, which says he was born in Poland. The 1920 census adds that Felix’s parents came from the Vilnius area and spoke Polish. Nothing else is known about him yet."
   ],
   events: [
     ["1886","His son Felix was born."]
@@ -738,7 +889,7 @@ const PEOPLE = {
   full: "Josephine, wife of Dominick Babul",
   conf: "medium",
   story: [
-    "Felix’s 1935 death certificate names his mother as Josephine, born in Poland. The 1920 census says she was a Polish speaker from the Vilnius area. Her maiden name is not known."
+    "Felix’s death certificate of 1935 names his mother as Josephine, born in Poland. The 1920 census says she was a Polish speaker from the Vilnius area. Her maiden name is not known."
   ],
   events: [
     ["1886","Her son Felix was born."]
@@ -758,21 +909,22 @@ const PEOPLE = {
   years: "1834–1910",
   conf: "high",
   story: [
-    "Leonidas was left an orphan at about 18. He became a teacher and a farmer, and married Penelope Melson at 21. In the Civil War he served in the 7th Georgia State Guards and then in Glenn’s Squadron, Georgia State Troops, until the surrender at Atlanta.",
-    "He farmed next door to his father-in-law and sent his children to school. He was a longtime member of Corinth Baptist Church. When he died in 1910 the church called him a good citizen and neighbor and a useful member."
+    "Leonidas was a teacher and a farmer. He had been left an orphan at about 18, and he married Penelope Melson at 21.",
+    "In the Civil War he served as a private for the Confederacy. He was first in the 7th Georgia State Guards and then in Glenn’s Squadron, Georgia State Troops, until the surrender at Atlanta. Later in life he received a soldier’s pension.",
+    "In 1870 he was farming next door to his father-in-law, and his children were going to school. He belonged to Corinth Baptist Church for many years. When he died in 1910, the church called him a good citizen and neighbor and a useful member."
   ],
   events: [
     ["1834","Born May 14 in Elbert County, Georgia."],
-    ["1852","Orphaned by this year. Asa Huggins was his guardian."],
+    ["1852","Was orphaned by this year, with Asa Huggins as his guardian."],
     ["1855","Married Penelope Melson on June 26 in Coweta County."],
     ["1863","Enlisted in August in Company G, 7th Georgia State Guards."],
     ["1864","Joined Company B, Glenn’s Squadron, Georgia State Troops, in April."],
     ["1865","Surrendered at Atlanta in April."],
-    ["1870","Farming in Coweta County with Penelope and five children."],
-    ["1880","Aged 45, living there with Penelope and six children."],
-    ["1897","Granted a soldier’s pension in Heard County."],
-    ["1900","Farming rented land in Coweta County, with five grown or teenage children and a grandson at home."],
-    ["1910","Died early in the year. His church said March, one gravestone says February 26, and his widow later swore it was June. The church had already mourned him by May 8, so June is wrong."]
+    ["1870","Farmed in Coweta County, with Penelope and five children at home."],
+    ["1880","Lived in Coweta County at age 45 with Penelope and six children."],
+    ["1897","Was granted a soldier’s pension in Heard County."],
+    ["1900","Farmed rented land in Coweta County, with five grown or teenage children and a grandson at home."],
+    ["1910","Died early in the year: his church said March, one gravestone says February 26, and his widow later swore it was June, which is wrong because the church had already mourned him by May 8."]
   ],
   next: "The 1860 census of his household.",
   photos: [
@@ -796,16 +948,17 @@ const PEOPLE = {
   years: "1837–1921",
   conf: "high",
   story: [
-    "Penelope’s mother died the year she was born. She married Leonidas at 18 and had twelve children, nine of them living in 1900. In 1870 her father, Appleton Melson, lived next door.",
-    "She was widowed in 1910 and drew a Confederate widow’s pension. She died of bronchitis in 1921, at 83, while living with a son."
+    "Penelope raised a large family. She had twelve children, and nine of them were living in 1900. In 1870 she was keeping house next door to her father, Appleton Melson.",
+    "Her mother died the year Penelope was born. Penelope married Leonidas at 18. After he died in 1910, she applied for a Confederate widow’s pension and was granted $60.",
+    "She died of bronchitis in 1921, at 83, while living with a son."
   ],
   events: [
     ["1837","Born in May in Coweta County."],
     ["1855","Married Leonidas Houston on June 26."],
-    ["1870","Aged 33, keeping house next door to her father."],
-    ["1900","Twelve children, nine living. One son at home is a teacher."],
-    ["1910","Widowed. Applied for a widow’s pension in September and was granted $60."],
-    ["1921","Died of bronchitis on March 27, while living with a son. Buried at Corinth the same day."]
+    ["1870","Kept house at age 33, next door to her father."],
+    ["1900","Had nine of her twelve children living, and a son at home who was a teacher."],
+    ["1910","Was widowed, applied for a widow’s pension in September and was granted $60."],
+    ["1921","Died of bronchitis on March 27 and was buried at Corinth the same day."]
   ],
   photos: [
     ["A57-1921","Penelope Houston’s death certificate, March 1921","doc"],
@@ -826,12 +979,12 @@ const PEOPLE = {
   years: "1821–1885",
   conf: "high",
   story: [
-    "Isaac was both a minister and a shopkeeper. In 1870 he ran a general store in Heard County, with land worth $2,180 and seven children at home, five of them in school.",
+    "Isaac was a minister and also a shopkeeper. In 1870 he ran a general store in Heard County. He had land worth $2,180 and seven children at home, five of them in school.",
     "He died at home in Corinth in December 1885 after a long illness. The Newnan Herald headed its notice “A Watchman Fallen” and said everybody held him in high esteem."
   ],
   events: [
     ["1821","Born."],
-    ["1870","Keeping a general store in Heard County."],
+    ["1870","Kept a general store in Heard County."],
     ["1885","Died December 9 at Corinth after a long illness."]
   ],
   next: "Church minutes that show which denomination he served.",
@@ -851,13 +1004,13 @@ const PEOPLE = {
   years: "1816–1892",
   conf: "high",
   story: [
-    "In 1870 Mary was 52 and keeping house for a family of nine while Isaac ran his store. Most of her younger children were in school, and her son Henry was a student at 21. She outlived Isaac by about seven years.",
+    "In 1870 Mary was 52 and keeping house for a family of nine while Isaac ran his store. Most of her younger children were in school, and her son Henry was a student at 21. She outlived Isaac by about six years.",
     "Her maiden name comes from an indexed death record of a son. Her parents are not known."
   ],
   events: [
-    ["1816","Born, by a family tree. The 1870 census suggests about 1818, in Georgia."],
-    ["1870","Keeping house in Heard County with seven children at home."],
-    ["1885","Widowed."],
+    ["1816","Born, according to a family tree, though the 1870 census suggests about 1818, in Georgia."],
+    ["1870","Kept house in Heard County, with seven children at home."],
+    ["1885","Was widowed."],
     ["1892","Died in Corinth."]
   ],
   next: "Her marriage record.",
@@ -875,16 +1028,17 @@ const PEOPLE = {
   years: "1864–1928",
   conf: "high",
   story: [
-    "James grew up without his father. In 1870 he was 5, living with his mother and two older children, with no man in the house.",
-    "He became a farmer. In February 1888 the Canton newspaper reported that his wife had given birth to triplet girls. One died within days. By 1900 he owned his farm in Pickens County and had eight children at home, Andrew the eldest."
+    "In February 1888 the Canton newspaper reported that James’s wife had given birth to three girls at once. One of them died within days.",
+    "James had grown up without his father. In 1870 he was 5, living with his mother and two older children, with no man in the house.",
+    "He became a farmer. By 1900 he owned his farm in Pickens County and had eight children at home, Andrew the eldest."
   ],
   events: [
     ["1864","Born in August."],
-    ["1870","Aged 5, living with his mother in Pickens County."],
+    ["1870","Was living with his mother in Pickens County at age 5."],
     ["1885","Married Martha Green on December 23, by a family tree."],
-    ["1888","Triplet daughters Leila, Lila and Lillie were born in February."],
-    ["1890","On the tax list in Cherokee County, on the same page as Solomon Reece, whose daughter later married his son."],
-    ["1900","Farming his own land in Pickens County."],
+    ["1888","His triplet daughters Leila, Lila and Lillie were born in February."],
+    ["1890","Was on the tax list in Cherokee County, on the same page as Solomon Reece, whose daughter later married James’s son."],
+    ["1900","Was farming his own land in Pickens County."],
     ["1928","Died May 30. Buried at Noonday."]
   ],
   next: "His 1928 Georgia death certificate, and the 1880 census of his mother’s home.",
@@ -906,15 +1060,15 @@ const PEOPLE = {
   years: "1865–1940",
   conf: "high",
   story: [
-    "Martha had ten children by the time she was 34. Three of them came at once, in February 1888. The Canton newspaper said she and two of the girls were doing well, but the third had died.",
-    "She was widowed in 1928 and lived until 1940. Her maiden name comes from a family tree."
+    "In February 1888 Martha had three daughters at once. The Canton newspaper said that she and two of the girls were doing well, but the third had died.",
+    "By the time she was 34 she had had ten children. She was widowed in 1928 and lived until 1940. Her maiden name, Green, comes from a family tree."
   ],
   events: [
-    ["1865","Born in September. A family tree says Ball Ground, Georgia."],
+    ["1865","Born in September. A family tree says the place was Ball Ground, Georgia."],
     ["1885","Married James Rich."],
     ["1888","Gave birth to triplet girls in February. One died days later."],
-    ["1900","Living in Pickens County with eight children."],
-    ["1928","Widowed."],
+    ["1900","Was living in Pickens County with eight children."],
+    ["1928","Was widowed."],
     ["1940","Died June 7."]
   ],
   next: "Her 1940 Georgia death certificate would name her parents.",
@@ -937,15 +1091,15 @@ const PEOPLE = {
   conf: "high",
   story: [
     "Solomon grew up on his father’s farm in Pickens County. In 1890 he had 95 acres in Cherokee County, valued at $100.",
-    "By June 1900 the family was living in a cotton mill district near Atlanta. Six of his children worked in a mill, the youngest of them aged 10. Solomon was still listed as a farmer. He died the next month, aged 47."
+    "By June 1900 the family was living in a cotton mill district near Atlanta. Six of his children were working in a cotton mill, the youngest of them aged 10. The census still listed Solomon as a farmer. He died the next month, aged 47."
   ],
   events: [
     ["1852","Born in December."],
-    ["1860","Aged 8, living with Josiah and Lucinda in Pickens County."],
+    ["1860","Was living with Josiah and Lucinda in Pickens County at age 8."],
     ["1873","Married Catherine Taylor about this year."],
-    ["1880","Living in Pickens County with Catherine and five children, by a typed census copy."],
-    ["1890","Taxed on 95 acres in Cherokee County."],
-    ["1900","Living in Fulton County in June. Died July 27. Buried at Philadelphia Baptist Cemetery, Jasper."]
+    ["1880","Was living in Pickens County with Catherine and five children, by a typed census copy."],
+    ["1890","Was taxed on 95 acres in Cherokee County."],
+    ["1900","Was living in Fulton County in June. Died July 27. Buried at Philadelphia Baptist Cemetery, Jasper."]
   ],
   next: "A record that explains his death in July 1900. A family tree gives several of his children the same year.",
   photos: [
@@ -967,13 +1121,14 @@ const PEOPLE = {
   face: "A63-seated",
   conf: "high",
   story: [
-    "Cassie had fourteen children. She could not read or write. In 1900 six of her children were working in a cotton mill, and that July she lost her husband.",
-    "She lived as a widow for 33 more years and died in Cobb County, where several of her children had settled."
+    "Cassie had fourteen children. She could not read or write.",
+    "In 1900 the family was living near Atlanta, and six of her children were working in a cotton mill. That July she lost her husband.",
+    "She lived as a widow for 33 more years. She died in Cobb County, where several of her children had settled."
   ],
   events: [
     ["1851","Born in March, by the 1900 census. Her death certificate says 1841, which does not fit."],
     ["1873","Married Solomon Reece about this year."],
-    ["1900","Living in Fulton County with eight children. Widowed in July."],
+    ["1900","Was living in Fulton County with eight children. Widowed in July."],
     ["1933","Died June 22 in Cobb County. Buried at Philadelphia Cemetery."]
   ],
   next: "The 1860 census of the Taylor household in Pickens County.",
@@ -990,22 +1145,78 @@ const PEOPLE = {
     ["Family tree, FamilySearch","https://ancestors.familysearch.org/en/KD12-LPK/bessie-melinda-dollie-reece-1889-1976"]
   ]
 },
+66: {
+  key: "william-rood-captain",
+  line: "gasgarth",
+  given: "William",
+  last: "Rood",
+  years: "about 1810–1876",
+  conf: "medium",
+  story: [
+    "William was a Hamble boy from Hampshire who went to sea and settled in Liverpool. In 1851 he received a master’s certificate, the paper that recorded him as a ship’s captain. It was granted for his past service.",
+    "In 1855 and 1856 he was master of a tender, a boat that serves other ships or stations. The entry is hard to read. A guess is that it served the lightships or boats at Liverpool.",
+    "Later he lived on West Derby Road. His widowed daughter Jane was staying in his house in 1861. He died in January 1876, two months before her son William Rood was born."
+  ],
+  events: [
+    ["1810","Was born at Hamble, Hampshire."],
+    ["1811","Was baptised at Hamble on April 21."],
+    ["1834","Married Matilda Pugh at Port Glasgow."],
+    ["1841","Was a mariner living in Toxteth, Liverpool."],
+    ["1851","Received his master’s certificate at Liverpool."],
+    ["1855","Was master of a tender, and again in 1856."],
+    ["1871","Was listed as a master mariner on West Derby Road."],
+    ["1876","Died on January 16 in West Derby."]
+  ],
+  next: "His ships before 1851, and the Port Glasgow marriage entry.",
+  photos: [
+    ["A66-1851","His master’s certificate entry: born at “Amble”, Hampshire, 1810, certified at Liverpool","strip"]
+  ],
+  src: [
+    ["Crew list index, masters","https://crewlist.org.uk/people/BT124masters"],
+    ["Compiled family tree","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"]
+  ]
+},
+67: {
+  key: "matilda-pugh",
+  line: "gasgarth",
+  given: "Matilda",
+  last: "Pugh",
+  years: "about 1814–1878",
+  conf: "medium",
+  story: [
+    "Matilda married William Rood, a seaman, at Port Glasgow in Scotland in 1834. They made their home in Liverpool. One family tree lists seven children for them, and two of those children died in 1840.",
+    "Where she was born is not clear. The census gives Brighton in 1851 and 1861, but Bilston in 1871. Her parents are not known."
+  ],
+  events: [
+    ["1814","Was born about this year."],
+    ["1834","Married William Rood at Port Glasgow."],
+    ["1835","Had a daughter, Jane, about this year."],
+    ["1840","Lost two of her children."],
+    ["1878","Died on September 12 in West Derby."]
+  ],
+  next: "The 1834 Port Glasgow marriage entry, which should name her parents.",
+  src: [
+    ["Compiled family tree","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"]
+  ]
+},
 80: {
   given: "Samuel C.",
   last: "Overman",
   years: "1816–1906",
   conf: "high",
   story: [
-    "Samuel was left with young children when Mary Ann died in 1847. By the summer of 1850 he had married Hannah Harris and had five children at home near Charlestown, Indiana.",
-    "The next year he was one of the named founders of a company set up to build a plank road between Charlestown and Brownstown. He probably moved to Camargo, Illinois. A Samuel Overman with the same birth date and the same wife died there in 1906, aged 89."
+    "Samuel was left with young children when his wife Mary Ann died in 1847. By the summer of 1850 he had married again, to Hannah, and had five children at home near Charlestown, Indiana. A family tree gives her surname as Harris.",
+    "In 1851 he was one of the named founders of a company set up to build a plank road between Charlestown and Brownstown.",
+    "He probably moved to Camargo, Illinois. A Samuel Overman with the same birth date, and a wife who appears to be the same Hannah, died there in 1906, aged 89."
   ],
   events: [
     ["1816","Born in Clark County, Indiana."],
-    ["1839","His son Patrick was born."],
-    ["1847","His wife Mary Ann died."],
-    ["1850","Married Hannah Harris on August 15, by a family tree. In September they had five children at home."],
-    ["1851","Named as an incorporator of a plank road company."],
-    ["1906","Died, if the Camargo, Illinois, grave is his."]
+    ["1839","Had a son, Patrick."],
+    ["1847","Lost his wife Mary Ann."],
+    ["1850","Married Hannah Harris on August 15, by a family tree."],
+    ["1850","Had five children at home in September."],
+    ["1851","Was named as an incorporator of a plank road company."],
+    ["1906","Died, if the grave in Camargo, Illinois, is his."]
   ],
   next: "The 1860 census of Douglas County, Illinois.",
   photos: [
@@ -1024,12 +1235,13 @@ const PEOPLE = {
   years: "1816–1847",
   conf: "medium",
   story: [
-    "Mary Ann grew up in Clark County, one of the children of a Pennsylvania-born farmer. She died at about 30 and left Samuel with young children. She is buried in Robertson Cemetery, on what was the Teeple farm."
+    "Mary Ann died at about 30 and left Samuel with young children. Her son Patrick was about 8. A descendant wrote that she is buried in Robertson Cemetery, on what was the Teeple farm.",
+    "She grew up in Clark County and is shown here as a daughter of a farmer born in Pennsylvania, Joseph Campbell. No record naming her parents has been found."
   ],
   events: [
     ["1816","Born in Clark County, Indiana."],
-    ["1839","Her son Patrick was born."],
-    ["1847","Died June 5, by a family tree, when Patrick was about 8."]
+    ["1839","Had a son, Patrick."],
+    ["1847","Died on June 5, by a family tree."]
   ],
   src: [
     ["Find a Grave","https://www.findagrave.com/memorial/163409393/mary_ann-overman"]
@@ -1041,18 +1253,18 @@ const PEOPLE = {
   years: "1812–1905",
   conf: "high",
   story: [
-    "Isaac was a Baptist preacher for most of his life. He was licensed at 20 in North Carolina, moved to Kentucky, and brought his family to Indiana at the end of 1854. He served the Kimberlin Creek and Hebron churches.",
-    "After Jane died he married again. In 1880, at 67, he was still listed as a minister. One daughter at home taught school and another taught music. He lived to 92."
+    "Isaac was a Baptist preacher for most of his life. He was licensed at 20 in North Carolina, moved to Kentucky, and brought his family to Indiana at the end of 1854. In Indiana he served the Kimberlin Creek and Hebron churches, each for a year.",
+    "After Jane died he married again. In 1880, at 67, he was still listed as a minister. His household then included his new wife, whose name looks like Eunice in the census, and two stepchildren. One of his daughters at home taught school and another taught music. He lived to 92."
   ],
   events: [
     ["1812","Born in Rowan County, North Carolina."],
     ["1832","Joined the Baptists and was licensed to preach that October."],
     ["1833","Married Jane Furches on August 14."],
-    ["1838","Living in Kentucky when his daughter Nancy was born."],
+    ["1838","Was living in Kentucky when his daughter Nancy was born."],
     ["1854","Moved to Clark County, Indiana, on December 31."],
-    ["1873","His wife Jane died. He later married again."],
-    ["1880","Minister in Vienna Township, Scott County."],
-    ["1905","Died in Vienna, Indiana. Buried at Bethel Baptist Cemetery."]
+    ["1873","Lost his wife Jane, and later married again."],
+    ["1880","Was a minister in Vienna Township, Scott County."],
+    ["1905","Died in Vienna, Indiana, and was buried at Bethel Baptist Cemetery."]
   ],
   next: "The 1860 and 1870 census.",
   photos: [
@@ -1072,13 +1284,13 @@ const PEOPLE = {
   years: "1809–1873",
   conf: "high",
   story: [
-    "Jane married Isaac Coker in North Carolina at about 24, raised children in Kentucky, and moved again to Indiana when she was about 45. At least two of her daughters became teachers.",
+    "Jane married Isaac Coker in North Carolina when she was about 23. She raised children in Kentucky, then moved again to Indiana when she was about 45. At least two of her daughters became teachers.",
     "A family history says her father was Tobias Furches. If so, she was an aunt of David Furches, Chief Justice of North Carolina. That is not proven."
   ],
   events: [
     ["1809","Born in North Carolina."],
     ["1833","Married Isaac Coker on August 14."],
-    ["1838","Her daughter Nancy was born in Kentucky."],
+    ["1838","Had a daughter, Nancy, in Kentucky."],
     ["1854","Moved to Indiana with the family."],
     ["1873","Died."]
   ],
@@ -1095,13 +1307,14 @@ const PEOPLE = {
   conf: "medium",
   story: [
     "At 27 Thomas was farming land worth $600, with a wife and a small son. His widowed mother lived next door. His brother Hezekiah, who lived with her, was a peddler.",
-    "Two of his brothers died in the Union army in July 1864. Later pages call him a reverend, but no church record has been found."
+    "In July 1864 two of his brothers died in the Union army. Nathaniel, a sergeant in an Iowa regiment, died of disease at Memphis. James was killed at Atlanta less than two weeks later.",
+    "Later pages call Thomas a reverend, but no church record has been found."
   ],
   events: [
     ["1823","Born in Scott County, Indiana."],
-    ["1840","His father drowned, by a family history."],
-    ["1850","Farming in Vienna Township, next door to his mother."],
-    ["1864","Two brothers, Nathaniel and James, died in the Union army within two weeks in July."],
+    ["1840","Lost his father, who drowned, by a family history."],
+    ["1850","Farmed in Vienna Township, next door to his mother."],
+    ["1864","Lost two brothers, Nathaniel and James, who died in the Union army in July."],
     ["1911","Died in Scott County."]
   ],
   next: "Scott County marriage and probate records.",
@@ -1119,11 +1332,12 @@ const PEOPLE = {
   years: "1830–1912",
   conf: "medium",
   story: [
-    "In 1850 the census lists Thomas’s wife as Elizabeth, 18, with a three-year-old son. That is very probably Deliah, whose third name was Elizabeth. She lived next door to her husband’s mother. Grave pages suggest she and Thomas were first cousins."
+    "In 1850 Thomas’s wife was a young farm woman with a three-year-old son, living next door to her husband’s mother. The census calls her Elizabeth. That is very probably Deliah, whose third name was Elizabeth, and a grave page gives her the nickname “Aunt Betty”.",
+    "One thing does not quite fit. The census gives her age as 18, which would mean she was born about 1832, not 1830. Grave pages also suggest that she and Thomas were first cousins."
   ],
   events: [
     ["1830","Born in Scott County, Indiana."],
-    ["1850","A young farm wife in Vienna Township with a son, John."],
+    ["1850","Lived on a farm in Vienna Township with her husband and a son, John."],
     ["1912","Died."]
   ],
   next: "Scott County marriage and probate records.",
@@ -1141,8 +1355,8 @@ const PEOPLE = {
   years: "1808–1849",
   conf: "medium",
   story: [
-    "A county history says that A. P. Houston was an early teacher in the Third District of Coweta County. He is probably this Alexander Pleasant Houston. His son Leonidas also became a teacher.",
-    "He died at about 41, when Leonidas was 15. There is no documented link to Sam Houston, who was born in Virginia."
+    "A history of Coweta County says that A. P. Houston was an early teacher in the county’s Third District. This was probably Alexander Pleasant Houston. His son Leonidas also became a teacher.",
+    "Alexander died in 1849, while Leonidas was still a boy. No record has been found that links this family to Sam Houston, who was born in Virginia."
   ],
   events: [
     ["1808","Born."],
@@ -1163,14 +1377,14 @@ const PEOPLE = {
   years: "about 1805–1852",
   conf: "medium",
   story: [
-    "Martha, known as Patsy, was married twice. Her first husband was Joseph Deadwyler. She married Alexander Houston in 1829 and was widowed again in 1849.",
-    "She died three years later, and a guardian, Asa Huggins, was appointed for her son Leonidas."
+    "Martha, known as Patsy, was married twice. Her first husband was Joseph Deadwyler. She married Alexander Houston in 1829 and was widowed in 1849.",
+    "She died three years later. Her son Leonidas, then about 18, was given a guardian named Asa Huggins."
   ],
   events: [
     ["1805","Born about this year in Elbert County, Georgia."],
     ["1829","Married Alexander Houston."],
-    ["1849","Widowed again."],
-    ["1852","Died. Her son Leonidas was left an orphan at about 18."]
+    ["1849","Was widowed again."],
+    ["1852","Died, leaving her son Leonidas an orphan at about 18."]
   ],
   next: "Her 1852 estate file, Coweta County.",
   src: [
@@ -1183,15 +1397,15 @@ const PEOPLE = {
   years: "about 1801–1870s",
   conf: "high",
   story: [
-    "Appleton was one of the early settlers of Coweta County. His wife Penelope died in 1837, the year their daughter Penelope was born. He was still farming at 70, with that daughter’s family next door.",
-    "Before the Civil War he held people in slavery. The 1860 schedule lists three: a woman of 48, a man of 45 and a boy of 17. It does not give their names."
+    "Appleton farmed in Coweta County, where a county history names him as one of the early settlers. He was still farming at 70, with his daughter Penelope’s family next door. His wife, also named Penelope, had died in 1837, the year that daughter was born.",
+    "Appleton held people in slavery. The 1860 slave schedule lists three: a woman of 48, a man of 45 and a boy of 17. It does not give their names."
   ],
   events: [
     ["1801","Born about this year in Hancock County, Georgia."],
     ["1824","Married Penelope Simms in Hancock County."],
     ["1837","His daughter Penelope was born, and his wife died the same year."],
-    ["1860","Farming in Coweta County, with land worth $1,500. He held three people in slavery."],
-    ["1870","Aged 70, farming next door to his daughter Penelope."],
+    ["1860","Farmed in Coweta County with land worth $1,500, and held three people in slavery."],
+    ["1870","Farmed at age 70, next door to his daughter Penelope."],
     ["1870s","Died in Coweta County."]
   ],
   next: "His estate file, and records that might name the three people he held in slavery.",
@@ -1215,12 +1429,13 @@ const PEOPLE = {
   years: "1807–1837",
   conf: "high",
   story: [
-    "Penelope married at about 17. She died at about 30, in the same year her daughter Penelope was born. Her father’s will, written 26 years later, still named that daughter among his grandchildren."
+    "Penelope married Appleton Melson when she was about 17. She died at about 30, in the same year that her daughter Penelope was born.",
+    "Twenty-six years later, her father’s will still named that daughter among his grandchildren."
   ],
   events: [
     ["1807","Born in Hancock County, Georgia."],
     ["1824","Married Appleton Melson."],
-    ["1837","Her daughter Penelope was born in May. She died the same year, aged about 30."]
+    ["1837","Gave birth to her daughter Penelope in May and died later the same year, aged about 30."]
   ],
   src: [
     ["WikiTree","https://www.wikitree.com/wiki/Sims-2183"]
@@ -1232,7 +1447,7 @@ const PEOPLE = {
   years: "1785–1831",
   conf: "low",
   story: [
-    "A family tree says John moved from Nash County, North Carolina, to Henry County, Georgia, about 1810, and was a lieutenant in the county militia in the 1820s. The records behind that have not been checked."
+    "A family tree says John moved from Nash County, North Carolina, to Henry County, Georgia, about 1810. It says he was a lieutenant in the county militia in the 1820s. The records behind these statements have not been checked."
   ],
   events: [
     ["1785","Born."],
@@ -1250,7 +1465,7 @@ const PEOPLE = {
   years: "1785–1853",
   conf: "low",
   story: [
-    "Known as Polly. An online tree says a relative once owned an oil portrait of her. No record of her has been found yet."
+    "Mary was known as Polly. An online tree says a relative once had an oil portrait of her. No record of her has been found yet."
   ],
   events: [
     ["1785","Born."],
@@ -1268,13 +1483,14 @@ const PEOPLE = {
   conf: "medium",
   story: [
     "James was a blacksmith in the Talking Rock district of Pickens County. In 1860 he was 23, with a wife, two small children and $120 in property.",
-    "By 1870 he was gone from the household. Nobody has found a record of what happened to him."
+    "By 1870 he was gone from the household. Nobody has found a record that shows for certain what happened to him.",
+    "A musician named James R. Rich served in the 18th Georgia Infantry and surrendered at Appomattox in April 1865. A story shared online says he was shot dead on the way home after winning money gambling, but it cites no record. A family tree says our James died in 1864. These may be two different men."
   ],
   events: [
     ["1837","Born about this year in Georgia."],
     ["1858","Married on January 25, by a family tree."],
-    ["1860","Blacksmith in the Talking Rock district."],
-    ["1870","No longer listed with his family."]
+    ["1860","Was working as a blacksmith in the Talking Rock district."],
+    ["1870","Was no longer listed with his family."]
   ],
   next: "A service record, or a Bartow County record of his death.",
   leads: [
@@ -1291,14 +1507,14 @@ const PEOPLE = {
   years: "about 1840–1900",
   conf: "medium",
   story: [
-    "Mary married at about 17 and had two children by the time she was 20. In 1870 she was keeping house with three children and no husband listed.",
-    "A family tree says she married Joseph Morris in 1873. Her maiden name also comes from that tree."
+    "In 1870 Mary was keeping house with three children, and no husband was listed.",
+    "She had married at about 17 and had two children by the time she was 20. A family tree says she married Joseph Morris in 1873. Her maiden name, Mann, also comes from a family tree."
   ],
   events: [
     ["1840","Born about this year in Georgia."],
     ["1858","Married James Rich."],
-    ["1860","Aged 19, with a two-year-old and a baby."],
-    ["1870","Keeping house with three children and no husband listed."],
+    ["1860","Had a two-year-old and a baby at age 19."],
+    ["1870","Was keeping house with three children and no husband listed."],
     ["1873","Married Joseph Morris, by a family tree."],
     ["1900","Died February 24."]
   ],
@@ -1321,14 +1537,14 @@ const PEOPLE = {
   years: "about 1815–1885",
   conf: "medium",
   story: [
-    "Josiah was born in South Carolina and farmed in Pickens County, Georgia. In 1860 he had $600 in land and six children in the house, including Solomon, 8.",
+    "Josiah farmed in Pickens County, Georgia. In 1860 he had $600 in land and six children in the house, including Solomon, who was 8. Josiah had been born in South Carolina.",
     "In August 1867 he registered to vote again, as Georgia men had to do after the Civil War."
   ],
   events: [
     ["1815","Born about this year in South Carolina."],
-    ["1860","Farming in Pickens County."],
+    ["1860","Was farming in Pickens County."],
     ["1867","Registered to vote in Pickens County in August."],
-    ["1870","Aged 54, living with Lucinda and four grown or teenage children, by a typed census copy."],
+    ["1870","Was living with Lucinda and four grown or teenage children at age 54, by a typed census copy."],
     ["1885","Died."]
   ],
   next: "A page image of the 1870 census, to confirm Solomon as his son.",
@@ -1346,11 +1562,12 @@ const PEOPLE = {
   years: "about 1816–1886",
   conf: "medium",
   story: [
-    "Lucinda was born in South Carolina. In 1860 she was 43 and running a farm household in Pickens County with six children. She died less than a year after Josiah. Her maiden name comes from a family tree."
+    "In 1860 Lucinda was 43 and running a farm household in Pickens County with six children. She had been born in South Carolina.",
+    "She died less than a year after Josiah. Her maiden name, Wood, comes from a family tree."
   ],
   events: [
     ["1816","Born about this year in South Carolina."],
-    ["1860","Living in Pickens County with six children."],
+    ["1860","Was living in Pickens County with six children."],
     ["1886","Died."]
   ],
   src: [
@@ -1363,7 +1580,7 @@ const PEOPLE = {
   years: "about 1819–1856",
   conf: "medium",
   story: [
-    "Named as Catherine’s father on her 1933 death certificate. The clerk wrote Joseph, and a second first name above it is hard to read. The full name and dates come from a family tree, which says he died when Catherine was about 5."
+    "Catherine’s death certificate, made in 1933, names a Taylor as her father. The clerk wrote Joseph, and a second first name above it is hard to read. The full name and dates come from a family tree, which says he died when Catherine was about 5."
   ],
   events: [
     ["1819","Born about this year, by a family tree."],
@@ -1384,7 +1601,7 @@ const PEOPLE = {
   years: "about 1820–1860",
   conf: "medium",
   story: [
-    "Named as Catherine’s mother on her 1933 death certificate. The dates come from a family tree. If they are right, she was widowed at about 36 and died when Catherine was about 9."
+    "Catherine’s death certificate, made in 1933, names Eveline as her mother. Eveline’s dates come from a family tree. If they are right, she was widowed at about 36 and died when Catherine was about 9."
   ],
   events: [
     ["1820","Born about this year, by a family tree."],
@@ -1399,17 +1616,61 @@ const PEOPLE = {
     ["Catherine’s death certificate, 1933","https://ancestors.familysearch.org/en/L7ZY-6WD"]
   ]
 },
+132: {
+  key: "william-henry-rood",
+  line: "gasgarth",
+  given: "William Henry",
+  last: "Rood",
+  years: "1790–1836",
+  conf: "low",
+  story: [
+    "William Henry came from Hamble in Hampshire. He married Eleanor Lawrence at Alverstoke in 1809. Their children included William, who is probably the later sea captain, and George James, a mariner who drowned in the Mersey in 1875.",
+    "William Henry’s own trade is not known. He was buried at St Mary’s, Southampton, in 1836.",
+    "This comes from one family tree that cites the parish registers. The registers themselves have not been seen."
+  ],
+  events: [
+    ["1790","Was baptised at Hamble on August 15."],
+    ["1809","Married Eleanor Lawrence at Alverstoke."],
+    ["1836","Was buried at St Mary’s, Southampton."]
+  ],
+  next: "The Hampshire parish registers themselves.",
+  src: [
+    ["Compiled family tree","https://attagab.co.uk/fam16347.html"]
+  ]
+},
+133: {
+  key: "eleanor-lawrence",
+  line: "gasgarth",
+  given: "Eleanor",
+  last: "Lawrence",
+  years: "about 1791–1822",
+  conf: "low",
+  story: [
+    "Eleanor married William Henry Rood at Alverstoke, Hampshire, in 1809. Their children were born between 1811 and 1818. She was buried at Titchfield in January 1822, when the children were still young.",
+    "Her parents are not known. Everything here comes from one family tree, and the parish registers have not been seen."
+  ],
+  events: [
+    ["1809","Married William Henry Rood at Alverstoke."],
+    ["1813","Had a daughter, also named Eleanor."],
+    ["1822","Was buried at Titchfield on January 23."]
+  ],
+  next: "Her baptism and her parents’ names.",
+  src: [
+    ["Compiled family tree","https://attagab.co.uk/fam16347.html"]
+  ]
+},
 162: {
   given: "Joseph B.",
   last: "Campbell",
   years: "1788–1855",
   conf: "medium",
   story: [
-    "Joseph was a farmer, born in Pennsylvania. His older daughter was born in Virginia and the younger ones in Indiana, so the family probably came west about 1815. In 1850 he was 61, with five grown daughters still at home."
+    "Joseph was a farmer, born in Pennsylvania. In 1850 he was 61, and five grown daughters were still at home near Charlestown.",
+    "His eldest daughter at home was born in Virginia and the younger ones in Indiana. The family probably came west about 1815."
   ],
   events: [
     ["1788","Born."],
-    ["1850","Farming near Charlestown, Clark County, Indiana."],
+    ["1850","Farmed near Charlestown, Clark County, Indiana."],
     ["1855","Died in Clark County, Indiana."]
   ],
   src: [
@@ -1423,12 +1684,12 @@ const PEOPLE = {
   years: "1791–1864",
   conf: "medium",
   story: [
-    "Mary was born in Maryland. In 1850, at 58, she had five grown daughters at home near Charlestown. She outlived Joseph by nine years. Her surname at birth is not known."
+    "In 1850 Mary was 58 and had five grown daughters at home near Charlestown. She had been born in Maryland. She outlived Joseph by nine years. Her surname at birth is not known."
   ],
   events: [
     ["1791","Born."],
-    ["1850","Living near Charlestown with Joseph and five daughters."],
-    ["1855","Widowed."],
+    ["1850","Lived near Charlestown with Joseph and five daughters."],
+    ["1855","Was widowed."],
     ["1864","Died."]
   ],
   src: [
@@ -1442,10 +1703,11 @@ const PEOPLE = {
   years: "1802–1840",
   conf: "medium",
   story: [
-    "John was born in Kentucky and married in Indiana at about 20. A family history says he drowned in 1840, at 38. Nancy was left with several children, the youngest born about the same year."
+    "A family history says John drowned in 1840, at 38. Nancy was left with several children, and the youngest appears to have been born about the same year.",
+    "John was born in Kentucky and married in Indiana when he was about 20."
   ],
   events: [
-    ["1802","Born January 15 in Shelby County, Kentucky."],
+    ["1802","Born on January 15 in Shelby County, Kentucky."],
     ["1822","Married Nancy Applegate in Scott County, Indiana."],
     ["1840","Drowned, by a family history."]
   ],
@@ -1459,15 +1721,16 @@ const PEOPLE = {
   years: "1802–1875",
   conf: "medium",
   story: [
-    "Nancy came from Lee County, Virginia. She was widowed at about 38. Ten years later she had not remarried. She was running her own household, with her son Thomas farming next door.",
-    "Two more of her sons, Nathaniel and James, died in the Union army within two weeks of each other in July 1864."
+    "Nancy was widowed at about 38. Ten years later she had not remarried. She was running her own household, and living with her were her son Hezekiah, a peddler, and two younger children. Her son Thomas farmed next door.",
+    "In July 1864 two more of her sons, Nathaniel and James, died in the Union army within two weeks of each other.",
+    "She had come to Indiana from Lee County, Virginia."
   ],
   events: [
     ["1802","Born in Lee County, Virginia."],
     ["1822","Married John Mount."],
-    ["1840","Widowed."],
-    ["1850","Head of her own household in Vienna Township."],
-    ["1864","Two of her sons, Nathaniel and James, died in the Union army in July."],
+    ["1840","Was widowed."],
+    ["1850","Headed her own household in Vienna Township."],
+    ["1864","Lost two sons, Nathaniel and James, who died in the Union army in July."],
     ["1875","Died in Scott County, Indiana."]
   ],
   photos: [
@@ -1484,14 +1747,14 @@ const PEOPLE = {
   years: "1797–1858",
   conf: "medium",
   story: [
-    "Thomas came from Lee County, Virginia, where he married Sally Lovett at about 20. Sally died in 1840. By 1850 he was 53, farming land worth $1,200, with a much younger wife named Elizabeth and four small children.",
-    "Grave pages show him as Nancy’s brother, so their parents appear twice on this chart."
+    "By 1850 Thomas was 53 and farming land worth $1,200 in Scott County. His first wife, Sally, had died ten years before. He now had a much younger wife, Elizabeth, and four small children.",
+    "He came from Lee County, Virginia, where he married Sally Lovett when he was about 20. Grave pages show him as Nancy Applegate’s brother, so their parents appear twice on this chart."
   ],
   events: [
     ["1797","Born in Lee County, Virginia."],
     ["1817","Married Sally Lovett there."],
-    ["1840","Sally died. He married again soon after."],
-    ["1850","Farming in Scott County with Elizabeth and four young children."],
+    ["1840","Lost Sally, and married again soon after."],
+    ["1850","Farmed in Scott County and had Elizabeth and four young children at home."],
     ["1858","Died."]
   ],
   src: [
@@ -1505,7 +1768,7 @@ const PEOPLE = {
   years: "1797–1840",
   conf: "medium",
   story: [
-    "Sally married Thomas Applegate in Virginia at about 20 and moved with him to Indiana. She died at about 43, ten years before the census began to list wives and children by name."
+    "Sally married Thomas Applegate in Virginia when she was about 20 and moved with him to Indiana. She died there at about 43. That was ten years before the 1850 census, the first to list wives and children by name."
   ],
   events: [
     ["1797","Born in Lee County, Virginia."],
@@ -1522,7 +1785,7 @@ const PEOPLE = {
   years: "about 1746–1827",
   conf: "low",
   story: [
-    "Daniel is named as Appleton’s father in an online tree. No record of his life has been read yet."
+    "An online tree names Daniel as Appleton’s father. No record of his life has been read yet."
   ],
   events: [
     ["1746","Born about this year."],
@@ -1539,13 +1802,13 @@ const PEOPLE = {
   years: "born about 1766–1775",
   conf: "low",
   story: [
-    "Mary, called Polly, was a daughter of Thomas Grace of Hancock County. His 1806 will names her as Polly Melson. Her sister Comfort married John Simms, and in 1850 Mary was living in the Simms home.",
+    "Mary, called Polly, was a daughter of Thomas Grace of Hancock County. His 1806 will, read here only as a posted copy, names her as Polly Melson. Her sister Comfort married John Simms, and in 1850 Mary was living in the Simms home.",
     "She may not be Appleton’s mother. One source dates her marriage to November 1806, about five years after he was born."
   ],
   events: [
-    ["1766","Born between this year and 1775 in Maryland."],
-    ["1806","Named as Polly Melson in her father’s will, November 1."],
-    ["1850","Living in John Simms’s household in Georgia."]
+    ["1766","Born between this year and 1775 in Maryland, according to family trees."],
+    ["1806","Was named as Polly Melson in her father’s will on November 1."],
+    ["1850","Lived in John Simms’s household in Georgia."]
   ],
   next: "A marriage record. If it is dated 1806, she was Appleton’s stepmother.",
   src: [
@@ -1559,17 +1822,17 @@ const PEOPLE = {
   years: "about 1782–1864",
   conf: "high",
   story: [
-    "John moved from North Carolina to Hancock County, Georgia, and was in Coweta County by 1830. He married Comfort Grace in 1816, and wrote his will in December 1863.",
-    "He was a large slaveholder. The 1860 schedule lists 27 people held by John Simms of Coweta County, from babies of seven months to a man of 75, living in six houses. It does not give their names. The match to this John rests on the name and county."
+    "John held many people in slavery. The 1860 slave schedule lists 27 people held by a John Simms of Coweta County, from a baby of seven months to a man of 75. They lived in six houses. The schedule does not give their names. The match to this John rests on the name and county.",
+    "He came from North Carolina to Hancock County, Georgia, and was in Coweta County by 1830. He married Comfort Grace in 1816. His will, written in December 1863, names Penelope Houston among his grandchildren."
   ],
   events: [
     ["1782","Born about this year in North Carolina."],
     ["1805","Bought land in Hancock County, Georgia."],
     ["1816","Married Comfort Grace on September 16."],
-    ["1830","Living in Coweta County by this year."],
-    ["1860","Listed as holding 27 people in slavery in Coweta County."],
+    ["1830","Was living in Coweta County by this year."],
+    ["1860","Was listed as holding 27 people in slavery in Coweta County."],
     ["1863","Made his will in December."],
-    ["1864","Died. The will was recorded in January."]
+    ["1864","His will was recorded in January, after his death."]
   ],
   next: "His 1863 will, which may name the people he held in slavery.",
   photos: [
@@ -1586,7 +1849,7 @@ const PEOPLE = {
   years: "born 1787",
   conf: "low",
   story: [
-    "Mary is believed to be John’s first wife. No record has been found. If she was, she had died by 1816, when John married Comfort Grace."
+    "Mary is believed to have been John’s first wife, but no record of this has been found. If she was, she had died by 1816, when John married Comfort Grace."
   ],
   events: [
     ["1787","Born."],
@@ -1603,7 +1866,8 @@ const PEOPLE = {
   years: "1767–1848",
   conf: "low",
   story: [
-    "Matthias is listed as John’s father on a grave page, and in two printed histories of the Mount family. He was a child during the Revolution, so stories that he fought in it belong to an older man of the same name."
+    "A grave page and two printed histories of the Mount family list Matthias as John’s father.",
+    "He was a child during the Revolution. Stories that he fought in it belong to an older man of the same name."
   ],
   events: [
     ["1767","Born."],
@@ -1621,7 +1885,7 @@ const PEOPLE = {
   years: "1776–1805",
   conf: "low",
   story: [
-    "Elizabeth is listed as John’s mother on a grave page. It gives her a child born when she was only about 15, so this family needs checking. If the dates are right, she died at about 29, when John was three."
+    "A grave page lists Elizabeth as John’s mother. The same source gives her a child born when she was only about 15, so this family needs checking. If the dates are right, she died at about 29, when John was three."
   ],
   events: [
     ["1776","Born."],
@@ -1637,13 +1901,14 @@ const PEOPLE = {
   years: "1753–1830",
   conf: "low",
   story: [
-    "Hezekiah was a Baptist minister in the mountains of Lee County, Virginia. He was clerk of his church in 1801 and its pastor by 1816.",
-    "Volunteer pages say he served as a ranger from Westmoreland County, Pennsylvania, in the Revolution, and cite Daughters of the American Revolution patriot number A002942. That record has not been checked. He appears twice because two of his children are on this chart."
+    "Hezekiah was a Baptist minister in the mountains of Lee County, Virginia. Volunteer pages say he was clerk of his church in 1801 and its pastor by 1816.",
+    "The same kind of pages say he served as a ranger from Westmoreland County, Pennsylvania, in the Revolution. They cite Daughters of the American Revolution patriot number A002942, but that record has not been checked.",
+    "He appears twice because two of his children are on this chart."
   ],
   events: [
     ["1753","Born."],
-    ["1801","Clerk of a Baptist church in Lee County, Virginia."],
-    ["1816","Pastor of a church there."],
+    ["1801","Was clerk of a Baptist church in Lee County, Virginia."],
+    ["1816","Was pastor of a church there."],
     ["1830","Died."]
   ],
   next: "Lee County, Virginia, records.",
@@ -1657,7 +1922,8 @@ const PEOPLE = {
   years: "1766–1829",
   conf: "low",
   story: [
-    "Susan was the wife of a Baptist minister in Lee County, Virginia. She is also recorded as Sarah Susan Britton. She appears twice because two of her children are on this chart."
+    "Susan was the wife of a Baptist minister in Lee County, Virginia. Her name is also recorded as Sarah Susan Britton.",
+    "She appears twice because two of her children are on this chart."
   ],
   events: [
     ["1766","Born."],
@@ -1673,13 +1939,14 @@ const PEOPLE = {
   years: "1753–1830",
   conf: "low",
   story: [
-    "Hezekiah was a Baptist minister in the mountains of Lee County, Virginia. He was clerk of his church in 1801 and its pastor by 1816.",
-    "Volunteer pages say he served as a ranger from Westmoreland County, Pennsylvania, in the Revolution, and cite Daughters of the American Revolution patriot number A002942. That record has not been checked. He appears twice because two of his children are on this chart."
+    "Hezekiah was a Baptist minister in the mountains of Lee County, Virginia. Volunteer pages say he was clerk of his church in 1801 and its pastor by 1816.",
+    "The same kind of pages say he served as a ranger from Westmoreland County, Pennsylvania, in the Revolution. They cite Daughters of the American Revolution patriot number A002942, but that record has not been checked.",
+    "He appears twice because two of his children are on this chart."
   ],
   events: [
     ["1753","Born."],
-    ["1801","Clerk of a Baptist church in Lee County, Virginia."],
-    ["1816","Pastor of a church there."],
+    ["1801","Was clerk of a Baptist church in Lee County, Virginia."],
+    ["1816","Was pastor of a church there."],
     ["1830","Died."]
   ],
   next: "Lee County, Virginia, records.",
@@ -1693,7 +1960,8 @@ const PEOPLE = {
   years: "1766–1829",
   conf: "low",
   story: [
-    "Susan was the wife of a Baptist minister in Lee County, Virginia. She is also recorded as Sarah Susan Britton. She appears twice because two of her children are on this chart."
+    "Susan was the wife of a Baptist minister in Lee County, Virginia. Her name is also recorded as Sarah Susan Britton.",
+    "She appears twice because two of her children are on this chart."
   ],
   events: [
     ["1766","Born."],
@@ -1709,12 +1977,12 @@ const PEOPLE = {
   years: "about 1760–1815",
   conf: "medium",
   story: [
-    "Robert’s will, dated January 1815, is in Hancock County, Georgia. A summary says it left his wife Sallie land and the use of five enslaved people for her lifetime.",
-    "A family tree says he served in the Revolution under Captain John Dickinson, his wife’s father. That has not been checked."
+    "Robert made his will in Hancock County, Georgia, in January 1815. A summary of it says he left his wife Sallie land and the use of five enslaved people for the rest of her life.",
+    "A family tree says he served in the Revolution under Captain John Dickinson, Sallie’s father. That has not been checked."
   ],
   events: [
     ["1760","Born about this year."],
-    ["1815","Made his will in January in Hancock County, Georgia. Died the same year."]
+    ["1815","Made his will in January in Hancock County, Georgia, and died the same year."]
   ],
   next: "The page image of his 1815 will.",
   src: [
@@ -1728,223 +1996,17 @@ const PEOPLE = {
   years: "about 1762–1850",
   conf: "medium",
   story: [
-    "Sarah, called Sallie, was widowed in 1815 and lived 35 more years. A family tree says she spent her last years in Coweta County with her son Brittain, and died in June 1850 at about 87."
+    "Sarah was called Sallie. She was widowed in 1815 and lived about 35 more years. A summary of her husband’s will says he left her land and the use of five enslaved people for her lifetime.",
+    "A family tree says she spent her last years in Coweta County with her son Brittain, and died in June 1850 at about 87."
   ],
   events: [
     ["1762","Born about this year in North Carolina."],
-    ["1815","Widowed."],
+    ["1815","Was widowed."],
     ["1850","Died about this year."]
   ],
   src: [
     ["WikiTree","https://www.wikitree.com/wiki/Simms-905"],
     ["WikiTree","https://www.wikitree.com/wiki/Simms-725"]
-  ]
-},
-16: {
-  key: "william-rood-gasgarth",
-  line: "gasgarth",
-  given: "William Rood",
-  last: "Gasgarth",
-  years: "1876–1927",
-  conf: "high",
-  story: [
-    "William was registered at birth under another surname. His mother Jane was twice widowed and had married a man named Blackler; the baby was entered as William Rood Blackler at Southampton in 1876. By the time he was five he was living as William Gasgarth, the name of his mother’s earlier husband, in a hotel his mother kept in St Peter Port, Guernsey.",
-    "He appears to have served in the Royal Navy under his birth name. He crossed to America in 1910, sold on the road out of Springfield, then joined the Boston and Waltham fire departments. In 1920 he was a fireman at 85 Pond Street in Waltham, with his Irish wife Mae, two stepsons and his small son Donald.",
-    "About 1925 the family moved to Toronto, where he was a stationary engineer at Canada Life. He seems to have died there in 1927, aged about 51, and Mae is listed as a widow the next year."
-  ],
-  events: [
-    ["1876","Born March 29 and registered at Southampton as William Rood Blackler."],
-    ["1881","Aged 5 at the York Hotel, St Peter Port, Guernsey, with his widowed mother."],
-    ["1891","Aged 15, a scholar at the Albion Hotel, St Peter Port."],
-    ["1904","Entered the Royal Navy as William Rood Blackler, service number SS101034."],
-    ["1910","Came to the United States."],
-    ["1915","A commercial traveller in Springfield, Massachusetts, then moved to Boston."],
-    ["1916","A fireman in Boston."],
-    ["1920","Aged 44, a fireman in Waltham with Mae, stepsons William and Clement Douglas, and Donald, 2."],
-    ["1925","A stationary engineer at Canada Life, living on Mutual Street in Toronto."],
-    ["1927","Died in York, Ontario, by an index entry spelled Gargarth. Mae is called a widow from 1928."]
-  ],
-  next: "The 1927 Ontario death registration, and the 1876 birth certificate that should name his father.",
-  photos: [
-    ["A16-1920","1920 census, Waltham: William, Mae, the two Douglas stepsons and Donald","strip"]
-  ],
-  src: [
-    ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
-    ["Waltham listing, 1921","https://archive.org/details/walthamannuallis1921walt/page/n36"],
-    ["Royal Navy record","https://discovery.nationalarchives.gov.uk/details/r/D7086557"]
-  ]
-},
-17: {
-  key: "mae-lawler",
-  line: "gasgarth",
-  given: "Mae Theresa",
-  last: "Lawler",
-  conf: "high",
-  story: [
-    "Mae was born in Ireland about 1891 and came to America in 1908, when she was about 17. She had two sons, William and Clement Douglas, born in Vermont about 1912, before she married William Gasgarth.",
-    "In 1920 she was keeping house in Waltham, Massachusetts, with four boys. She followed her husband to Toronto and was widowed there about 1927. She kept the house on Mutual Street for years afterwards."
-  ],
-  events: [
-    ["1891","Born about this year in Ireland."],
-    ["1908","Came to the United States."],
-    ["1912","Her sons William and Clement Douglas born in Vermont."],
-    ["1917","Her son Donald born in Boston."],
-    ["1920","Aged 28, at 85 Pond Street, Waltham, with her husband and four sons."],
-    ["1928","Listed in Toronto as the widow of William, on Mutual Street."]
-  ],
-  next: "Her first marriage, to a Douglas, and her Irish birthplace.",
-  photos: [
-    ["A16-1920","1920 census, Waltham: Mae on the second line, born Ireland, arrived 1908","strip"]
-  ],
-  src: [
-    ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"]
-  ]
-},
-32: {
-  key: "john-blackler",
-  line: "gasgarth",
-  given: "John",
-  last: "Blackler",
-  conf: "medium",
-  open: true,
-  story: [
-    "John Blackler married William’s mother Jane at St Mary’s, Walton, Liverpool, in 1875. Their son was registered the next summer at Southampton as William Rood Blackler. Peter Gasgarth, whose surname the boy later used, had died two years before the wedding and cannot be the father.",
-    "Nothing else about him is proven. By 1881 Jane was calling herself a widow again and using the Gasgarth name. Two Devon-born seamen called John Blackler held certificates at Guernsey and Liverpool in the 1850s, and one of them may be the man, but no record joins either to Jane."
-  ],
-  events: [
-    ["1875","Married Jane Gasgarth at St Mary’s, Walton, Liverpool."],
-    ["1876","His son William Rood Blackler born at Southampton in the summer."],
-    ["1881","Jane is living in Guernsey as a widow under the name Gasgarth."]
-  ],
-  next: "The 1875 marriage certificate, which gives his age, trade and father’s name.",
-  leads: [
-    {"conf":"low","chain":["John Blackler, master mariner, born Harberton 1824","John Blackler who married Jane Rood"],"note":"He was certified as a master at Guernsey in 1850, which is where Jane later kept hotels. A second candidate, born Torbryan in 1832, took a mate’s certificate at Liverpool in 1854 and is closer to her age. Neither is tied to her by any record.","src":[["Crew list index, masters","https://crewlist.org.uk/people/BT124masters"]]}
-  ],
-  src: [
-    ["Lancashire marriage index","https://www.lancashirebmd.org.uk/"],
-    ["FreeBMD","https://www.freebmd.org.uk/cgi/search.pl"]
-  ]
-},
-33: {
-  key: "jane-rood",
-  line: "gasgarth",
-  given: "Jane",
-  last: "Rood",
-  years: "about 1835–1901",
-  conf: "high",
-  story: [
-    "Jane was a sea captain’s daughter from Liverpool who married three times. Thomas Belcher died young and left her with three children. In 1869 she married Peter Gasgarth and had three more, then Peter died in 1873. She married John Blackler in 1875 and had William the next year.",
-    "By 1881 she was in Guernsey, calling herself a widow again and keeping the York Hotel in St Peter Port, with children of two or three fathers under one roof. Ten years later she was running the Albion Hotel. She died in Guernsey in 1901 and is buried at Foulon Cemetery."
-  ],
-  events: [
-    ["1835","Born about this year in West Derby, Liverpool."],
-    ["1851","Married Thomas Belcher at Walton in December."],
-    ["1861","A widow living at her father’s house on West Derby Road."],
-    ["1869","Married Peter Gasgarth at St Mary’s, Birkenhead, in January."],
-    ["1873","Peter died."],
-    ["1875","Married John Blackler at Walton."],
-    ["1881","Hotel keeper at the York Hotel, St Peter Port, Guernsey."],
-    ["1891","Hotel keeper at the Albion Hotel, St Peter Port."],
-    ["1901","Died in Guernsey, buried at Foulon Cemetery."]
-  ],
-  next: "The Guernsey census images, to replace the typed copies used here.",
-  src: [
-    ["Compiled family tree","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"],
-    ["Liverpool Mercury marriage notices, 1869","http://www.old-merseytimes.co.uk/marriages1869.html"]
-  ]
-},
-66: {
-  key: "william-rood-captain",
-  line: "gasgarth",
-  given: "William",
-  last: "Rood",
-  years: "about 1810–1876",
-  conf: "medium",
-  story: [
-    "William was born at Hamble in Hampshire, a village on the water, and went to sea. He settled in Liverpool, and in 1851 the Board of Trade gave him a master’s certificate, number 52,312, on the strength of his service. The register notes that in 1855 and 1856 he had charge of a tender.",
-    "He was still called a master mariner at 70, living on West Derby Road. He died in January 1876, two months before his grandson William was born."
-  ],
-  events: [
-    ["1810","Born at Hamble, Hampshire."],
-    ["1834","Married Matilda Pugh at Port Glasgow in January."],
-    ["1841","A mariner living in Toxteth, Liverpool."],
-    ["1851","Certified as a master at Liverpool, certificate 52,312."],
-    ["1855","In command of a tender, and again in 1856."],
-    ["1871","A master mariner at 191 West Derby Road."],
-    ["1876","Died January 16 in West Derby."]
-  ],
-  next: "His ships before 1851, and the Port Glasgow marriage entry.",
-  photos: [
-    ["A66-1851","His master’s certificate entry: born at “Amble”, Hampshire, 1810, certified at Liverpool","strip"]
-  ],
-  src: [
-    ["Crew list index, masters","https://crewlist.org.uk/people/BT124masters"],
-    ["Compiled family tree","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"]
-  ]
-},
-67: {
-  key: "matilda-pugh",
-  line: "gasgarth",
-  given: "Matilda",
-  last: "Pugh",
-  years: "about 1814–1878",
-  conf: "medium",
-  story: [
-    "Matilda married a young mariner at Port Glasgow in 1834 and raised a family in Liverpool while he was at sea. Seven children are recorded, and two of them died as infants in 1840.",
-    "The censuses do not agree about where she came from. Two say Brighton and one says Bilston in Staffordshire. She outlived her husband by two years."
-  ],
-  events: [
-    ["1814","Born about this year, in Brighton or Bilston."],
-    ["1834","Married William Rood at Port Glasgow."],
-    ["1835","Her daughter Jane born."],
-    ["1840","Two of her children died."],
-    ["1878","Died September 12 in West Derby."]
-  ],
-  next: "The 1834 Port Glasgow marriage entry, which should name her parents.",
-  src: [
-    ["Compiled family tree","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"]
-  ]
-},
-132: {
-  key: "william-henry-rood",
-  line: "gasgarth",
-  given: "William Henry",
-  last: "Rood",
-  years: "1790–1836",
-  conf: "low",
-  story: [
-    "William Henry was baptised at Hamble in Hampshire in 1790 and married at Alverstoke, across the water from Portsmouth, in 1809. Four children are recorded. One of them, George James, became a mariner and drowned in the Mersey many years later.",
-    "He was buried at St Mary’s, Southampton, in 1836. Everything here comes from one compiled family tree; the parish registers have not been seen."
-  ],
-  events: [
-    ["1790","Baptised at Hamble on August 15."],
-    ["1809","Married Eleanor Lawrence at Alverstoke in June."],
-    ["1836","Buried at St Mary’s, Southampton, in November."]
-  ],
-  next: "The Hampshire parish registers themselves.",
-  src: [
-    ["Compiled family tree","https://attagab.co.uk/fam16347.html"]
-  ]
-},
-133: {
-  key: "eleanor-lawrence",
-  line: "gasgarth",
-  given: "Eleanor",
-  last: "Lawrence",
-  years: "about 1791–1822",
-  conf: "low",
-  story: [
-    "Eleanor married at Alverstoke in 1809 and had at least four children in Hampshire villages along the Solent. She was buried at Titchfield in January 1822, while the children were still small.",
-    "Her parents are unknown. This rests on one compiled family tree."
-  ],
-  events: [
-    ["1809","Married William Henry Rood at Alverstoke."],
-    ["1813","Her daughter Eleanor born."],
-    ["1822","Buried at Titchfield on January 23."]
-  ],
-  next: "Her baptism and her parents’ names.",
-  src: [
-    ["Compiled family tree","https://attagab.co.uk/fam16347.html"]
   ]
 },
 };

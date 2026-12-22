@@ -149,27 +149,27 @@ dialog button:focus-visible { outline-color:#fff; }
 </head>
 <body>
 <main class="page">
-  <section id="chart" aria-label="Ancestor chart">
+  <section id="chart" aria-label="Family tree chart">
     <header class="top">
       <div><h1>The Gasgarth family</h1><p class="intro">Pick anyone to read about their life. Each color is one family line.</p></div>
       <div class="find">
         <label for="q">Find a person, place or job</label>
         <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Try “blacksmith”" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
-        <ul class="hits" id="hits" role="listbox" aria-label="Matches" hidden></ul>
+        <ul class="hits" id="hits" role="listbox" aria-label="Search results" hidden></ul>
       </div>
     </header>
-    <ul class="legend" id="legend" aria-label="Family line colors"></ul>
+    <ul class="legend" id="legend" aria-label="Which color is which family"></ul>
     <div class="bar" id="bar" hidden><button class="btn" id="home">Back to Connor</button><p id="where"></p></div>
     <div class="scroller" id="scroller"><div class="tree" id="tree" role="group" aria-label="Ancestors, up to five generations at a time"></div></div>
   </section>
   <article class="person" id="person" aria-live="polite"></article>
-  <section class="more" id="more" aria-label="Lists"></section>
+  <section class="more" id="more" aria-label="Everyone on the chart and open questions"></section>
 </main>
 <dialog id="big" aria-label="Larger picture"><div class="zoom" tabindex="0"><img alt=""></div><p></p><form method="dialog"><button>Close</button></form></dialog>
 <script src="people.js"></script>
 <script>
 const LINES={gasgarth:'Gasgarth',overman:'Overman',austin:'Austin',datz:'Datz',babul:'Babul',houston:'Houston',rich:'Rich',unknown:'Birth surname unknown'};
-const SURE={high:'Records back up this place in the family.',medium:'This place in the family is likely. One more record would confirm it.',low:'This is an unconfirmed lead. Treat it as a guess until a record backs it.'};
+const SURE={high:'Confirmed. Records back up this place in the family.',medium:'Likely, but not confirmed. One more record would settle it.',low:'Only a guess so far. No record has confirmed it yet.'};
 const GENS=['You','Parents','Grandparents','Great-grandparents','Great-great-grandparents'];
 const $=id=>document.getElementById(id);
 const tree=$('tree'), scroller=$('scroller'), panel=$('person'), big=$('big'), q=$('q'), hits=$('hits');
@@ -229,20 +229,20 @@ function drawTree(){
       +'<b>'+p.given+'</b><span class="last">'+p.last+'</span>'+(p.years?'<span>'+p.years+'</span>':'')
       +(p.face?'<img src="records/'+p.face+'.jpg" alt="">':'')+'</button>';
   }).join('');
-  const older=cut.map(n=>'<button class="older" data-focus="'+n+'" title="Show older ancestors" style="left:'+(left(n)+w+6)+'px;top:'+(mid(n)-22)+'px" aria-label="Show older ancestors of '+PEOPLE[n].name+'"></button>').join('');
+  const older=cut.map(n=>'<button class="older" data-focus="'+n+'" title="Show their ancestors" style="left:'+(left(n)+w+6)+'px;top:'+(mid(n)-22)+'px" aria-label="Show the ancestors of '+PEOPLE[n].name+'"></button>').join('');
   tree.style.width=cols*w+(cols-1)*gap+(cut.length?OLDER:0)+'px';
   tree.style.height=Math.max(...shown.map(n=>pos[n].y))+CARD_H+8+'px';
   tree.innerHTML='<svg aria-hidden="true">'+edges+'</svg>'+captions+cards+older;
   $('bar').hidden=focus===1;
-  $('where').textContent='Showing '+PEOPLE[focus].name+' and older ancestors.';
+  $('where').textContent='Showing '+PEOPLE[focus].name+' and their ancestors.';
 }
-const pics=(list,cls)=>list.length?'<div class="photos'+cls+'">'+list.map(([f,c,kind])=>'<button'+(kind?' class="'+kind+'"':'')+' data-photo="'+f+'" data-cap="'+c+'" aria-label="Enlarge: '+c+'"><img src="records/'+f+'.jpg" alt="'+c+'" loading="lazy"></button>').join('')+'</div>':'';
+const pics=(list,cls)=>list.length?'<div class="photos'+cls+'">'+list.map(([f,c,kind])=>'<button'+(kind?' class="'+kind+'"':'')+' data-photo="'+f+'" data-cap="'+c+'" aria-label="Enlarge picture: '+c+'"><img src="records/'+f+'.jpg" alt="'+c+'" loading="lazy"></button>').join('')+'</div>':'';
 const go=(n,label)=>'<button class="go" data-n="'+n+'">'+(label||PEOPLE[n].name)+'</button>';
 const links=src=>src.map(([t,u])=>'<a href="'+u+'" target="_blank" rel="noopener">'+t+'</a>').join(', ');
 const chain=c=>'<ol class="chain">'+c.map(s=>'<li>'+s+'</li>').join('')+'</ol>';
 function pathHTML(n){
   const line=[]; for(let k=n;k>=1;k>>=1) line.unshift(k);
-  return '<ol class="path" aria-label="How you descend from this person">'+line.map(k=>'<li>'+(k===n?'<b>'+PEOPLE[k].given+'</b>':go(k,k===1?'You':PEOPLE[k].given))+'</li>').join('')+'</ol>';
+  return '<ol class="path" aria-label="Your line back to this person">'+line.map(k=>'<li>'+(k===n?'<b>'+PEOPLE[k].given+'</b>':go(k,k===1?'You':PEOPLE[k].given))+'</li>').join('')+'</ol>';
 }
 function personHTML(n){
   const p=PEOPLE[n], row=(t,v)=>v?'<div><dt>'+t+': </dt><dd>'+v+'</dd></div>':'', parents=parentsOf(n).map(k=>go(k)).join(' and ');
@@ -255,9 +255,9 @@ function personHTML(n){
     +(p.events?'<h3>Life events</h3><ol class="events">'+p.events.map(([y,t])=>'<li><b>'+y+'</b><span>'+t+'</span></li>').join('')+'</ol>':'')
     +(records.length?'<h3>Records</h3>'+pics(records,' records'):'')
     +'<h3>Family</h3><dl class="kin">'+row('Parents',parents)+row('Partner',n>1&&PEOPLE[n^1]&&go(n^1))+row('Child',n>1&&go(n>>1))+'</dl>'
-    +(climb?'<p><button class="btn" data-focus="'+n+'">Show older ancestors</button></p>':'')
-    +(p.conf||p.src?'<h3>How we know</h3><div class="proof">'+(p.conf?'<p>'+SURE[p.conf]+'</p>':'')+(p.next?'<p><b>Next to find:</b> '+p.next+'</p>':'')+(p.src?'<p><b>Sources:</b> '+links(p.src)+'</p>':'')+'</div>':'')
-    +(p.leads?'<h3>Possible connections</h3>'+p.leads.map(l=>'<div class="lead">'+chain(l.chain)+'<p>'+l.note+'</p>'+(l.src?'<p>'+links(l.src)+'</p>':'')+'</div>').join(''):'');
+    +(climb?'<p><button class="btn" data-focus="'+n+'">Show their ancestors</button></p>':'')
+    +(p.conf||p.src?'<h3>How we know</h3><div class="proof">'+(p.conf?'<p>'+SURE[p.conf]+'</p>':'')+(p.next?'<p><b>Still to find:</b> '+p.next+'</p>':'')+(p.src?'<p><b>Sources:</b> '+links(p.src)+'</p>':'')+'</div>':'')
+    +(p.leads?'<h3>Possible links, not proven</h3>'+p.leads.map(l=>'<div class="lead">'+chain(l.chain)+'<p>'+l.note+'</p>'+(l.src?'<p>'+links(l.src)+'</p>':'')+'</div>').join(''):'');
 }
 function show(n,push=true){
   selected=n;
@@ -301,14 +301,14 @@ q.addEventListener('keydown',e=>{
 });
 
 $('legend').innerHTML=Object.entries(LINES).map(([k,t])=>'<li><i class="dot" style="--c:var(--'+k+')"></i>'+t+'</li>').join('')
-  +'<li><details class="key"><summary>What the card styles mean</summary><ul>'
-  +'<li><i class="swatch" style="--c:var(--houston)"></i>Solid: backed by records, or likely</li>'
-  +'<li><i class="swatch low" style="--c:var(--houston)"></i>Pale, dashed line: a guess so far</li>'
+  +'<li><details class="key"><summary>How sure are we?</summary><ul>'
+  +'<li><i class="swatch" style="--c:var(--houston)"></i>Solid: confirmed or likely</li>'
+  +'<li><i class="swatch low" style="--c:var(--houston)"></i>Pale, dashed line: only a guess</li>'
   +'<li><i class="swatch open" style="--c:var(--gasgarth)"></i>Striped: we are not sure who this is</li></ul></details></li>';
 const entry=(n,top,sub)=>'<li><button data-n="'+n+'" style="'+color(n)+'"><i class="dot"></i><span style="all:unset"><b>'+top+'</b><span>'+sub+'</span></span></button></li>';
 const questions=ids.flatMap(n=>(PEOPLE[n].leads||[]).map(l=>entry(n,PEOPLE[n].name,l.chain.join(' to '))));
 $('more').innerHTML='<details><summary>Everyone on the chart <span>'+(listed.length-1)+' ancestors</span></summary><ul class="cols">'+listed.slice(1).map(n=>entry(n,PEOPLE[n].name,withYears(n))).join('')+'</ul></details>'
-  +'<details><summary>Open questions <span>'+questions.length+' leads to check</span></summary><p class="hint">Possible links that no record has proved.</p><ul class="cols">'+questions.join('')+'</ul></details>';
+  +'<details><summary>Open questions <span>'+questions.length+' possible links to check</span></summary><p class="hint">These might be true, but no record has proved them.</p><ul class="cols">'+questions.join('')+'</ul></details>';
 
 $('home').addEventListener('click',()=>reroot(1));
 document.addEventListener('click',e=>{
