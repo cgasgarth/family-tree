@@ -40,13 +40,25 @@ const ancestors = ids.map(n => {
     confidence: p.conf ?? 'high', childId: n > 1 ? `A-${n >> 1}` : null,
     parentIds: [2 * n, 2 * n + 1].filter(k => PEOPLE[k]).map(k => `A-${k}`),
     summary: [p.years, ...(p.story ?? []), p.src?.length ? 'Sources: ' + p.src.map(s => s[1]).join(' ') : ''].filter(Boolean).join(' '),
-    warmingEvidenceNeeded: p.next ?? '', updatedAt: now,
+    warmingEvidenceNeeded: p.next ?? '',
   };
 });
+
+// Keep the old timestamps where nothing else changed, so a rebuild with no edits
+// leaves the files byte for byte the same and the check in CI can compare them.
+const old = JSON.parse(fs.readFileSync(at('data/tree.json'), 'utf8'));
+const was = new Map((old.ancestors ?? []).map(a => [a.id, a]));
+let changed = ancestors.length !== (old.ancestors ?? []).length;
+for (const a of ancestors) {
+  const b = was.get(a.id);
+  const same = b && JSON.stringify({ ...b, updatedAt: 0 }) === JSON.stringify({ ...a, updatedAt: 0 });
+  a.updatedAt = same ? b.updatedAt : now;
+  if (!same) changed = true;
+}
 const count = f => ancestors.reduce((m, a) => ({ ...m, [f(a)]: (m[f(a)] ?? 0) + 1 }), {});
 const leaves = ancestors.filter(a => !a.parentIds.length);
 const stats = {
-  generatedAt: now, totalNodes: ancestors.length, maxGeneration: Math.max(...ancestors.map(a => a.generation)),
+  generatedAt: changed ? now : old.stats?.generatedAt ?? now, totalNodes: ancestors.length, maxGeneration: Math.max(...ancestors.map(a => a.generation)),
   byStatus: count(a => a.status), byConfidence: count(a => a.confidence), byGeneration: count(a => a.generation),
   terminalLeafCount: leaves.length, nonColdLeaves: leaves.filter(a => ['open', 'partial'].includes(a.status)).map(a => `${a.id} (${a.status})`), brokenDeps: [],
 };
