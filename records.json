@@ -1,5 +1,33 @@
 {
+ "A-1": [
+  {
+   "src": "records/A1-richmond.jpg",
+   "caption": "Connor Gasgarth, University of Richmond ETF Fund profile"
+  }
+ ],
+ "A-4": [
+  {
+   "src": "records/A4-ford.jpg",
+   "caption": "Don at his desk in Port Charlotte. Sun file photo, published in 2020"
+  },
+  {
+   "src": "records/A4-1963.jpg",
+   "caption": "Donald Gasgarth, Junior College of Broward County. Silver Sands, 1963, page 58"
+  },
+  {
+   "src": "records/A4-1962.jpg",
+   "caption": "Don kneels at the left with the Gunners. Silver Sands, 1962, page 116"
+  },
+  {
+   "src": "records/A4-1963-team.jpg",
+   "caption": "Donald stands in the middle of the back row with the Bad Guys intramural team. Silver Sands, 1963, page 133"
+  }
+ ],
  "A-6": [
+  {
+   "src": "records/A6-richard.jpg",
+   "caption": "Richard Ronald Datz Sr., portrait from his 2017 obituary"
+  },
   {
    "src": "records/A6-1.jpg",
    "caption": "Headstone, Georgia National Cemetery"
@@ -24,6 +52,10 @@
   }
  ],
  "A-8": [
+  {
+   "src": "records/A8-link.jpg",
+   "caption": "Toronto directory, 1946. Donald’s entry is above the Link entries from page 842. The last line places John, a painter, in apartment 34 at 414 Jarvis."
+  },
   {
    "src": "records/A16-1920.jpg",
    "caption": "Waltham census, 1920. Donald is the youngest boy in William and Mae’s household."
@@ -60,6 +92,14 @@
   }
  ],
  "A-10": [
+  {
+   "src": "records/A10-1931.jpg",
+   "caption": "Probably Earl Berton Overman. The yearbook names Earl Overman at Arsenal Technical High School, Indianapolis. The Arsenal Cannon, June 1931, page 24"
+  },
+  {
+   "src": "records/A10-1930-team.jpg",
+   "caption": "Earl sits in the middle of the front row with the 1929–30 basketball squad. The Arsenal Cannon, June 1930, page 40"
+  },
   {
    "src": "records/A10-1939.jpg",
    "caption": "Wedding notice, Peterborough Examiner, 19 April 1939"
@@ -211,6 +251,10 @@
  ],
  "A-31": [
   {
+   "src": "records/A31-sisters.jpg",
+   "caption": "Family photograph captioned “Tennie & Dollie Reece”. The names are those supplied with the photograph."
+  },
+  {
    "src": "records/A15-1930.jpg",
    "caption": "1930 census, Cobb County: Andrew and Betsy Rich with Mary E., age 18"
   },
@@ -337,6 +381,10 @@
  ],
  "A-63": [
   {
+   "src": "records/A63-lillian.jpg",
+   "caption": "Lillian Morris and Cassie Taylor Reece, as identified in the family photograph."
+  },
+  {
    "src": "records/A63-seated.jpg",
    "caption": "Family photo said to show Cassie Taylor Reece"
   },
@@ -405,6 +453,10 @@
  ],
  "A-124": [
   {
+   "src": "records/A124-stone.jpg",
+   "caption": "Weathered marker bearing the name Josiah Reece. The dates are difficult to read."
+  },
+  {
    "src": "records/A124-1867.jpg",
    "caption": "1867 voter list, Pickens County, with Josiah Reece"
   }
@@ -431,6 +483,20 @@
   {
    "src": "records/A230-1860-schedule.jpg",
    "caption": "1860 slave schedule. Lines 5 to 31, right side, list 27 people held by John Simms"
+  }
+ ],
+ "R-trevor": [
+  {
+   "src": "records/trevor-2024.jpg",
+   "caption": "Trevor Gasgarth, Amherst College baseball roster, 2024"
+  },
+  {
+   "src": "records/trevor-2023.jpg",
+   "caption": "Trevor Gasgarth, Amherst College baseball roster, 2023"
+  },
+  {
+   "src": "records/trevor-2022.jpg",
+   "caption": "Trevor Gasgarth, Amherst College baseball roster, 2022"
   }
  ],
  "R-jimmie-crain": [

@@ -4,11 +4,18 @@ const PEOPLE = {
   living: true,
   key: "connor",
   line: "gasgarth",
+  face: "A1-richmond",
   given: "Connor",
   last: "Gasgarth",
   story: [
     "This chart holds 80 of your ancestors, across nine generations counting you. One of them put a doughnut machine in his shop window and drew such crowds that the police ordered him to stop. Another worked in a Rhode Island iron foundry and was later found drowned in New York’s East River. There is also a mill girl who was spinning cotton at ten, and there are soldiers from both sides of the Civil War.",
     "Your mother’s Houston and Rich lines and your father’s Overman line are the best documented, while the Gasgarth line is still broken at one link, because the father of Donald Sr. is likely but not confirmed."
+  ],
+  photos: [
+    ["A1-richmond","Connor Gasgarth, University of Richmond ETF Fund profile"]
+  ],
+  src: [
+    ["Richmond ETF Fund team","https://www.uretf.com/current-managers"]
   ]
 },
 2: {
@@ -30,6 +37,7 @@ const PEOPLE = {
   living: true,
   key: "donald-sr",
   line: "gasgarth",
+  face: "A4-ford",
   given: "Donald",
   last: "Gasgarth Sr.",
   conf: "high",
@@ -39,8 +47,17 @@ const PEOPLE = {
   ],
   next: "Don’s Ontario birth registration or a birth certificate with parental information.",
   src: [
+    ["Silver Sands, 1963, p. 58","https://archive.org/details/silversands1963juni/page/n61"],
+    ["Silver Sands, 1962, p. 116","https://archive.org/details/silversands1962juni/page/n119"],
+    ["Silver Sands, 1963, p. 133","https://archive.org/details/silversands1963juni/page/n136"],
     ["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],
     ["Daily Sun, 2020","https://www.yoursun.com/charlotte/long-time-gasgarth-ford-dealership-sold-employees-to-remain/article_c1fd9fa4-4952-11eb-814b-3fde952e20d4.html"]
+  ],
+  photos: [
+    ["A4-ford","Don at his desk in Port Charlotte. Sun file photo, published in 2020"],
+    ["A4-1963","Donald Gasgarth, Junior College of Broward County. Silver Sands, 1963, page 58"],
+    ["A4-1962","Don kneels at the left with the Gunners. Silver Sands, 1962, page 116"],
+    ["A4-1963-team","Donald stands in the middle of the back row with the Bad Guys intramural team. Silver Sands, 1963, page 133"]
   ]
 },
 5: {
@@ -63,7 +80,7 @@ const PEOPLE = {
   given: "Richard Ronald",
   last: "Datz Sr.",
   years: "1936–2017",
-  face: "A6-1",
+  face: "A6-richard",
   conf: "high",
   story: [
     "Richard, known as Dick, served in the Marine Corps. He was born in Brooklyn, New York, and later settled in Marietta, Georgia.",
@@ -75,6 +92,7 @@ const PEOPLE = {
   ],
   next: "His parents are likely but rest on grave pages and an index. A birth record would confirm them.",
   photos: [
+    ["A6-richard","Richard Ronald Datz Sr., portrait from his 2017 obituary"],
     ["A6-1","Headstone, Georgia National Cemetery"]
   ],
   src: [
@@ -146,6 +164,7 @@ const PEOPLE = {
   ],
   next: "Don’s Ontario birth registration would be the most direct check. The 1958 divorce petition may also name children.",
   photos: [
+    ["A8-link","Toronto directory, 1946. Donald’s entry is above the Link entries from page 842. The last line places John, a painter, in apartment 34 at 414 Jarvis.","doc"],
     ["A16-1920","Waltham census, 1920. Donald is the youngest boy in William and Mae’s household.","strip"],
     ["A8-1938","Toronto directory, 1938. Donald and Mary, widow of William, share a home and telephone.","doc"],
     ["A8-1944","Toronto directory, 1944. Donald at Concord Floral and in apartment 34 on Jarvis Street.","doc"],
@@ -154,6 +173,7 @@ const PEOPLE = {
     ["A8-1960","Boston residents, 1960. The column headings and Donald’s row show his birth year, hotel work and previous residence in Illinois.","doc"]
   ],
   leads: [
+    {"conf":"low","chain":["John Link, painter","Donald Gasgarth’s Toronto household"],"note":"Toronto’s 1946 directory lists John Link and Donald Gasgarth at the same apartment. The 1945 index text gives the same address. The directory does not say how they knew each other or whether they were related.","src":[["Donald, 1946, p. 515","https://archive.org/details/torontocitydirectory1946/page/n684"],["John Link, 1946, p. 842","https://archive.org/details/torontocitydirectory1946/page/n1009"],["Link entries, 1945","https://archive.org/details/torontocitydirectory1945/page/n1027"]]},
     {"conf":"medium","chain":["Donald John Gasgarth (1917–1994)","Donald Gasgarth Sr."],"note":"The Toronto listings connect Donald and Betty to the same apartment in successive years. The Florida index connects a couple of those names, and the Buckley obituary connects Bette’s household with Don. None of these records names the Toronto salesman as Don’s father.","src":[["Toronto directory, 1952","https://archive.org/details/torontocitydirectory1952/page/n744"],["Florida divorce index, 1958","https://www.ancestry.com/search/collections/8837/records/594782"],["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],["Ontario birth records","https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate"],["Broward County court records","https://www.browardclerk.org/GeneralInformation/RecordsRequest"]]}
   ],
   src: [
@@ -206,6 +226,7 @@ const PEOPLE = {
 },
 10: {
   line: "overman",
+  face: "A10-1931",
   given: "Earl Berton",
   last: "Overman",
   years: "1913–1998",
@@ -227,10 +248,14 @@ const PEOPLE = {
   ],
   next: "Berle’s birth record or the 1950 census would confirm that he is Berle’s father.",
   photos: [
+    ["A10-1931","Probably Earl Berton Overman. The yearbook names Earl Overman at Arsenal Technical High School, Indianapolis. The Arsenal Cannon, June 1931, page 24"],
+    ["A10-1930-team","Earl sits in the middle of the front row with the 1929–30 basketball squad. The Arsenal Cannon, June 1930, page 40"],
     ["A10-1939","Wedding notice, Peterborough Examiner, 19 April 1939","doc"],
     ["A10-1","Shared marker, Lakeview Memorial Gardens, Avon Park"]
   ],
   src: [
+    ["Arsenal Cannon, 1931","https://archive.org/details/arsenalcannonjun37unse/page/n25"],
+    ["Arsenal Cannon, 1930","https://archive.org/details/arsenalcannonjun3516unse/page/n41"],
     ["Indianapolis directory, 1939","https://archive.org/details/polksindianapoli1939unse"],
     ["Peterborough Examiner, 19 April 1939","https://archive.org/details/peterboroughexaminer1935110719351219"],
     ["Indianapolis directory, 1949","https://archive.org/details/polksindianapoli1949unse"],
@@ -706,6 +731,7 @@ const PEOPLE = {
   ]
 },
 31: {
+  face: "A31-reeces",
   given: "Bessie Melinda",
   last: "Reece",
   full: "Bessie Melinda “Dollie” Reece Rich",
@@ -726,6 +752,7 @@ const PEOPLE = {
   ],
   next: "Her 1906 marriage record from Pickens County.",
   photos: [
+    ["A31-sisters","Family photograph captioned “Tennie & Dollie Reece”. The names are those supplied with the photograph."],
     ["A15-1930","1930 census, Cobb County: Andrew and Betsy Rich with Mary E., age 18","strip"],
     ["A31-1900","1900 census, Fulton County: Solomon and Catherine Reece with Dollie, age 10, a mill spinner","strip"],
     ["A31-1976","Death certificate, January 1976, naming her parents","doc"],
@@ -1053,6 +1080,7 @@ const PEOPLE = {
   ]
 },
 60: {
+  face: "A60-james",
   given: "James Riley",
   last: "Rich",
   years: "1864–1928",
@@ -1085,6 +1113,7 @@ const PEOPLE = {
   ]
 },
 61: {
+  face: "A61-martha",
   given: "Martha Ellen",
   last: "Green",
   years: "1865–1940",
@@ -1148,7 +1177,7 @@ const PEOPLE = {
   last: "Taylor",
   full: "Catherine “Cassie” Taylor Reece",
   years: "1851–1933",
-  face: "A63-seated",
+  face: "A63-portrait",
   conf: "high",
   story: [
     "Cassie had fourteen children. She could not read or write.",
@@ -1163,6 +1192,7 @@ const PEOPLE = {
   ],
   next: "The 1860 census of the Taylor household in Pickens County.",
   photos: [
+    ["A63-lillian","Lillian Morris and Cassie Taylor Reece, as identified in the family photograph."],
     ["A63-seated","Family photo said to show Cassie Taylor Reece"],
     ["A63-portrait","Family photo said to show Cassie Taylor Reece in old age"],
     ["A31-1900","1900 census, Fulton County: the Reece household","strip"],
@@ -1579,9 +1609,11 @@ const PEOPLE = {
   ],
   next: "A page image of the 1870 census, to confirm Solomon as his son.",
   photos: [
+    ["A124-stone","Weathered marker bearing the name Josiah Reece. The dates are difficult to read."],
     ["A124-1867","1867 voter list, Pickens County, with Josiah Reece","strip"]
   ],
   src: [
+    ["FamilySearch, Josiah Reece","https://ancestors.familysearch.org/en/LJ51-6Y9"],
     ["1860 census, typed copy","http://files.usgwarchives.net/ga/pickens/census/1860/pg00922.txt"],
     ["Find a Grave","https://www.findagrave.com/memorial/33603567"]
   ]
@@ -2049,11 +2081,20 @@ const PEOPLE = {
 const RELATIVES = {
   trevor: {
     living: true,
+    face: "trevor-2024",
     given: "Trevor",
     last: "Gasgarth",
     role: "Brother",
     parents: [2, 3],
-    story: ["Trevor and Connor are the sons of Donald Gasgarth Jr. and Valarie Datz Gasgarth."]
+    story: ["Trevor and Connor are the sons of Donald Gasgarth Jr. and Valarie Datz Gasgarth."],
+    photos: [
+      ["trevor-2024","Trevor Gasgarth, Amherst College baseball roster, 2024"],
+      ["trevor-2023","Trevor Gasgarth, Amherst College baseball roster, 2023"],
+      ["trevor-2022","Trevor Gasgarth, Amherst College baseball roster, 2022"]
+    ],
+    src: [
+      ["Amherst College Athletics, roster and seasons","https://athletics.amherst.edu/sports/baseball/roster/trevor-gasgarth/16348"]
+    ]
   },
   "kathleen-cronin": {
     given: "Kathleen Eleanor",
