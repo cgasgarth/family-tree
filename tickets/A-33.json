@@ -1,0 +1,22 @@
+{
+  "id": "A-33",
+  "ahnentafel": 33,
+  "generation": 6,
+  "relation": "",
+  "title": "Jane Rood (about 1835-1901)",
+  "status": "partial",
+  "confidence": "high",
+  "dependsOn": [
+    "A-16"
+  ],
+  "blocks": [
+    "A-66",
+    "A-67"
+  ],
+  "assignee": null,
+  "summary": "Daughter of Capt. William Rood of Liverpool. Married Thomas Belcher 1851, Peter Gasgarth 1869 (St Mary s Birkenhead, newspaper notice), John Blackler 1875. Hotel keeper at the York Hotel then the Albion Hotel, St Peter Port, Guernsey, 1881 and 1891. Died in Guernsey 1901, buried at Foulon Cemetery. Census detail comes from a compiled tree; images not seen.",
+  "warmWith": "The Guernsey census images.",
+  "nodeFile": "",
+  "createdAt": "2026-12-22T21:32:14.585Z",
+  "updatedAt": "2026-12-22T21:32:31.947Z"
+}

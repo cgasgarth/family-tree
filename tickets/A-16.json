@@ -1,0 +1,22 @@
+{
+  "id": "A-16",
+  "ahnentafel": 16,
+  "generation": 5,
+  "relation": "",
+  "title": "William Rood Gasgarth (1876-1927)",
+  "status": "partial",
+  "confidence": "high",
+  "dependsOn": [
+    "A-8"
+  ],
+  "blocks": [
+    "A-32",
+    "A-33"
+  ],
+  "assignee": null,
+  "summary": "Registered at birth as William Rood Blackler, Southampton, Jun qtr 1876 (FreeBMD index). Raised as William Gasgarth in his mother Jane s Guernsey hotels (1881 and 1891 census, typed transcriptions). Royal Navy SS101034 as Blackler (TNA catalogue entry). To the US 1910; Springfield 1915; Boston fireman 1916; Waltham fire department 1920 (census image read). Toronto stationary engineer at Canada Life 1925-27. Probable death: William Read Gargarth, York, Ontario, 1927 (index only).",
+  "warmWith": "The 1927 Ontario death registration and the 1876 birth certificate.",
+  "nodeFile": "",
+  "createdAt": "2026-12-22T21:32:14.500Z",
+  "updatedAt": "2026-12-22T21:32:31.855Z"
+}

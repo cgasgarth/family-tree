@@ -1,0 +1,19 @@
+{
+  "id": "A-32",
+  "ahnentafel": 32,
+  "generation": 6,
+  "relation": "",
+  "title": "John Blackler",
+  "status": "open",
+  "confidence": "medium",
+  "dependsOn": [
+    "A-16"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "summary": "Married Jane Gasgarth at St Mary s Walton, Liverpool, in 1875 (Lancashire BMD index names both). Their son was registered as William Rood Blackler at Southampton in 1876. Peter Gasgarth died in 1873 and cannot be the father. Nothing else is proven. Two Devon-born seamen of the name are low-confidence candidates. Jane was calling herself a widow again by 1881.",
+  "warmWith": "The 1875 marriage certificate: his age, trade and father.",
+  "nodeFile": "",
+  "createdAt": "2026-12-22T21:32:14.558Z",
+  "updatedAt": "2026-12-22T21:32:31.918Z"
+}

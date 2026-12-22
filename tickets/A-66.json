@@ -1,0 +1,19 @@
+{
+  "id": "A-66",
+  "ahnentafel": 66,
+  "generation": 7,
+  "relation": "",
+  "title": "Capt. William Rood (about 1810-1876)",
+  "status": "partial",
+  "confidence": "medium",
+  "dependsOn": [
+    "A-33"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "summary": "Born Hamble, Hampshire, about 1810. Master s certificate of service 52312, Liverpool, 1851, born Amble (Hamble), Hants (image read). In command of a tender 1855 and 1856. Mariner in Toxteth 1841, master mariner on West Derby Road 1871. Married Matilda Pugh at Port Glasgow 1834. Died 16 Jan 1876, two months before his grandson was born.",
+  "warmWith": "His ships before 1851 and the Port Glasgow marriage entry.",
+  "nodeFile": "",
+  "createdAt": "2026-12-22T21:32:14.612Z",
+  "updatedAt": "2026-12-22T21:32:31.976Z"
+}

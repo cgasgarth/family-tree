@@ -3,17 +3,20 @@
   "ahnentafel": 8,
   "generation": 4,
   "relation": "Paternal great-grandfather",
-  "title": "Donald Gasgarth (probably Donald John)",
+  "title": "Donald John Gasgarth (1917-1994)",
   "status": "partial",
   "confidence": "medium",
   "dependsOn": [
     "A-4"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-16",
+    "A-17"
+  ],
   "assignee": null,
-  "summary": "Probably Donald Gasgarth, likely Donald John Gasgarth (3 Mar 1917 - 15 Apr 1994, Boston; buried St Joseph Cemetery, West Roxbury). Bette L. Gasgarth divorced Donald Gasgarth in Broward County, Florida, in Aug 1958 (Florida Divorce Index), and in 1971 she married William H. Buckley as Bette L. Gasgarth. The equation with Donald John rests on the unique surname and the Toronto directories (Donald 1940-51, Betty at the same address 1953-54); no record yet names him as Donald Sr’s father. Sources: https://www.ancestry.com/search/collections/8837/records/1460656 and https://www.ancestry.com/search/collections/3693/records/21567070",
-  "warmWith": "Ontario marriage registration for Donald Gasgarth and Betty/Bette about 1940-45, the 1958 Broward divorce file, or Don Sr’s birth registration.",
+  "summary": "Born 3 Mar 1917 Boston, son of William Rood Gasgarth and Mae Lawler (1920 census image, NUMIDENT). Taken to Canada as a child; 1938 Toronto directory puts him and his widowed mother Mary at 115 1/2 Mutual with one telephone (image read). Clerk then sec-treasurer, Concord Floral; marked act ser 1944-45; wholesale florist salesman to 1951. Divorced Betty Gasgarth, Broward County FL, Aug 1958 (index). Illinois Jan 1959; Boston hotels and kitchens 1960-74; died April 1994, buried 21 Jun, St Joseph Cemetery West Roxbury, a St Vincent de Paul lot. Toronto = Florida = Boston man: high. Father of Donald Sr.: medium, no record names a son.",
+  "warmWith": "A birth notice, obituary or probate naming his son, or the Ontario marriage registration about 1940-45.",
   "nodeFile": "",
   "createdAt": "2026-12-22T03:00:59.794Z",
-  "updatedAt": "2026-12-22T04:59:20.666Z"
+  "updatedAt": "2026-12-22T21:32:14.529Z"
 }
