@@ -251,7 +251,7 @@ function show(id, addToHistory = true) {
 
 function pick(id) {
   show(id);
-  if (narrow.matches) panel.scrollIntoView({ block: 'start' });
+  if (narrow.matches || panel.getBoundingClientRect().bottom < 100) panel.scrollIntoView({ block: 'start' });
 }
 
 function reroot(id) {
@@ -269,9 +269,11 @@ function showFromHash() {
 
 const plain = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const searchIndex = [...listedAncestors, ...relativeIds].map(id => {
-  const { name, years, role, story = [], events = [] } = people[id];
+  const { name, years, role, story = [], events = [], photos = [], leads = [] } = people[id];
   const details = id === ROOT ? [] : [years, role, ...story, ...events.flat()];
-  return { id, name: plain(name), all: plain([name, ...details].join(' ')) };
+  const captions = photos.map(([, caption]) => caption);
+  const questions = leads.flatMap(lead => lead.chain);
+  return { id, name: plain(name), all: plain([name, ...details, ...captions, ...questions].join(' ')) };
 });
 let activeHit = -1;
 
@@ -339,13 +341,23 @@ function listSection(title, count, entries, hint = '') {
   return `<details><summary>${title} <span>${count}</span></summary>${hint && `<p class="hint">${hint}</p>`}<ul class="cols">${entries.join('')}</ul></details>`;
 }
 
+function portraitGallery() {
+  const portraits = [...listedAncestors, ...relativeIds].filter(id => people[id].face);
+  const cards = portraits.map(id => {
+    const { name, face } = people[id];
+    return `<button data-id="${id}"><img loading="lazy" src="records/${face}.jpg" alt=""><span>${esc(name)}</span></button>`;
+  });
+  return `<details><summary>Family portraits <span>${cards.length} people</span></summary>
+    <div class="portraits">${cards.join('')}</div></details>`;
+}
+
 function drawLists() {
   $('legend').insertAdjacentHTML('afterbegin', Object.entries(LINES)
     .map(([line, name]) => `<li><i class="dot" style="--c:var(--${line})"></i>${name}</li>`).join(''));
   const ancestors = listedAncestors.filter(id => id !== ROOT);
   const questions = allIds.flatMap(id => (people[id].leads ?? []).map(lead => listEntry(id, lead.chain.join(' to '))));
-  $('more').innerHTML =
-    listSection('Your ancestors', ancestors.length + ' people', ancestors.map(id => listEntry(id, roleAndYears(id))))
+  $('more').innerHTML = portraitGallery()
+    + listSection('Your ancestors', ancestors.length + ' people', ancestors.map(id => listEntry(id, roleAndYears(id))))
     + listSection('Siblings and additional spouses', relativeIds.length + ' people', relativeIds.map(id => listEntry(id, roleAndYears(id))))
     + listSection('Open questions', questions.length + ' possible links to check', questions, 'These might be true, but no record has proved them.');
 }
