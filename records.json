@@ -87,6 +87,10 @@
    "caption": "1950 census, Cobb County: Leo and Mary Houston with Joyce, age 10"
   },
   {
+   "src": "records/A15-1930-marriage.jpg",
+   "caption": "Harvey Davis and Mary Rich, Cobb County marriage license 1831, July 26, 1930"
+  },
+  {
    "src": "records/A31-1976.jpg",
    "caption": "Dollie Rich’s death certificate, 1976. Mary Houston signs as “daughter”"
   }
@@ -397,6 +401,30 @@
   {
    "src": "records/A230-1860-schedule.jpg",
    "caption": "1860 slave schedule. Lines 5 to 31, right side, list 27 people held by John Simms"
+  }
+ ],
+ "R-jimmie-crain": [
+  {
+   "src": "records/A14-1930.jpg",
+   "caption": "1930 census, Cobb County, with Jimmie on the second line"
+  }
+ ],
+ "R-harvey-davis": [
+  {
+   "src": "records/A15-1930-marriage.jpg",
+   "caption": "Harvey Davis and Mary Rich, Cobb County marriage license 1831, July 26, 1930"
+  }
+ ],
+ "R-hannah-overman": [
+  {
+   "src": "records/A40-1850.jpg",
+   "caption": "Samuel and Hannah Overman in the 1850 census"
+  }
+ ],
+ "R-eunice-coker": [
+  {
+   "src": "records/A82-1880.jpg",
+   "caption": "Isaac and his wife on the first two lines of the 1880 census extract"
   }
  ]
 }

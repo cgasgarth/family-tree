@@ -1,6 +1,7 @@
 // One record per person. The number is the ancestor number: the father of n is 2n, the mother is 2n+1.
 const PEOPLE = {
 1: {
+  living: true,
   key: "connor",
   line: "gasgarth",
   given: "Connor",
@@ -11,12 +12,14 @@ const PEOPLE = {
   ]
 },
 2: {
+  living: true,
   key: "donald-jr",
   line: "gasgarth",
   given: "Donald",
   last: "Gasgarth Jr."
 },
 3: {
+  living: true,
   key: "valarie",
   line: "datz",
   given: "Valarie",
@@ -24,6 +27,7 @@ const PEOPLE = {
   full: "Valarie Datz Gasgarth"
 },
 4: {
+  living: true,
   key: "donald-sr",
   line: "gasgarth",
   given: "Donald",
@@ -38,6 +42,7 @@ const PEOPLE = {
   ]
 },
 5: {
+  living: true,
   key: "berle",
   line: "overman",
   given: "Berle",
@@ -60,7 +65,7 @@ const PEOPLE = {
   conf: "high",
   story: [
     "Richard, known as Dick, served in the Marine Corps. He was born in Brooklyn, New York, and later settled in Marietta, Georgia.",
-    "He and his wife, Joyce, share a grave site in Georgia National Cemetery."
+    "Richard and Joyce share a grave site in Georgia National Cemetery. Richard’s obituary names Felicidad Torres-Gomez as his surviving spouse."
   ],
   events: [
     ["1936","Born in Brooklyn, New York, on October 29."],
@@ -349,9 +354,12 @@ const PEOPLE = {
     ["A14-1","Shared marker, Kennesaw Memorial Park"],
     ["A15-1930","1930 census, Cobb County: Andrew and Betsy Rich with Mary E., age 18","strip"],
     ["A7-1950","1950 census, Cobb County: Leo and Mary Houston with Joyce, age 10","strip"],
+    ["A15-1930-marriage","Harvey Davis and Mary Rich, Cobb County marriage license 1831, July 26, 1930","doc"],
     ["A31-1976","Dollie Rich’s death certificate, 1976. Mary Houston signs as “daughter”","doc"]
   ],
   src: [
+    ["1930 marriage license","https://vault.georgiaarchives.org/digital/collection/countyfilm/id/315261"],
+    ["1935 marriage index","https://vault.georgiaarchives.org/digital/collection/countyfilm/id/313911"],
     ["Dollie’s death certificate, 1976","https://ancestors.familysearch.org/en/KD12-LPK"],
     ["1930 census, Rich household","https://archive.org/details/georgiacensus00reel347/page/n564"],
     ["Find a Grave","https://www.findagrave.com/memorial/80259618"]
@@ -2010,3 +2018,186 @@ const PEOPLE = {
   ]
 },
 };
+
+// Relatives outside the direct line have stable slugs instead of ancestor numbers.
+// A partner link describes a marriage. Only an explicit parents list adds a child.
+const RELATIVES = {
+  trevor: {
+    living: true,
+    given: "Trevor",
+    last: "Gasgarth",
+    role: "Brother",
+    parents: [2, 3],
+    story: ["Trevor and Connor are the sons of Donald Gasgarth Jr. and Valarie Datz Gasgarth."]
+  },
+  "kathleen-cronin": {
+    given: "Kathleen Eleanor",
+    last: "Cronin",
+    full: "Kathleen Eleanor Cronin Gasgarth",
+    role: "Later wife",
+    partner: 4,
+    conf: "high",
+    story: ["Kathleen Eleanor Cronin married Donald John Gasgarth in Broward County in 1976. Her mother’s obituary names her as Kathleen C. Gasgarth, and William Buckley’s lists Don and Kay Gasgarth together in Port Charlotte."],
+    src: [
+      ["Florida marriage index","https://www.ancestry.com/search/collections/8784/records/7885735"],
+      ["Vivian Cronin’s obituary","https://www.legacy.com/us/obituaries/heraldtribune/name/vivian-cronin-obituary?id=50412064"],
+      ["William Buckley’s obituary","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"]
+    ]
+  },
+  "richard-diefenderfer": {
+    given: "Richard S.",
+    last: "Diefenderfer Sr.",
+    role: "Later husband",
+    partner: 5,
+    conf: "high",
+    story: ["The obituary for Richard Jr. names Richard Sr. as his father, Berle as his stepmother and Donald Gasgarth as his stepbrother."],
+    src: [
+      ["Richard S. Diefenderfer Jr.’s obituary, 2001","https://www.genealogybuff.com/ucd/webbbs_config.pl/noframes/read/4586"],
+      ["Addellyce Overman’s obituary, 2004","https://www.ocala.com/story/news/2004/07/26/obituaries/31313857007/"]
+    ]
+  },
+  "felicidad-torres-gomez": {
+    given: "Felicidad",
+    last: "Torres-Gomez",
+    role: "Later wife",
+    partner: 6,
+    conf: "high",
+    story: ["Richard’s obituary names Felicidad as his surviving spouse. Joyce Houston, who shared a grave site with Richard, died in 2012."],
+    src: [["Richard Datz’s obituary, 2017","https://www.collinsfuneralhome.org/obituaries/richard-datz-sr"]]
+  },
+  "william-buckley": {
+    given: "William H.",
+    last: "Buckley Jr.",
+    years: "1922–2006",
+    role: "Second husband",
+    partner: 9,
+    conf: "high",
+    story: ["William and Bette married in Broward County, Florida, in 1971. They had been married for 35 years when he died in Port Charlotte."],
+    src: [
+      ["Florida marriage index","https://www.ancestry.com/search/collections/8784/records/6210048"],
+      ["William’s obituary","https://robersonfh.com/obituary/william-buckley/"]
+    ]
+  },
+  "jimmie-crain": {
+    given: "Jimmie Susie",
+    last: "Crain",
+    years: "1897–1934",
+    role: "First wife",
+    partner: 14,
+    conf: "high",
+    story: ["Jimmie and Leo married in 1923. In 1930 they lived in Cobb County with their two children, Leo’s mother and Jimmie’s brother. Jimmie died in Marietta in 1934."],
+    photos: [["A14-1930","1930 census, Cobb County, with Jimmie on the second line","strip"]],
+    src: [
+      ["1930 census","https://archive.org/details/georgiacensus00reel347/page/n569"],
+      ["Find a Grave","https://www.findagrave.com/memorial/76817917"]
+    ]
+  },
+  "harvey-davis": {
+    given: "Harvey",
+    last: "Davis",
+    role: "Likely first husband",
+    partner: 15,
+    conf: "medium",
+    story: ["Harvey married Mary Rich in Cobb County in 1930. Five years later Mrs. Mary Davis married Leo Houston there. The names fit, but the first license gives no parents to help identify Mary."],
+    photos: [["A15-1930-marriage","Harvey Davis and Mary Rich, Cobb County marriage license 1831, July 26, 1930","doc"]],
+    src: [
+      ["1930 marriage license","https://vault.georgiaarchives.org/digital/collection/countyfilm/id/315261"],
+      ["1935 marriage index","https://vault.georgiaarchives.org/digital/collection/countyfilm/id/313911"]
+    ]
+  },
+  "clement-douglas": {
+    given: "Clement R.",
+    last: "Douglas",
+    role: "First husband",
+    partner: 17,
+    conf: "medium",
+    story: ["Vermont indexes give the groom’s name as Clemie R. Douglas and Clement R. Douglass. Mae’s sons William and Clement appear as William Gasgarth’s stepsons in Waltham in 1920."],
+    src: [
+      ["Vermont marriage index","https://www.ancestry.com/search/collections/1606/records/296941"],
+      ["Newspaper marriage index","https://www.ancestry.com/search/collections/62116/records/62366058"],
+      ["1920 census","https://archive.org/details/14thcensusofpopu719unit/page/n583"]
+    ]
+  },
+  "bertha-telford": {
+    given: "Bertha",
+    last: "Telford",
+    role: "Later wife",
+    partner: 22,
+    conf: "high",
+    story: ["Bertha worked as a nurse in New York and served in France during the First World War. In 1928 the Peterborough Examiner reported a visit from nurses who had served with her. The city directory lists Edward and Bertha together."],
+    src: [
+      ["Peterborough Examiner, June 21, 1928 and October 8, 1930","https://archive.org/details/peterboroughexaminer1935110719351219"],
+      ["Peterborough directory, 1929","https://archive.org/details/vernonscityofpet1929vern"]
+    ]
+  },
+  "thomas-belcher": {
+    given: "Thomas",
+    last: "Belcher",
+    role: "First husband",
+    partner: 33,
+    conf: "medium",
+    story: ["A family history places Thomas and Jane’s wedding at Walton in 1851. By 1861 Jane was a widow with three children."],
+    src: [["Jane Rood’s family history","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"]]
+  },
+  "peter-gasgarth": {
+    given: "Peter",
+    last: "Gasgarth",
+    role: "Second husband",
+    partner: 33,
+    conf: "high",
+    story: ["Peter married Jane in Birkenhead in 1869 and died in 1873. Jane’s son William later used Peter’s surname, though he was born three years after Peter died."],
+    src: [
+      ["Liverpool Mercury marriage notices, 1869","http://www.old-merseytimes.co.uk/marriages1869.html"],
+      ["Jane Rood’s family history","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"]
+    ]
+  },
+  "hannah-overman": {
+    given: "Hannah",
+    last: "Overman",
+    role: "Second wife",
+    partner: 80,
+    conf: "medium",
+    story: ["In 1850 Hannah was 23 and living with Samuel and five children in Clark County, Indiana. One family tree gives her birth surname as Harris."],
+    photos: [["A40-1850","Samuel and Hannah Overman in the 1850 census","strip"]],
+    src: [["1850 census","https://archive.org/details/7thcensus0138unit/page/n243"]]
+  },
+  "eunice-coker": {
+    given: "Eunice",
+    last: "Coker",
+    role: "Second wife",
+    partner: 82,
+    conf: "medium",
+    story: ["The 1880 census lists Isaac’s wife as 43 years old. Her given name appears to read Eunice. Two of Isaac’s stepchildren lived with them in Vienna Township, Indiana."],
+    photos: [["A82-1880","Isaac and his wife on the first two lines of the 1880 census extract","strip"]],
+    src: [["1880 census","https://archive.org/details/10thcensus0309unit/page/n688"]]
+  },
+  "joseph-deadwyler": {
+    given: "Joseph",
+    last: "Deadwyler",
+    role: "First husband",
+    partner: 113,
+    conf: "medium",
+    story: ["The family tree on FamilySearch names Joseph as Martha’s husband before she married Alexander Houston in 1829."],
+    src: [["Martha Webb on FamilySearch","https://ancestors.familysearch.org/en/27DS-H7W/martha-patsy-webb-1805-1852"]]
+  },
+  "elizabeth-applegate": {
+    given: "Elizabeth",
+    last: "Applegate",
+    role: "Second wife",
+    partner: 170,
+    conf: "medium",
+    story: ["Elizabeth was 30 in 1850. The Scott County census lists her with Thomas and four children. It does not give her birth surname."],
+    src: [["1850 census transcription, household 166","https://us-census.org/pub/usgenweb/census/in/scott/1850/pg0142a.txt"]]
+  },
+  "comfort-grace": {
+    given: "Comfort",
+    last: "Grace",
+    role: "Wife",
+    partner: 230,
+    conf: "medium",
+    story: ["John married Comfort in 1816, after Penelope was born. The identity of Penelope’s mother is still in question."],
+    src: [["John Simms on WikiTree","https://www.wikitree.com/wiki/Simms-725"]]
+  }
+};
+
+if (typeof module !== 'undefined') module.exports = { ancestors: PEOPLE, relatives: RELATIVES };
