@@ -1,6 +1,6 @@
 {
   "stats": {
-    "generatedAt": "2026-12-22T21:30:58.285Z",
+    "generatedAt": "2026-12-22T21:35:11.659Z",
     "totalNodes": 83,
     "maxGeneration": 9,
     "byStatus": {
@@ -193,8 +193,8 @@
         "A-17"
       ],
       "summary": "1917–1994 Donald sold flowers for a living, and later worked in Boston’s hotels and kitchens. He was born in Boston and taken to Canada as a child. He grew up at his widowed mother’s house at 115½ Mutual Street in Toronto. He started as a clerk at Concord Floral, a flower company, and was its secretary-treasurer by 1943. The 1944 and 1945 city directories mark him “act ser”, which is read as active military service. Which force he served in is not known. He then worked as a salesman for a wholesale florist until about 1951, and after that he is gone from Toronto. In August 1958 he and Betty Gasgarth were divorced in Broward County, Florida. Only an index of that divorce has been seen. At the start of 1959 he was living in Illinois. By 1960 he was back in Boston, where he worked in hotels and as a cook until he retired. He died there in April 1994. He was buried about ten weeks later, in a lot belonging to the Society of St Vincent de Paul, a Catholic charity. The Toronto, Florida and Boston records are certainly one man. That he was Donald Sr.’s father is less certain: it is likely, but no record found so far names a son. Sources: https://archive.org/details/torontocitydirectory1938 https://archive.org/details/torontocitydirectory1944 https://archive.org/details/listofresidents604bost https://www.findagrave.com/memorial/241297138/donald-gasgarth",
-      "warmingEvidenceNeeded": "A birth notice, obituary or probate file naming his son would settle the last link.",
-      "updatedAt": "2026-12-22T21:30:58.285Z"
+      "warmingEvidenceNeeded": "Donald Sr.’s long-form birth registration (Ontario Registrar General) should name his father. Ontario’s marriage index to 1943 shows no Gasgarth.",
+      "updatedAt": "2026-12-22T21:35:11.659Z"
     },
     {
       "id": "A-9",
@@ -206,9 +206,9 @@
       "confidence": "medium",
       "childId": "A-4",
       "parentIds": [],
-      "summary": "1920–2010 The name Bette was born with is not known. Because of that, a whole branch of the family is still missing. She was married twice. Her marriage to Donald Gasgarth ended in divorce in Broward County, Florida, in 1958. The divorce index calls his wife Betty. In 1971 she married William H. Buckley in the same county, and his obituary says they were together for 35 years. Sources: https://www.ancestry.com/search/collections/3693/?name=Bette_Buckley https://www.ancestry.com/search/collections/8784/?name=_Gasgarth&name_x=_1",
-      "warmingEvidenceNeeded": "An Ontario marriage record about 1940-45, or her sons’ birth registrations, would give her birth name.",
-      "updatedAt": "2026-12-22T21:30:58.285Z"
+      "summary": "1920–2010 The name Bette was born with is not known. Because of that, a whole branch of the family is still missing. Donald Sr.’s birth registration should give it. She was married twice. Her marriage to Donald Gasgarth ended in divorce in Broward County, Florida, in 1958. The divorce index calls his wife Betty. In 1971 she married William H. Buckley in the same county, and his obituary says they were together for 35 years. Sources: https://www.ancestry.com/search/collections/3693/?name=Bette_Buckley https://www.ancestry.com/search/collections/8784/?name=_Gasgarth&name_x=_1",
+      "warmingEvidenceNeeded": "Her birth name, from Donald Sr.’s birth registration or Ontario’s unchecked 1944–45 marriages (MS 932).",
+      "updatedAt": "2026-12-22T21:35:11.659Z"
     },
     {
       "id": "A-10",

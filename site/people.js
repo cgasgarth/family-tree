@@ -136,7 +136,7 @@ const PEOPLE = {
     ["1994","Died in April. One record says April 15 and his grave memorial says April 7."],
     ["1994","Buried June 21 at St Joseph Cemetery, West Roxbury."]
   ],
-  next: "A birth notice, obituary or probate file naming his son would settle the last link.",
+  next: "Donald Sr.’s long-form birth registration (Ontario Registrar General) should name his father. Ontario’s marriage index to 1943 shows no Gasgarth.",
   photos: [
     ["A8-1938","Toronto directory, 1938: Donald, a Concord Floral clerk, and his widowed mother Mary at the same address and telephone","doc"]
   ],
@@ -158,7 +158,7 @@ const PEOPLE = {
   years: "1920–2010",
   conf: "medium",
   story: [
-    "The name Bette was born with is not known. Because of that, a whole branch of the family is still missing.",
+    "The name Bette was born with is not known. Because of that, a whole branch of the family is still missing. Donald Sr.’s birth registration should give it.",
     "She was married twice. Her marriage to Donald Gasgarth ended in divorce in Broward County, Florida, in 1958. The divorce index calls his wife Betty. In 1971 she married William H. Buckley in the same county, and his obituary says they were together for 35 years."
   ],
   events: [
@@ -168,7 +168,7 @@ const PEOPLE = {
     ["2006","William died."],
     ["2010","Died in Punta Gorda, Florida, on March 25."]
   ],
-  next: "An Ontario marriage record about 1940-45, or her sons’ birth registrations, would give her birth name.",
+  next: "Her birth name, from Donald Sr.’s birth registration or Ontario’s unchecked 1944–45 marriages (MS 932).",
   leads: [
     {"conf":"low","chain":["Betty Gasgarth, 34-414 Jarvis","Bette L. Gasgarth?"],"note":"The 1953-54 Toronto directories list Betty Gasgarth at the address Donald had left in 1951. She could be Bette, but no record says so.","src":[["Toronto directory, 1953","https://archive.org/details/torontocitydirectory1953"]]}
   ],
