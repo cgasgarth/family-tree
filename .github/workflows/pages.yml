@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Test family relationships
+        run: node --test tools/family.test.mjs
       - name: Check people.js and rebuild the data files
         run: node tools/sync-data.mjs
       - name: Fail if the data files are out of date
