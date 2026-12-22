@@ -1,0 +1,19 @@
+{
+  "id": "A-14",
+  "ahnentafel": 14,
+  "generation": 4,
+  "relation": "Maternal great-grandfather",
+  "title": "Leo Raymond Houston",
+  "status": "partial",
+  "confidence": "high",
+  "dependsOn": [
+    "A-7"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "summary": "Born 26 Feb 1895 Georgia, died 17 Mar 1975 DeKalb County. The 1900 census (Coweta, ED 21, image read) lists Leo, 5, son of Rigdon and Jennie Houston: https://archive.org/details/12thcensusofpopu190unit/page/n295 . The 1930 census (Cobb, ED 34-9, image read) shows him owning an auto repair shop, with first wife Jimmie S. and his widowed mother Jennie, 68: https://archive.org/details/georgiacensus00reel347/page/n569 . Married Mary Davis 7 Oct 1935.",
+  "warmWith": "First World War service record.",
+  "nodeFile": "",
+  "createdAt": "2026-12-22T03:00:59.907Z",
+  "updatedAt": "2026-12-22T19:57:27.728Z"
+}

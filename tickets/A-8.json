@@ -1,0 +1,19 @@
+{
+  "id": "A-8",
+  "ahnentafel": 8,
+  "generation": 4,
+  "relation": "Paternal great-grandfather",
+  "title": "Donald Gasgarth (probably Donald John)",
+  "status": "partial",
+  "confidence": "medium",
+  "dependsOn": [
+    "A-4"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "summary": "Probably Donald Gasgarth, likely Donald John Gasgarth (3 Mar 1917 - 15 Apr 1994, Boston; buried St Joseph Cemetery, West Roxbury). Bette L. Gasgarth divorced Donald Gasgarth in Broward County, Florida, in Aug 1958 (Florida Divorce Index), and in 1971 she married William H. Buckley as Bette L. Gasgarth. The equation with Donald John rests on the unique surname and the Toronto directories (Donald 1940-51, Betty at the same address 1953-54); no record yet names him as Donald Sr’s father. Sources: https://www.ancestry.com/search/collections/8837/records/1460656 and https://www.ancestry.com/search/collections/3693/records/21567070",
+  "warmWith": "Ontario marriage registration for Donald Gasgarth and Betty/Bette about 1940-45, the 1958 Broward divorce file, or Don Sr’s birth registration.",
+  "nodeFile": "",
+  "createdAt": "2026-12-22T03:00:59.794Z",
+  "updatedAt": "2026-12-22T04:59:20.666Z"
+}

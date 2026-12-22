@@ -1,0 +1,22 @@
+{
+  "id": "A-4",
+  "ahnentafel": 4,
+  "generation": 3,
+  "relation": "Paternal grandfather",
+  "title": "Donald Gasgarth Sr.",
+  "status": "living",
+  "confidence": "high",
+  "dependsOn": [
+    "A-2"
+  ],
+  "blocks": [
+    "A-8",
+    "A-9"
+  ],
+  "assignee": null,
+  "summary": "Living. Connor confirmed that he is the founder of Gasgarth Ford, Port Charlotte. Connor thinks he came from Ontario, Canada.",
+  "warmWith": "Birth record that names both parents.",
+  "nodeFile": "",
+  "createdAt": "2026-12-22T03:00:59.604Z",
+  "updatedAt": "2026-12-22T03:00:59.844Z"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "A-2",
+  "ahnentafel": 2,
+  "generation": 2,
+  "relation": "Father",
+  "title": "Donald Gasgarth Jr.",
+  "status": "living",
+  "confidence": "high",
+  "dependsOn": [
+    "A-1"
+  ],
+  "blocks": [
+    "A-4",
+    "A-5"
+  ],
+  "assignee": null,
+  "summary": "Living. Named by Connor.",
+  "warmWith": "",
+  "nodeFile": "",
+  "createdAt": "2026-12-22T03:00:59.514Z",
+  "updatedAt": "2026-12-22T03:00:59.650Z"
+}

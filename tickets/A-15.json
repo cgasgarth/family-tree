@@ -1,0 +1,19 @@
+{
+  "id": "A-15",
+  "ahnentafel": 15,
+  "generation": 4,
+  "relation": "Maternal great-grandmother",
+  "title": "Mary Elizabeth Rich Houston",
+  "status": "partial",
+  "confidence": "high",
+  "dependsOn": [
+    "A-7"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "summary": "Born 27 Sep 1911, died 22 Jun 1987. Daughter of Andrew J. and Dollie (Reece) Rich: 1930 census (Cobb, ED 34-9) and Dollie 1976 death certificate, informant Mrs Mary Houston, daughter (images read). Married Harvey Davis 26 Jul 1930, then Leo Houston 7 Oct 1935.",
+  "warmWith": "What became of Harvey Davis.",
+  "nodeFile": "",
+  "createdAt": "2026-12-22T03:00:59.954Z",
+  "updatedAt": "2026-12-22T20:50:50.567Z"
+}

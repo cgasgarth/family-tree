@@ -1,0 +1,19 @@
+{
+  "id": "A-5",
+  "ahnentafel": 5,
+  "generation": 3,
+  "relation": "Paternal grandmother",
+  "title": "Berle Overman",
+  "status": "living",
+  "confidence": "medium",
+  "dependsOn": [
+    "A-2"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "summary": "Living. Now Berle Diefenderfer. Maiden name given by Connor.",
+  "warmWith": "Names of her parents.",
+  "nodeFile": "",
+  "createdAt": "2026-12-22T03:00:59.649Z",
+  "updatedAt": "2026-12-22T03:00:59.650Z"
+}

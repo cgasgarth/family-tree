@@ -1,0 +1,22 @@
+{
+  "id": "A-7",
+  "ahnentafel": 7,
+  "generation": 3,
+  "relation": "Maternal grandmother",
+  "title": "Joyce Muriel Houston Datz",
+  "status": "partial",
+  "confidence": "high",
+  "dependsOn": [
+    "A-3"
+  ],
+  "blocks": [
+    "A-14",
+    "A-15"
+  ],
+  "assignee": null,
+  "summary": "1939-2012. The 1950 census (Cobb County, ED 33-26, image read) lists Joyce M., 10, as daughter of Leo R. Houston, 54, auto mechanic, and Mary, 38. Find a Grave agrees: https://www.findagrave.com/memorial/80259476",
+  "warmWith": "",
+  "nodeFile": "",
+  "createdAt": "2026-12-22T03:00:59.746Z",
+  "updatedAt": "2026-12-22T19:57:27.689Z"
+}
