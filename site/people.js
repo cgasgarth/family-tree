@@ -34,10 +34,12 @@ const PEOPLE = {
   last: "Gasgarth Sr.",
   conf: "high",
   story: [
-    "Donald Sr. founded Gasgarth Ford, a car dealership in Port Charlotte, Florida. The family’s account is that he came from Ontario, Canada."
+    "Don came from Ontario, Canada, and founded Gasgarth Ford in Port Charlotte, Florida.",
+    "His likely father was Donald John Gasgarth, a florist’s salesman in Toronto. William Buckley’s obituary lists Don and Kay Gasgarth among the family he left behind. William’s wife, Bette, had married him under the name Gasgarth. The records have yet to name Don’s father directly."
   ],
-  next: "His long-form birth certificate may name both parents.",
+  next: "Don’s Ontario birth registration or a birth certificate with parental information.",
   src: [
+    ["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],
     ["Daily Sun, 2020","https://www.yoursun.com/charlotte/long-time-gasgarth-ford-dealership-sold-employees-to-remain/article_c1fd9fa4-4952-11eb-814b-3fde952e20d4.html"]
   ]
 },
@@ -120,10 +122,10 @@ const PEOPLE = {
   open: true,
   conf: "medium",
   story: [
-    "Donald sold flowers for a living, and later worked in Boston’s hotels and kitchens. He was born in Boston and taken to Canada as a child. He grew up at his widowed mother’s house at 115½ Mutual Street in Toronto.",
-    "He started as a clerk at Concord Floral, a flower company, and was its secretary-treasurer by 1943. The 1944 and 1945 city directories mark him “act ser”, which is read as active military service. Which force he served in is not known. He then worked as a salesman for a wholesale florist until about 1951, and after that he is gone from Toronto.",
-    "In August 1958 he and Betty Gasgarth were divorced in Broward County, Florida. Only an index of that divorce has been seen. At the start of 1959 he was living in Illinois. By 1960 he was back in Boston, where he worked in hotels and as a cook until he retired. He died there in April 1994. He was buried about ten weeks later, in a lot belonging to the Society of St Vincent de Paul, a Catholic charity.",
-    "The Toronto, Florida and Boston records are certainly one man. That he was Donald Sr.’s father is less certain: it is likely, but no record found so far names a son."
+    "Donald John Gasgarth is the strongest candidate for Don’s father. His family lived in Ontario for years. Donald himself was born in Boston. In 1920 the census taker found him in Waltham, Massachusetts, with his parents William and Mae and his two older half-brothers.",
+    "By 1938 Donald was a clerk at Concord Floral in Toronto. He and his widowed mother Mary shared a home on Mutual Street. Five years later he was the company’s secretary-treasurer.",
+    "Toronto’s 1951 directory gives two addresses for Donald. The street guide lists him in apartment 34 at the Windsor Apartments on Jarvis Street. The alphabetical section lists him as a roomer on Petman Avenue. In 1952 the two Gasgarth entries appear together. Donald was still on Petman and Betty, who worked at Dunlop Tires, was in apartment 34.",
+    "A Betty Gasgarth appears in Fort Lauderdale in 1958, the year a Betty and Donald Gasgarth divorced in Broward County. The index gives no middle name for Donald. A Boston resident list places a Donald Gasgarth born in 1917 in Illinois in 1959 and working in a Boston hotel in 1960. He later worked as a cook and died in Boston in 1994."
   ],
   events: [
     ["1917","Born March 3 in Boston."],
@@ -132,8 +134,9 @@ const PEOPLE = {
     ["1943","Secretary-treasurer of Concord Floral."],
     ["1944","Marked in the Toronto directory as on active service, and again in 1945."],
     ["1949","A salesman for Central Wholesale Florists in Toronto."],
-    ["1951","Rooming at 78 Petman in Toronto."],
-    ["1958","Divorced from Betty Gasgarth in Broward County, Florida, in August."],
+    ["1951","Listed at both the Windsor Apartments and 78 Petman Avenue in Toronto."],
+    ["1952","Listed on Petman Avenue, with Betty Gasgarth now at the Windsor Apartments."],
+    ["1958","A Donald and Betty Gasgarth divorced in Broward County, Florida, in August."],
     ["1959","Living in Illinois on January 1."],
     ["1960","A hotel worker living on Dartmouth Street in Boston."],
     ["1964","A cook in Boston."],
@@ -141,17 +144,29 @@ const PEOPLE = {
     ["1994","Died in April. One record says April 15 and his grave memorial says April 7."],
     ["1994","Buried June 21 at St Joseph Cemetery, West Roxbury."]
   ],
-  next: "Donald Sr.’s long-form birth registration (Ontario Registrar General) should name his father. Ontario’s marriage index to 1943 shows no Gasgarth.",
+  next: "Don’s Ontario birth registration would be the most direct check. The 1958 divorce petition may also name children.",
   photos: [
-    ["A8-1938","Toronto directory, 1938: Donald, a Concord Floral clerk, and his widowed mother Mary at the same address and telephone","doc"]
+    ["A16-1920","Waltham census, 1920. Donald is the youngest boy in William and Mae’s household.","strip"],
+    ["A8-1938","Toronto directory, 1938. Donald and Mary, widow of William, share a home and telephone.","doc"],
+    ["A8-1944","Toronto directory, 1944. Donald at Concord Floral and in apartment 34 on Jarvis Street.","doc"],
+    ["A8-jarvis","Windsor Apartments, Toronto. The 1951 street guide lists Donald in unit 34 on the left. The 1952 guide lists Betty in the same unit on the right.","doc"],
+    ["A8-1952","Toronto directory, 1952. Betty worked at Dunlop Tires and Donald sold flowers. The entries give different addresses.","doc"],
+    ["A8-1960","Boston residents, 1960. The column headings and Donald’s row show his birth year, hotel work and previous residence in Illinois.","doc"]
   ],
   leads: [
-    {"conf":"medium","chain":["Donald John Gasgarth (1917–1994)","Donald Gasgarth Sr."],"note":"Everything fits: the rare surname, Betty Gasgarth alone in his Toronto flat in 1953 and in Fort Lauderdale in 1958, the Broward divorce that August, and the family account of an Ontario father. No record read names a son.","src":[["Fort Lauderdale phone book, 1958","https://www.loc.gov/item/usteledirec06910/"],["Toronto directory, 1953","https://archive.org/details/torontocitydirectory1953"]]}
+    {"conf":"medium","chain":["Donald John Gasgarth (1917–1994)","Donald Gasgarth Sr."],"note":"The Toronto listings connect Donald and Betty to the same apartment in successive years. The Florida index connects a couple of those names, and the Buckley obituary connects Bette’s household with Don. None of these records names the Toronto salesman as Don’s father.","src":[["Toronto directory, 1952","https://archive.org/details/torontocitydirectory1952/page/n744"],["Florida divorce index, 1958","https://www.ancestry.com/search/collections/8837/records/594782"],["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],["Ontario birth records","https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate"],["Broward County court records","https://www.browardclerk.org/GeneralInformation/RecordsRequest"]]}
   ],
   src: [
-    ["Toronto directory, 1938","https://archive.org/details/torontocitydirectory1938"],
-    ["Toronto directory, 1944","https://archive.org/details/torontocitydirectory1944"],
-    ["Boston residents, 1960","https://archive.org/details/listofresidents604bost"],
+    ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
+    ["Toronto directory, 1938","https://archive.org/details/torontocitydirectory1938/page/n764"],
+    ["Toronto directory, 1944","https://archive.org/details/torontocitydirectory1944/page/n679"],
+    ["Toronto directory, 1951","https://archive.org/details/torontocitydirectory1951/page/n711"],
+    ["Toronto street guide, 1951","https://archive.org/details/torontocitydirectory1951/page/n2120"],
+    ["Toronto directory, 1952","https://archive.org/details/torontocitydirectory1952/page/n744"],
+    ["Toronto street guide, 1952","https://archive.org/details/torontocitydirectory1952/page/n2106"],
+    ["Fort Lauderdale phone book, 1958","https://www.loc.gov/item/usteledirec06910/"],
+    ["Florida divorce index, 1958","https://www.ancestry.com/search/collections/8837/records/594782"],
+    ["Boston residents, 1960","https://archive.org/details/listofresidents604bost/page/n60"],
     ["Find a Grave","https://www.findagrave.com/memorial/241297138/donald-gasgarth"]
   ]
 },
@@ -163,23 +178,30 @@ const PEOPLE = {
   years: "1920–2010",
   conf: "medium",
   story: [
-    "The name Bette was born with is not known. Because of that, a whole branch of the family is still missing. Donald Sr.’s birth registration should give it.",
-    "She was married twice. Her marriage to Donald Gasgarth ended in divorce in Broward County, Florida, in 1958. The divorce index calls his wife Betty. In 1971 she married William H. Buckley in the same county, and his obituary says they were together for 35 years."
+    "Bette L. Gasgarth married William H. Buckley in Broward County, Florida, in 1971. His obituary names Bette as his wife of 35 years and lists Don and Gary Gasgarth among his sons.",
+    "She was probably the Betty Gasgarth who divorced Donald Gasgarth in the same county in 1958. Her birth surname is still unknown."
   ],
   events: [
     ["1920","Born August 23."],
-    ["1958","Divorced from Donald Gasgarth in Broward County, Florida."],
+    ["1958","A divorce index names Betty Gasgarth, probably Bette, and Donald Gasgarth."],
     ["1971","Married William H. Buckley in Broward County on May 29."],
     ["2006","William died."],
     ["2010","Died in Punta Gorda, Florida, on March 25."]
   ],
-  next: "Her birth name, from Donald Sr.’s birth registration or Ontario’s unchecked 1944–45 marriages (MS 932).",
+  next: "Don’s birth registration may give her birth surname. The Archives of Ontario also holds marriage registrations for 1944 and 1945, beyond the online index.",
+  photos: [
+    ["A8-jarvis","Windsor Apartments, Toronto. The 1951 street guide lists Donald in unit 34 on the left. The 1952 guide lists Betty in the same unit on the right.","doc"],
+    ["A8-1952","Toronto directory, 1952. Betty worked at Dunlop Tires and Donald sold flowers. The entries give different addresses.","doc"]
+  ],
   leads: [
-    {"conf":"low","chain":["Betty Gasgarth, 34-414 Jarvis","Bette L. Gasgarth?"],"note":"The 1953-54 Toronto directories list Betty Gasgarth at the address Donald had left in 1951. She could be Bette, but no record says so.","src":[["Toronto directory, 1953","https://archive.org/details/torontocitydirectory1953"]]}
+    {"conf":"medium","chain":["Betty Gasgarth of Toronto","Bette L. Gasgarth Buckley"],"note":"The Toronto street guides list Betty in Donald’s former apartment from 1952 to 1954. No tenant is named for that unit in 1955. The Florida records fit the move, but the directories give no birth name or family relationships.","src":[["Toronto street guide, 1952","https://archive.org/details/torontocitydirectory1952/page/n2106"],["Toronto street guide, 1953","https://archive.org/details/torontocitydirectory1953/page/n2030"],["Toronto directory, 1954","https://archive.org/details/torontocitydirectory1954/page/n587"],["Toronto street guide, 1955","https://archive.org/details/torontocitydirectory1955/page/n1945"]]}
   ],
   src: [
-    ["SSDI search","https://www.ancestry.com/search/collections/3693/?name=Bette_Buckley"],
-    ["Florida marriage index","https://www.ancestry.com/search/collections/8784/?name=_Gasgarth&name_x=_1"]
+    ["Florida divorce index, 1958","https://www.ancestry.com/search/collections/8837/records/594782"],
+    ["Florida marriage index, 1971","https://www.ancestry.com/search/collections/8784/records/6210048"],
+    ["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],
+    ["Social Security death index","https://www.ancestry.com/search/collections/3693/records/87048635"],
+    ["Archives of Ontario","https://www.archives.gov.on.ca/topic/birth-marriage-and-death/"]
   ]
 },
 10: {
@@ -750,7 +772,7 @@ const PEOPLE = {
   years: "about 1835–1901",
   conf: "high",
   story: [
-    "Jane married three times and then ran hotels in Guernsey. She was a sea captain’s daughter from Liverpool. Her first husband, Thomas Belcher, died and left her with three children.",
+    "Jane married three times and then ran hotels in Guernsey. She was a sea captain’s daughter from Liverpool. Her first husband, a Belcher, died and left her with three children. A family history calls him Thomas, but a later wedding notice names him as Charles.",
     "In 1869 she married Peter Gasgarth and had three more. Peter died in 1873. In 1875 she married John Blackler, and her son William was born the next year.",
     "By 1881 she was keeping the York Hotel in St Peter Port, and calling herself a widow named Gasgarth. Ten years later she was at the Albion Hotel. She died in Guernsey in 1901 and was buried at Foulon Cemetery.",
     "Much of this comes from one family tree that types out the old records. The original records have not been seen."
@@ -1641,7 +1663,10 @@ const PEOPLE = {
     ["1809","Married Eleanor Lawrence at Alverstoke."],
     ["1836","Buried at St Mary’s, Southampton."]
   ],
-  next: "The Hampshire parish registers themselves.",
+  next: "The Hamble baptism register for August 15, 1790, and the marriage or baptism record that identifies Henry’s parents.",
+  leads: [
+    {"conf":"low","chain":["Andrew Rood and Ann","Henry Rood and Mary Ann","William Henry Rood"],"note":"A compiled family tree names Henry and Mary Ann as William Henry’s parents and Andrew and Ann as Henry’s parents. It cites Hampshire baptisms but gives no date or parish for Henry’s own baptism. Neither woman’s birth surname is known.","src":[["Henry and Mary Ann","https://attagab.co.uk/fam16348.html"],["Andrew and Ann","https://attagab.co.uk/fam16349.html"],["Hampshire parish registers","https://www.hants.gov.uk/librariesandarchives/archives/popular-records/parish-registers"]]}
+  ],
   src: [
     ["Compiled family tree","https://attagab.co.uk/fam16347.html"]
   ]
@@ -2136,8 +2161,8 @@ const RELATIVES = {
     role: "First husband",
     partner: 33,
     conf: "medium",
-    story: ["A family history places Thomas and Jane’s wedding at Walton in 1851. By 1861 Jane was a widow with three children."],
-    src: [["Jane Rood’s family history","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"]]
+    story: ["A family history names Thomas Belcher as Jane’s first husband and places their wedding at Walton in 1851. A transcription of Jane’s 1869 wedding notice calls her the widow of Charles Belcher. The first marriage register should settle the differing names."],
+    src: [["Jane Rood’s family history","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"],["Liverpool Mercury marriage notices, 1869","https://www.old-merseytimes.co.uk/marriages1869.html"]]
   },
   "peter-gasgarth": {
     given: "Peter",

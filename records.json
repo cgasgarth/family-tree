@@ -25,8 +25,38 @@
  ],
  "A-8": [
   {
+   "src": "records/A16-1920.jpg",
+   "caption": "Waltham census, 1920. Donald is the youngest boy in William and Mae’s household."
+  },
+  {
    "src": "records/A8-1938.jpg",
-   "caption": "Toronto directory, 1938: Donald, a Concord Floral clerk, and his widowed mother Mary at the same address and telephone"
+   "caption": "Toronto directory, 1938. Donald and Mary, widow of William, share a home and telephone."
+  },
+  {
+   "src": "records/A8-1944.jpg",
+   "caption": "Toronto directory, 1944. Donald at Concord Floral and in apartment 34 on Jarvis Street."
+  },
+  {
+   "src": "records/A8-jarvis.jpg",
+   "caption": "Windsor Apartments, Toronto. The 1951 street guide lists Donald in unit 34 on the left. The 1952 guide lists Betty in the same unit on the right."
+  },
+  {
+   "src": "records/A8-1952.jpg",
+   "caption": "Toronto directory, 1952. Betty worked at Dunlop Tires and Donald sold flowers. The entries give different addresses."
+  },
+  {
+   "src": "records/A8-1960.jpg",
+   "caption": "Boston residents, 1960. The column headings and Donald’s row show his birth year, hotel work and previous residence in Illinois."
+  }
+ ],
+ "A-9": [
+  {
+   "src": "records/A8-jarvis.jpg",
+   "caption": "Windsor Apartments, Toronto. The 1951 street guide lists Donald in unit 34 on the left. The 1952 guide lists Betty in the same unit on the right."
+  },
+  {
+   "src": "records/A8-1952.jpg",
+   "caption": "Toronto directory, 1952. Betty worked at Dunlop Tires and Donald sold flowers. The entries give different addresses."
   }
  ],
  "A-10": [
