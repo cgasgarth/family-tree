@@ -6,3 +6,4 @@ skill/
 # The copies shown on the site are blanked; these originals stay off GitHub.
 evidence/**/*death-certificate*
 evidence/vital-records/
+.cache/
