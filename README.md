@@ -12,17 +12,25 @@ Open `site/index.html` in a browser, or use the link above. There is no build st
 
 | Path | What it holds |
 | --- | --- |
-| `site/index.html` | The page: chart, person panel, search, lists |
+| `site/index.html`, `site/styles.css` | Page structure and layout |
+| `site/app.js` | Chart, person panel, search and navigation |
+| `site/family.js` | Family relationships shared by the chart and the exports |
 | `site/people.js` | Every person. The only place to edit family facts |
 | `site/records/` | Pictures shown on the page, cropped for the web |
 | `evidence/` | Full original scans, kept out of the page |
 | `notes/` | Research notes, one file per round and branch |
 | `tickets/` | One open question per person, with its state |
 | `data/` | `tree.json` and `ancestors.csv`, rebuilt from `people.js` |
-| `tools/sync-data.mjs` | Checks `people.js` and rewrites the files in `data/` |
+| `tools/sync-data.mjs` | Checks the records and rewrites `data/` and `records.json` |
 
-After editing `site/people.js`, run `node tools/sync-data.mjs`.
+## Editing the tree
+
+Edit `site/people.js`. The numbered entries in `PEOPLE` start with Connor at 1. For each number n, the father is 2n and the mother is 2n + 1. An ancestor can appear on two branches.
+
+Use a unique lowercase key in `RELATIVES` for a sibling or an additional spouse. Give a sibling a `parents` list such as `[2, 3]`. Give a spouse a single `partner` number and a role such as `"Second husband"`. The chart links both people automatically. Marriage alone never creates a parent link.
+
+Run `node --test tools/family.test.mjs` and `node tools/sync-data.mjs` with Node 22 or newer. The JSON export keeps relatives in a separate list with links to the numbered records. The CSV covers Connor and the direct line.
 
 ## How facts are marked
 
-Each person carries a confidence: high, medium or low. Low draws a pale card with a dashed line, and an open question draws a striped card. Possible links that are not proven are listed separately under "Possible connections", never mixed into the proven chart.
+Select a person to see the evidence and confidence level where available. A pale card and a dashed line mark low confidence. A striped card marks an open question. Small outlined cards show additional spouses. The “Open questions” list collects possible links for further research.
