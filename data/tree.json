@@ -1,43 +1,45 @@
 {
   "stats": {
-    "generatedAt": "2026-12-22T20:50:50.532Z",
-    "totalNodes": 75,
+    "generatedAt": "2026-12-22T21:24:11.691Z",
+    "totalNodes": 83,
     "maxGeneration": 9,
     "byStatus": {
       "living": 5,
-      "partial": 58,
-      "open": 1,
-      "low_confidence": 11
+      "partial": 63,
+      "open": 2,
+      "low_confidence": 13
     },
     "byConfidence": {
-      "high": 38,
-      "medium": 26,
-      "low": 11
+      "high": 41,
+      "medium": 29,
+      "low": 13
     },
     "byGeneration": {
       "1": 1,
       "2": 2,
       "3": 4,
       "4": 8,
-      "5": 10,
-      "6": 14,
-      "7": 18,
-      "8": 10,
+      "5": 12,
+      "6": 16,
+      "7": 20,
+      "8": 12,
       "9": 8
     },
-    "terminalLeafCount": 38,
+    "terminalLeafCount": 42,
     "nonColdLeaves": [
-      "A-8 (open)",
       "A-9 (partial)",
       "A-12 (partial)",
+      "A-17 (partial)",
       "A-22 (partial)",
       "A-23 (partial)",
       "A-27 (partial)",
+      "A-32 (open)",
       "A-43 (partial)",
       "A-52 (partial)",
       "A-53 (partial)",
       "A-59 (partial)",
       "A-61 (partial)",
+      "A-67 (partial)",
       "A-80 (partial)",
       "A-82 (partial)",
       "A-83 (partial)",
@@ -186,10 +188,13 @@
       "status": "open",
       "confidence": "medium",
       "childId": "A-4",
-      "parentIds": [],
+      "parentIds": [
+        "A-16",
+        "A-17"
+      ],
       "summary": "Bette divorced a Donald Gasgarth in Broward County, Florida, in 1958. He is probably Donald John Gasgarth, who was born in Boston in 1917 and died there in 1994. That man’s father was an English-born fireman in Waltham, Massachusetts, and his mother came from Ireland. A Donald Gasgarth worked in the Toronto flower trade in the 1940s, rising from clerk to secretary-treasurer of Concord Floral. The surname is very rare, so he may be the same man. No record yet names him as Donald Sr.’s father. Sources: https://archive.org/details/14thcensusofpopu719unit/page/n583 https://archive.org/details/torontocitydirectory1943",
       "warmingEvidenceNeeded": "The 1958 Broward divorce file, or an Ontario marriage record about 1940-45, would confirm him and give Bette’s birth name.",
-      "updatedAt": "2026-12-22T20:50:50.532Z"
+      "updatedAt": "2026-12-22T21:24:11.691Z"
     },
     {
       "id": "A-9",
@@ -303,6 +308,37 @@
       "summary": "1911–1987 Mary grew up in a working family in Cobb County. By 18 she was running a machine in a knitting mill while her father worked at a marble mill nearby. She married Harvey Davis that summer. What became of him is not known. In 1935 she married Leo Houston, a widowed garage owner from the same small town. In 1950 they had five children at home. When her mother died in 1976, Mary was the one who gave the family details for the death certificate. Sources: https://ancestors.familysearch.org/en/KD12-LPK https://archive.org/details/georgiacensus00reel347/page/n564 https://www.findagrave.com/memorial/80259618",
       "warmingEvidenceNeeded": "Harvey Davis’s record. What became of Mary’s first husband is not known.",
       "updatedAt": "2026-12-22T20:50:50.532Z"
+    },
+    {
+      "id": "A-16",
+      "ahnentafel": 16,
+      "generation": 5,
+      "relation": "Paternal 2x great-grandfather",
+      "title": "William Rood Gasgarth",
+      "status": "partial",
+      "confidence": "high",
+      "childId": "A-8",
+      "parentIds": [
+        "A-32",
+        "A-33"
+      ],
+      "summary": "1876–1927 William was registered at birth under another surname. His mother Jane was twice widowed and had married a man named Blackler; the baby was entered as William Rood Blackler at Southampton in 1876. By the time he was five he was living as William Gasgarth, the name of his mother’s earlier husband, in a hotel his mother kept in St Peter Port, Guernsey. He appears to have served in the Royal Navy under his birth name. He crossed to America in 1910, sold on the road out of Springfield, then joined the Boston and Waltham fire departments. In 1920 he was a fireman at 85 Pond Street in Waltham, with his Irish wife Mae, two stepsons and his small son Donald. About 1925 the family moved to Toronto, where he was a stationary engineer at Canada Life. He seems to have died there in 1927, aged about 51, and Mae is listed as a widow the next year. Sources: https://archive.org/details/14thcensusofpopu719unit/page/n583 https://archive.org/details/walthamannuallis1921walt/page/n36 https://discovery.nationalarchives.gov.uk/details/r/D7086557",
+      "warmingEvidenceNeeded": "The 1927 Ontario death registration, and the 1876 birth certificate that should name his father.",
+      "updatedAt": "2026-12-22T21:24:11.691Z"
+    },
+    {
+      "id": "A-17",
+      "ahnentafel": 17,
+      "generation": 5,
+      "relation": "Paternal 2x great-grandmother",
+      "title": "Mae Theresa Lawler",
+      "status": "partial",
+      "confidence": "high",
+      "childId": "A-8",
+      "parentIds": [],
+      "summary": "Mae was born in Ireland about 1891 and came to America in 1908, when she was about 17. She had two sons, William and Clement Douglas, born in Vermont about 1912, before she married William Gasgarth. In 1920 she was keeping house in Waltham, Massachusetts, with four boys. She followed her husband to Toronto and was widowed there about 1927. She kept the house on Mutual Street for years afterwards. Sources: https://archive.org/details/14thcensusofpopu719unit/page/n583",
+      "warmingEvidenceNeeded": "Her first marriage, to a Douglas, and her Irish birthplace.",
+      "updatedAt": "2026-12-22T21:24:11.691Z"
     },
     {
       "id": "A-20",
@@ -464,6 +500,37 @@
       "summary": "1889–1976 At ten years old Dollie was a spinner in a cotton mill near Atlanta. Five of her brothers and sisters worked in a mill too. The census taker wrote that she could not read or write. Her father died that same summer. She married Andrew Rich at 16 and raised a large family in Cobb County. She died at 86. Her funeral notice counted 31 grandchildren and 63 great-grandchildren. Sources: https://ancestors.familysearch.org/en/KD12-LPK https://archive.org/details/12thcensusofpopu198unit/page/n4 https://archive.org/details/georgiacensus00reel347/page/n564 https://ancestors.familysearch.org/en/KD12-LPK/bessie-melinda-dollie-reece-1889-1976",
       "warmingEvidenceNeeded": "Her 1906 marriage record from Pickens County.",
       "updatedAt": "2026-12-22T20:50:50.532Z"
+    },
+    {
+      "id": "A-32",
+      "ahnentafel": 32,
+      "generation": 6,
+      "relation": "Paternal 3x great-grandfather",
+      "title": "John Blackler",
+      "status": "open",
+      "confidence": "medium",
+      "childId": "A-16",
+      "parentIds": [],
+      "summary": "John Blackler married William’s mother Jane at St Mary’s, Walton, Liverpool, in 1875. Their son was registered the next summer at Southampton as William Rood Blackler. Peter Gasgarth, whose surname the boy later used, had died two years before the wedding and cannot be the father. Nothing else about him is proven. By 1881 Jane was calling herself a widow again and using the Gasgarth name. Two Devon-born seamen called John Blackler held certificates at Guernsey and Liverpool in the 1850s, and one of them may be the man, but no record joins either to Jane. Sources: https://www.lancashirebmd.org.uk/ https://www.freebmd.org.uk/cgi/search.pl",
+      "warmingEvidenceNeeded": "The 1875 marriage certificate, which gives his age, trade and father’s name.",
+      "updatedAt": "2026-12-22T21:24:11.691Z"
+    },
+    {
+      "id": "A-33",
+      "ahnentafel": 33,
+      "generation": 6,
+      "relation": "Paternal 3x great-grandmother",
+      "title": "Jane Rood",
+      "status": "partial",
+      "confidence": "high",
+      "childId": "A-16",
+      "parentIds": [
+        "A-66",
+        "A-67"
+      ],
+      "summary": "about 1835–1901 Jane was a sea captain’s daughter from Liverpool who married three times. Thomas Belcher died young and left her with three children. In 1869 she married Peter Gasgarth and had three more, then Peter died in 1873. She married John Blackler in 1875 and had William the next year. By 1881 she was in Guernsey, calling herself a widow again and keeping the York Hotel in St Peter Port, with children of two or three fathers under one roof. Ten years later she was running the Albion Hotel. She died in Guernsey in 1901 and is buried at Foulon Cemetery. Sources: https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony http://www.old-merseytimes.co.uk/marriages1869.html",
+      "warmingEvidenceNeeded": "The Guernsey census images, to replace the typed copies used here.",
+      "updatedAt": "2026-12-22T21:24:11.691Z"
     },
     {
       "id": "A-40",
@@ -687,6 +754,37 @@
       "summary": "1851–1933 Cassie had fourteen children. She could not read or write. In 1900 six of her children were working in a cotton mill, and that July she lost her husband. She lived as a widow for 33 more years and died in Cobb County, where several of her children had settled. Sources: https://ancestors.familysearch.org/en/L7ZY-6WD https://archive.org/details/12thcensusofpopu198unit/page/n4 https://ancestors.familysearch.org/en/KD12-LPK https://ancestors.familysearch.org/en/KD12-LPK/bessie-melinda-dollie-reece-1889-1976",
       "warmingEvidenceNeeded": "The 1860 census of the Taylor household in Pickens County.",
       "updatedAt": "2026-12-22T20:50:50.532Z"
+    },
+    {
+      "id": "A-66",
+      "ahnentafel": 66,
+      "generation": 7,
+      "relation": "Paternal 4x great-grandfather",
+      "title": "William Rood",
+      "status": "partial",
+      "confidence": "medium",
+      "childId": "A-33",
+      "parentIds": [
+        "A-132",
+        "A-133"
+      ],
+      "summary": "about 1810–1876 William was born at Hamble in Hampshire, a village on the water, and went to sea. He settled in Liverpool, and in 1851 the Board of Trade gave him a master’s certificate, number 52,312, on the strength of his service. The register notes that in 1855 and 1856 he had charge of a tender. He was still called a master mariner at 70, living on West Derby Road. He died in January 1876, two months before his grandson William was born. Sources: https://crewlist.org.uk/people/BT124masters https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony",
+      "warmingEvidenceNeeded": "His ships before 1851, and the Port Glasgow marriage entry.",
+      "updatedAt": "2026-12-22T21:24:11.691Z"
+    },
+    {
+      "id": "A-67",
+      "ahnentafel": 67,
+      "generation": 7,
+      "relation": "Paternal 4x great-grandmother",
+      "title": "Matilda Pugh",
+      "status": "partial",
+      "confidence": "medium",
+      "childId": "A-33",
+      "parentIds": [],
+      "summary": "about 1814–1878 Matilda married a young mariner at Port Glasgow in 1834 and raised a family in Liverpool while he was at sea. Seven children are recorded, and two of them died as infants in 1840. The censuses do not agree about where she came from. Two say Brighton and one says Bilston in Staffordshire. She outlived her husband by two years. Sources: https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony",
+      "warmingEvidenceNeeded": "The 1834 Port Glasgow marriage entry, which should name her parents.",
+      "updatedAt": "2026-12-22T21:24:11.691Z"
     },
     {
       "id": "A-80",
@@ -954,6 +1052,34 @@
       "summary": "about 1820–1860 Named as Catherine’s mother on her 1933 death certificate. The dates come from a family tree. If they are right, she was widowed at about 36 and died when Catherine was about 9. Sources: https://ancestors.familysearch.org/en/L7ZY-6WD",
       "warmingEvidenceNeeded": "The 1860 census of Pickens County.",
       "updatedAt": "2026-12-22T20:50:50.532Z"
+    },
+    {
+      "id": "A-132",
+      "ahnentafel": 132,
+      "generation": 8,
+      "relation": "Paternal 5x great-grandfather",
+      "title": "William Henry Rood",
+      "status": "low_confidence",
+      "confidence": "low",
+      "childId": "A-66",
+      "parentIds": [],
+      "summary": "1790–1836 William Henry was baptised at Hamble in Hampshire in 1790 and married at Alverstoke, across the water from Portsmouth, in 1809. Four children are recorded. One of them, George James, became a mariner and drowned in the Mersey many years later. He was buried at St Mary’s, Southampton, in 1836. Everything here comes from one compiled family tree; the parish registers have not been seen. Sources: https://attagab.co.uk/fam16347.html",
+      "warmingEvidenceNeeded": "The Hampshire parish registers themselves.",
+      "updatedAt": "2026-12-22T21:24:11.691Z"
+    },
+    {
+      "id": "A-133",
+      "ahnentafel": 133,
+      "generation": 8,
+      "relation": "Paternal 5x great-grandmother",
+      "title": "Eleanor Lawrence",
+      "status": "low_confidence",
+      "confidence": "low",
+      "childId": "A-66",
+      "parentIds": [],
+      "summary": "about 1791–1822 Eleanor married at Alverstoke in 1809 and had at least four children in Hampshire villages along the Solent. She was buried at Titchfield in January 1822, while the children were still small. Her parents are unknown. This rests on one compiled family tree. Sources: https://attagab.co.uk/fam16347.html",
+      "warmingEvidenceNeeded": "Her baptism and her parents’ names.",
+      "updatedAt": "2026-12-22T21:24:11.691Z"
     },
     {
       "id": "A-162",

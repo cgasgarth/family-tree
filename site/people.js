@@ -1740,4 +1740,211 @@ const PEOPLE = {
     ["WikiTree","https://www.wikitree.com/wiki/Simms-725"]
   ]
 },
+16: {
+  key: "william-rood-gasgarth",
+  line: "gasgarth",
+  given: "William Rood",
+  last: "Gasgarth",
+  years: "1876–1927",
+  conf: "high",
+  story: [
+    "William was registered at birth under another surname. His mother Jane was twice widowed and had married a man named Blackler; the baby was entered as William Rood Blackler at Southampton in 1876. By the time he was five he was living as William Gasgarth, the name of his mother’s earlier husband, in a hotel his mother kept in St Peter Port, Guernsey.",
+    "He appears to have served in the Royal Navy under his birth name. He crossed to America in 1910, sold on the road out of Springfield, then joined the Boston and Waltham fire departments. In 1920 he was a fireman at 85 Pond Street in Waltham, with his Irish wife Mae, two stepsons and his small son Donald.",
+    "About 1925 the family moved to Toronto, where he was a stationary engineer at Canada Life. He seems to have died there in 1927, aged about 51, and Mae is listed as a widow the next year."
+  ],
+  events: [
+    ["1876","Born March 29 and registered at Southampton as William Rood Blackler."],
+    ["1881","Aged 5 at the York Hotel, St Peter Port, Guernsey, with his widowed mother."],
+    ["1891","Aged 15, a scholar at the Albion Hotel, St Peter Port."],
+    ["1904","Entered the Royal Navy as William Rood Blackler, service number SS101034."],
+    ["1910","Came to the United States."],
+    ["1915","A commercial traveller in Springfield, Massachusetts, then moved to Boston."],
+    ["1916","A fireman in Boston."],
+    ["1920","Aged 44, a fireman in Waltham with Mae, stepsons William and Clement Douglas, and Donald, 2."],
+    ["1925","A stationary engineer at Canada Life, living on Mutual Street in Toronto."],
+    ["1927","Died in York, Ontario, by an index entry spelled Gargarth. Mae is called a widow from 1928."]
+  ],
+  next: "The 1927 Ontario death registration, and the 1876 birth certificate that should name his father.",
+  photos: [
+    ["A16-1920","1920 census, Waltham: William, Mae, the two Douglas stepsons and Donald","strip"]
+  ],
+  src: [
+    ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
+    ["Waltham listing, 1921","https://archive.org/details/walthamannuallis1921walt/page/n36"],
+    ["Royal Navy record","https://discovery.nationalarchives.gov.uk/details/r/D7086557"]
+  ]
+},
+17: {
+  key: "mae-lawler",
+  line: "gasgarth",
+  given: "Mae Theresa",
+  last: "Lawler",
+  conf: "high",
+  story: [
+    "Mae was born in Ireland about 1891 and came to America in 1908, when she was about 17. She had two sons, William and Clement Douglas, born in Vermont about 1912, before she married William Gasgarth.",
+    "In 1920 she was keeping house in Waltham, Massachusetts, with four boys. She followed her husband to Toronto and was widowed there about 1927. She kept the house on Mutual Street for years afterwards."
+  ],
+  events: [
+    ["1891","Born about this year in Ireland."],
+    ["1908","Came to the United States."],
+    ["1912","Her sons William and Clement Douglas born in Vermont."],
+    ["1917","Her son Donald born in Boston."],
+    ["1920","Aged 28, at 85 Pond Street, Waltham, with her husband and four sons."],
+    ["1928","Listed in Toronto as the widow of William, on Mutual Street."]
+  ],
+  next: "Her first marriage, to a Douglas, and her Irish birthplace.",
+  photos: [
+    ["A16-1920","1920 census, Waltham: Mae on the second line, born Ireland, arrived 1908","strip"]
+  ],
+  src: [
+    ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"]
+  ]
+},
+32: {
+  key: "john-blackler",
+  line: "gasgarth",
+  given: "John",
+  last: "Blackler",
+  conf: "medium",
+  open: true,
+  story: [
+    "John Blackler married William’s mother Jane at St Mary’s, Walton, Liverpool, in 1875. Their son was registered the next summer at Southampton as William Rood Blackler. Peter Gasgarth, whose surname the boy later used, had died two years before the wedding and cannot be the father.",
+    "Nothing else about him is proven. By 1881 Jane was calling herself a widow again and using the Gasgarth name. Two Devon-born seamen called John Blackler held certificates at Guernsey and Liverpool in the 1850s, and one of them may be the man, but no record joins either to Jane."
+  ],
+  events: [
+    ["1875","Married Jane Gasgarth at St Mary’s, Walton, Liverpool."],
+    ["1876","His son William Rood Blackler born at Southampton in the summer."],
+    ["1881","Jane is living in Guernsey as a widow under the name Gasgarth."]
+  ],
+  next: "The 1875 marriage certificate, which gives his age, trade and father’s name.",
+  leads: [
+    {"conf":"low","chain":["John Blackler, master mariner, born Harberton 1824","John Blackler who married Jane Rood"],"note":"He was certified as a master at Guernsey in 1850, which is where Jane later kept hotels. A second candidate, born Torbryan in 1832, took a mate’s certificate at Liverpool in 1854 and is closer to her age. Neither is tied to her by any record.","src":[["Crew list index, masters","https://crewlist.org.uk/people/BT124masters"]]}
+  ],
+  src: [
+    ["Lancashire marriage index","https://www.lancashirebmd.org.uk/"],
+    ["FreeBMD","https://www.freebmd.org.uk/cgi/search.pl"]
+  ]
+},
+33: {
+  key: "jane-rood",
+  line: "gasgarth",
+  given: "Jane",
+  last: "Rood",
+  years: "about 1835–1901",
+  conf: "high",
+  story: [
+    "Jane was a sea captain’s daughter from Liverpool who married three times. Thomas Belcher died young and left her with three children. In 1869 she married Peter Gasgarth and had three more, then Peter died in 1873. She married John Blackler in 1875 and had William the next year.",
+    "By 1881 she was in Guernsey, calling herself a widow again and keeping the York Hotel in St Peter Port, with children of two or three fathers under one roof. Ten years later she was running the Albion Hotel. She died in Guernsey in 1901 and is buried at Foulon Cemetery."
+  ],
+  events: [
+    ["1835","Born about this year in West Derby, Liverpool."],
+    ["1851","Married Thomas Belcher at Walton in December."],
+    ["1861","A widow living at her father’s house on West Derby Road."],
+    ["1869","Married Peter Gasgarth at St Mary’s, Birkenhead, in January."],
+    ["1873","Peter died."],
+    ["1875","Married John Blackler at Walton."],
+    ["1881","Hotel keeper at the York Hotel, St Peter Port, Guernsey."],
+    ["1891","Hotel keeper at the Albion Hotel, St Peter Port."],
+    ["1901","Died in Guernsey, buried at Foulon Cemetery."]
+  ],
+  next: "The Guernsey census images, to replace the typed copies used here.",
+  src: [
+    ["Compiled family tree","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"],
+    ["Liverpool Mercury marriage notices, 1869","http://www.old-merseytimes.co.uk/marriages1869.html"]
+  ]
+},
+66: {
+  key: "william-rood-captain",
+  line: "gasgarth",
+  given: "William",
+  last: "Rood",
+  years: "about 1810–1876",
+  conf: "medium",
+  story: [
+    "William was born at Hamble in Hampshire, a village on the water, and went to sea. He settled in Liverpool, and in 1851 the Board of Trade gave him a master’s certificate, number 52,312, on the strength of his service. The register notes that in 1855 and 1856 he had charge of a tender.",
+    "He was still called a master mariner at 70, living on West Derby Road. He died in January 1876, two months before his grandson William was born."
+  ],
+  events: [
+    ["1810","Born at Hamble, Hampshire."],
+    ["1834","Married Matilda Pugh at Port Glasgow in January."],
+    ["1841","A mariner living in Toxteth, Liverpool."],
+    ["1851","Certified as a master at Liverpool, certificate 52,312."],
+    ["1855","In command of a tender, and again in 1856."],
+    ["1871","A master mariner at 191 West Derby Road."],
+    ["1876","Died January 16 in West Derby."]
+  ],
+  next: "His ships before 1851, and the Port Glasgow marriage entry.",
+  photos: [
+    ["A66-1851","His master’s certificate entry: born at “Amble”, Hampshire, 1810, certified at Liverpool","strip"]
+  ],
+  src: [
+    ["Crew list index, masters","https://crewlist.org.uk/people/BT124masters"],
+    ["Compiled family tree","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"]
+  ]
+},
+67: {
+  key: "matilda-pugh",
+  line: "gasgarth",
+  given: "Matilda",
+  last: "Pugh",
+  years: "about 1814–1878",
+  conf: "medium",
+  story: [
+    "Matilda married a young mariner at Port Glasgow in 1834 and raised a family in Liverpool while he was at sea. Seven children are recorded, and two of them died as infants in 1840.",
+    "The censuses do not agree about where she came from. Two say Brighton and one says Bilston in Staffordshire. She outlived her husband by two years."
+  ],
+  events: [
+    ["1814","Born about this year, in Brighton or Bilston."],
+    ["1834","Married William Rood at Port Glasgow."],
+    ["1835","Her daughter Jane born."],
+    ["1840","Two of her children died."],
+    ["1878","Died September 12 in West Derby."]
+  ],
+  next: "The 1834 Port Glasgow marriage entry, which should name her parents.",
+  src: [
+    ["Compiled family tree","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"]
+  ]
+},
+132: {
+  key: "william-henry-rood",
+  line: "gasgarth",
+  given: "William Henry",
+  last: "Rood",
+  years: "1790–1836",
+  conf: "low",
+  story: [
+    "William Henry was baptised at Hamble in Hampshire in 1790 and married at Alverstoke, across the water from Portsmouth, in 1809. Four children are recorded. One of them, George James, became a mariner and drowned in the Mersey many years later.",
+    "He was buried at St Mary’s, Southampton, in 1836. Everything here comes from one compiled family tree; the parish registers have not been seen."
+  ],
+  events: [
+    ["1790","Baptised at Hamble on August 15."],
+    ["1809","Married Eleanor Lawrence at Alverstoke in June."],
+    ["1836","Buried at St Mary’s, Southampton, in November."]
+  ],
+  next: "The Hampshire parish registers themselves.",
+  src: [
+    ["Compiled family tree","https://attagab.co.uk/fam16347.html"]
+  ]
+},
+133: {
+  key: "eleanor-lawrence",
+  line: "gasgarth",
+  given: "Eleanor",
+  last: "Lawrence",
+  years: "about 1791–1822",
+  conf: "low",
+  story: [
+    "Eleanor married at Alverstoke in 1809 and had at least four children in Hampshire villages along the Solent. She was buried at Titchfield in January 1822, while the children were still small.",
+    "Her parents are unknown. This rests on one compiled family tree."
+  ],
+  events: [
+    ["1809","Married William Henry Rood at Alverstoke."],
+    ["1813","Her daughter Eleanor born."],
+    ["1822","Buried at Titchfield on January 23."]
+  ],
+  next: "Her baptism and her parents’ names.",
+  src: [
+    ["Compiled family tree","https://attagab.co.uk/fam16347.html"]
+  ]
+},
 };
