@@ -2,9 +2,11 @@
 
 A single-page family tree for the Gasgarth, Overman, Austin, Datz, Babul, Houston and Rich families, built from original records.
 
+**Live: https://cgasgarth.github.io/family-tree/**
+
 ## Looking at it
 
-Open `site/index.html` in a browser. There is no build step and no server needed.
+Open `site/index.html` in a browser, or use the link above. There is no build step and no server needed. Every push to `main` republishes the site.
 
 ## Layout
 

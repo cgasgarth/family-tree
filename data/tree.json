@@ -1,6 +1,6 @@
 {
   "stats": {
-    "generatedAt": "2026-12-22T21:28:48.666Z",
+    "generatedAt": "2026-12-22T21:30:58.285Z",
     "totalNodes": 83,
     "maxGeneration": 9,
     "byStatus": {
@@ -192,9 +192,9 @@
         "A-16",
         "A-17"
       ],
-      "summary": "1917–1994 Donald sold flowers for a living, and later worked in Boston’s hotels and kitchens. He was born in Boston and taken to Canada as a child. He grew up at his widowed mother’s house at 115½ Mutual Street in Toronto. He started as a clerk at Concord Floral, a flower company, and was its secretary-treasurer by 1943. The 1944 and 1945 city directories mark him “act ser”, which we read as active military service. Which force he served in is not known. He then worked as a salesman for a wholesale florist until about 1951, and after that he is gone from Toronto. In August 1958 he and Betty Gasgarth were divorced in Broward County, Florida. Only an index of that divorce has been seen. At the start of 1959 he was living in Illinois. By 1960 he was back in Boston, where he worked in hotels and as a cook until he retired. He died there in April 1994. He was buried about ten weeks later, in a lot belonging to the Society of St Vincent de Paul, a Catholic charity. We are confident that the Toronto, Florida and Boston records are all the same man. That he was Donald Sr.’s father is less certain: it is likely, but no record we have read names a son. Sources: https://archive.org/details/torontocitydirectory1938 https://archive.org/details/torontocitydirectory1944 https://archive.org/details/listofresidents604bost https://www.findagrave.com/memorial/241297138/donald-gasgarth",
+      "summary": "1917–1994 Donald sold flowers for a living, and later worked in Boston’s hotels and kitchens. He was born in Boston and taken to Canada as a child. He grew up at his widowed mother’s house at 115½ Mutual Street in Toronto. He started as a clerk at Concord Floral, a flower company, and was its secretary-treasurer by 1943. The 1944 and 1945 city directories mark him “act ser”, which is read as active military service. Which force he served in is not known. He then worked as a salesman for a wholesale florist until about 1951, and after that he is gone from Toronto. In August 1958 he and Betty Gasgarth were divorced in Broward County, Florida. Only an index of that divorce has been seen. At the start of 1959 he was living in Illinois. By 1960 he was back in Boston, where he worked in hotels and as a cook until he retired. He died there in April 1994. He was buried about ten weeks later, in a lot belonging to the Society of St Vincent de Paul, a Catholic charity. The Toronto, Florida and Boston records are certainly one man. That he was Donald Sr.’s father is less certain: it is likely, but no record found so far names a son. Sources: https://archive.org/details/torontocitydirectory1938 https://archive.org/details/torontocitydirectory1944 https://archive.org/details/listofresidents604bost https://www.findagrave.com/memorial/241297138/donald-gasgarth",
       "warmingEvidenceNeeded": "A birth notice, obituary or probate file naming his son would settle the last link.",
-      "updatedAt": "2026-12-22T21:28:48.666Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-9",
@@ -206,9 +206,9 @@
       "confidence": "medium",
       "childId": "A-4",
       "parentIds": [],
-      "summary": "1920–2010 We do not know the name Bette was born with. Because of that, a whole branch of the family is still missing. She was married twice. Her marriage to Donald Gasgarth ended in divorce in Broward County, Florida, in 1958. The divorce index calls his wife Betty. In 1971 she married William H. Buckley in the same county, and his obituary says they were together for 35 years. Sources: https://www.ancestry.com/search/collections/3693/?name=Bette_Buckley https://www.ancestry.com/search/collections/8784/?name=_Gasgarth&name_x=_1",
+      "summary": "1920–2010 The name Bette was born with is not known. Because of that, a whole branch of the family is still missing. She was married twice. Her marriage to Donald Gasgarth ended in divorce in Broward County, Florida, in 1958. The divorce index calls his wife Betty. In 1971 she married William H. Buckley in the same county, and his obituary says they were together for 35 years. Sources: https://www.ancestry.com/search/collections/3693/?name=Bette_Buckley https://www.ancestry.com/search/collections/8784/?name=_Gasgarth&name_x=_1",
       "warmingEvidenceNeeded": "An Ontario marriage record about 1940-45, or her sons’ birth registrations, would give her birth name.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-10",
@@ -254,9 +254,9 @@
       "confidence": "medium",
       "childId": "A-6",
       "parentIds": [],
-      "summary": "1910–1985 In the early 1960s the telephone book listed Vladimir in Greenpoint, a neighborhood in Brooklyn. His full name was Vladimir William Melko Datz. He was born in New York and died in Brooklyn. He shares a gravestone with George and Julia Basalyga. We do not know how they were related. Sources: https://archive.org/details/brooklynnewyorkc1962newy https://www.findagrave.com/memorial/112479665",
+      "summary": "1910–1985 In the early 1960s the telephone book listed Vladimir in Greenpoint, a neighborhood in Brooklyn. His full name was Vladimir William Melko Datz. He was born in New York and died in Brooklyn. He shares a gravestone with George and Julia Basalyga. How they were related is not known. Sources: https://archive.org/details/brooklynnewyorkc1962newy https://www.findagrave.com/memorial/112479665",
       "warmingEvidenceNeeded": "His birth certificate or Social Security application should name his parents. Julia Basalyga may be his mother, but that is only a guess.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-13",
@@ -398,9 +398,9 @@
       "confidence": "medium",
       "childId": "A-11",
       "parentIds": [],
-      "summary": "Almost nothing about Addellyce has survived. We have her name, from her daughter’s Social Security entry, and we know that her daughter was born in Brooklyn. She was probably gone from Edward’s life by the 1920s. The Mrs. Austin who lived with him in Peterborough was Bertha Telford, a former New York nurse who had served in France in the First World War. We do not know whether Addellyce died or the couple parted. Sources: https://www.findagrave.com/memorial/74784953/addellyce-flora-overman https://archive.org/details/peterboroughexaminer1935110719351219",
+      "summary": "Almost nothing about Addellyce has survived. Her name comes from her daughter’s Social Security entry, and her daughter is known to have been born in Brooklyn. She was probably gone from Edward’s life by the 1920s. The Mrs. Austin who lived with him in Peterborough was Bertha Telford, a former New York nurse who had served in France in the First World War. It is not known whether Addellyce died or the couple parted. Sources: https://www.findagrave.com/memorial/74784953/addellyce-flora-overman https://archive.org/details/peterboroughexaminer1935110719351219",
       "warmingEvidenceNeeded": "Her daughter’s 1916 Brooklyn birth certificate.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-26",
@@ -528,9 +528,9 @@
         "A-66",
         "A-67"
       ],
-      "summary": "about 1835–1901 Jane married three times and then ran hotels in Guernsey. She was a sea captain’s daughter from Liverpool. Her first husband, Thomas Belcher, died and left her with three children. In 1869 she married Peter Gasgarth and had three more. Peter died in 1873. In 1875 she married John Blackler, and her son William was born the next year. By 1881 she was keeping the York Hotel in St Peter Port, and calling herself a widow named Gasgarth. Ten years later she was at the Albion Hotel. She died in Guernsey in 1901 and was buried at Foulon Cemetery. Much of this comes from one family tree that types out the old records. The originals have not been checked here. Sources: https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony http://www.old-merseytimes.co.uk/marriages1869.html",
+      "summary": "about 1835–1901 Jane married three times and then ran hotels in Guernsey. She was a sea captain’s daughter from Liverpool. Her first husband, Thomas Belcher, died and left her with three children. In 1869 she married Peter Gasgarth and had three more. Peter died in 1873. In 1875 she married John Blackler, and her son William was born the next year. By 1881 she was keeping the York Hotel in St Peter Port, and calling herself a widow named Gasgarth. Ten years later she was at the Albion Hotel. She died in Guernsey in 1901 and was buried at Foulon Cemetery. Much of this comes from one family tree that types out the old records. The original records have not been seen. Sources: https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony http://www.old-merseytimes.co.uk/marriages1869.html",
       "warmingEvidenceNeeded": "The Guernsey census images, to replace the typed copies used here.",
-      "updatedAt": "2026-12-22T21:25:39.611Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-40",
@@ -579,9 +579,9 @@
         "A-84",
         "A-85"
       ],
-      "summary": "1850–1934 In 1880 Thomas was a 29-year-old farmer in Finley Township, with a young wife and two little girls, Olive and Leota. The next household was that of George Mount. A family tree on Find a Grave lists three more children: Albert, James and Mary Pearl. Thomas later moved to Indianapolis, though when and why are not known. He died there at about 83. Sources: https://archive.org/details/10thcensus0309unit/page/n542 https://www.findagrave.com/memorial/58615146/thomas_jefferson_mcclellan-mount",
+      "summary": "1850–1934 In 1880 Thomas was a 29-year-old farmer in Finley Township, with a young wife and two little girls, Olive and Leota. The next household was that of George Mount. One family tree on Find a Grave lists three more children: Albert, James and Mary Pearl. Thomas later moved to Indianapolis, though when and why are not known. He died there at about 83. Sources: https://archive.org/details/10thcensus0309unit/page/n542 https://www.findagrave.com/memorial/58615146/thomas_jefferson_mcclellan-mount",
       "warmingEvidenceNeeded": "His marriage record, and what brought him to Indianapolis.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-43",
@@ -717,9 +717,9 @@
       "confidence": "high",
       "childId": "A-30",
       "parentIds": [],
-      "summary": "1865–1940 In February 1888 Martha had three daughters at once. The Canton newspaper said that she and two of the girls were doing well, but the third had died. By the time she was 34 she had had ten children. She was widowed in 1928 and lived until 1940. Her maiden name, Green, comes from a family tree. Sources: https://archive.org/details/12thcensusofpopu216unit/page/n7 https://ancestors.familysearch.org/en/LHLT-45M/james-riley-rich-1864-1928",
+      "summary": "1865–1940 Martha had three daughters at once in February 1888. The Canton newspaper said that she and two of the girls were doing well, but the third had died. By the time she was 34 she had had ten children. She was widowed in 1928 and lived until 1940. Her maiden name, Green, comes from one family tree. Sources: https://archive.org/details/12thcensusofpopu216unit/page/n7 https://ancestors.familysearch.org/en/LHLT-45M/james-riley-rich-1864-1928",
       "warmingEvidenceNeeded": "Her 1940 Georgia death certificate would name her parents.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-62",
@@ -768,9 +768,9 @@
         "A-132",
         "A-133"
       ],
-      "summary": "about 1810–1876 William was a Hamble boy from Hampshire who went to sea and settled in Liverpool. In 1851 he received a master’s certificate, the paper that recorded him as a ship’s captain. It was granted for his past service. In 1855 and 1856 he was master of a tender, a boat that serves other ships or stations. The entry is hard to read. A guess is that it served the lightships or boats at Liverpool. Later he lived on West Derby Road. His widowed daughter Jane was staying in his house in 1861. He died in January 1876, two months before her son William Rood was born. Sources: https://crewlist.org.uk/people/BT124masters https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony",
+      "summary": "about 1810–1876 William was a Hamble boy from Hampshire who went to sea and settled in Liverpool. In 1851 he received a master’s certificate, the paper that recorded him as a ship’s captain. It was granted for his past service. In 1855 and 1856 he was master of a tender, a boat that serves other ships or stations. The entry is hard to read. This is a guess, but it may have served the lightships or boats at Liverpool. Later he lived on West Derby Road. His widowed daughter Jane was staying in his house in 1861. He died in January 1876, two months before her son William Rood was born. Sources: https://crewlist.org.uk/people/BT124masters https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony",
       "warmingEvidenceNeeded": "His ships before 1851, and the Port Glasgow marriage entry.",
-      "updatedAt": "2026-12-22T21:25:39.611Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-67",
@@ -796,9 +796,9 @@
       "confidence": "high",
       "childId": "A-40",
       "parentIds": [],
-      "summary": "1816–1906 Samuel was left with young children when his wife Mary Ann died in 1847. By the summer of 1850 he had married again, to Hannah, and had five children at home near Charlestown, Indiana. A family tree gives her surname as Harris. In 1851 he was one of the named founders of a company set up to build a plank road between Charlestown and Brownstown. He probably moved to Camargo, Illinois. A Samuel Overman with the same birth date, and a wife who appears to be the same Hannah, died there in 1906, aged 89. Sources: https://archive.org/details/7thcensus0138unit/page/n243 https://www.findagrave.com/memorial/87308320/samuel_c-overman https://archive.org/details/isl-ind-gov-acts-1851-l_202206 https://www.genealogy.com/forum/surnames/topics/pippin/288/",
+      "summary": "1816–1906 When his wife Mary Ann died in 1847, Samuel was left with young children. By the summer of 1850 he had married again, to Hannah, and had five children at home near Charlestown, Indiana. One family tree gives her surname as Harris. In 1851 he was one of the named founders of a company set up to build a plank road between Charlestown and Brownstown. He probably moved to Camargo, Illinois. A Samuel Overman with the same birth date, and a wife who appears to be the same Hannah, died there in 1906, aged 89. Sources: https://archive.org/details/7thcensus0138unit/page/n243 https://www.findagrave.com/memorial/87308320/samuel_c-overman https://archive.org/details/isl-ind-gov-acts-1851-l_202206 https://www.genealogy.com/forum/surnames/topics/pippin/288/",
       "warmingEvidenceNeeded": "The 1860 census of Douglas County, Illinois.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-81",
@@ -858,9 +858,9 @@
         "A-168",
         "A-169"
       ],
-      "summary": "1823–1911 At 27 Thomas was farming land worth $600, with a wife and a small son. His widowed mother lived next door. His brother Hezekiah, who lived with her, was a peddler. In July 1864 two of his brothers died in the Union army. Nathaniel, a sergeant in an Iowa regiment, died of disease at Memphis. James was killed at Atlanta less than two weeks later. Later pages call Thomas a reverend, but no church record has been found. Sources: https://archive.org/details/populationschedu0171iunix/page/n290 https://www.findagrave.com/memorial/58615182/thomas_jefferson-mount",
+      "summary": "1823–1911 Thomas was farming land worth $600 at 27, with a wife and a small son. His widowed mother lived next door. His brother Hezekiah, who lived with her, was a peddler. In July 1864 two of his brothers died in the Union army. Nathaniel, a sergeant in an Iowa regiment, died of disease at Memphis. James was killed at Atlanta less than two weeks later. Later pages call Thomas a reverend, but no church record has been found. Sources: https://archive.org/details/populationschedu0171iunix/page/n290 https://www.findagrave.com/memorial/58615182/thomas_jefferson-mount",
       "warmingEvidenceNeeded": "Scott County marriage and probate records.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-85",
@@ -951,9 +951,9 @@
       "confidence": "low",
       "childId": "A-58",
       "parentIds": [],
-      "summary": "1785–1831 A family tree says John moved from Nash County, North Carolina, to Henry County, Georgia, about 1810. It says he was a lieutenant in the county militia in the 1820s. The records behind these statements have not been checked. Sources: https://www.wikitree.com/wiki/Pitman-830 https://ancestors.familysearch.org/en/G8Z1-JWD/john-pitman-1785-1831",
+      "summary": "1785–1831 One family tree says John moved from Nash County, North Carolina, to Henry County, Georgia, about 1810. It says he was a lieutenant in the county militia in the 1820s. The records behind these statements have not been seen. Sources: https://www.wikitree.com/wiki/Pitman-830 https://ancestors.familysearch.org/en/G8Z1-JWD/john-pitman-1785-1831",
       "warmingEvidenceNeeded": "Militia and land records for Henry County, Georgia.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-117",
@@ -979,9 +979,9 @@
       "confidence": "medium",
       "childId": "A-60",
       "parentIds": [],
-      "summary": "born about 1837 James was a blacksmith in the Talking Rock district of Pickens County. In 1860 he was 23, with a wife, two small children and $120 in property. By 1870 he was gone from the household. Nobody has found a record that shows for certain what happened to him. A musician named James R. Rich served in the 18th Georgia Infantry and surrendered at Appomattox in April 1865. A story shared online says he was shot dead on the way home after winning money gambling, but it cites no record. A family tree says our James died in 1864. These may be two different men. Sources: http://files.usgwarchives.net/ga/pickens/census/1860/pg00922.txt https://archive.org/details/populationschedu0169unit/page/n21",
+      "summary": "born about 1837 James was a blacksmith in the Talking Rock district of Pickens County. In 1860 he was 23, with a wife, two small children and $120 in property. By 1870 he was gone from the household. Nobody has found a record that shows for certain what happened to him. A musician named James R. Rich served in the 18th Georgia Infantry and surrendered at Appomattox in April 1865. A story shared online says he was shot dead on the way home after winning money gambling, but it cites no record. One family tree says this James died in 1864. These may be two different men. Sources: http://files.usgwarchives.net/ga/pickens/census/1860/pg00922.txt https://archive.org/details/populationschedu0169unit/page/n21",
       "warmingEvidenceNeeded": "A service record, or a Bartow County record of his death.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-121",
@@ -993,9 +993,9 @@
       "confidence": "medium",
       "childId": "A-60",
       "parentIds": [],
-      "summary": "about 1840–1900 In 1870 Mary was keeping house with three children, and no husband was listed. She had married at about 17 and had two children by the time she was 20. A family tree says she married Joseph Morris in 1873. Her maiden name, Mann, also comes from a family tree. Sources: https://archive.org/details/populationschedu0169unit/page/n21 http://files.usgwarchives.net/ga/pickens/census/1860/pg00922.txt https://ancestors.familysearch.org/en/LHLT-45M/james-riley-rich-1864-1928",
+      "summary": "about 1840–1900 In 1870 Mary was keeping house with three children, and no husband was listed. She had married at about 17 and had two children by the time she was 20. One family tree says she married Joseph Morris in 1873. Her maiden name, Mann, also comes from one family tree. Sources: https://archive.org/details/populationschedu0169unit/page/n21 http://files.usgwarchives.net/ga/pickens/census/1860/pg00922.txt https://ancestors.familysearch.org/en/LHLT-45M/james-riley-rich-1864-1928",
       "warmingEvidenceNeeded": "Her marriage record, Pickens County, January 1858.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-124",
@@ -1021,9 +1021,9 @@
       "confidence": "medium",
       "childId": "A-62",
       "parentIds": [],
-      "summary": "about 1816–1886 In 1860 Lucinda was 43 and running a farm household in Pickens County with six children. She had been born in South Carolina. She died less than a year after Josiah. Her maiden name, Wood, comes from a family tree. Sources: http://files.usgwarchives.net/ga/pickens/census/1860/pg00922.txt",
+      "summary": "about 1816–1886 Lucinda was running a farm household in Pickens County with six children in 1860, when she was 43. She had been born in South Carolina. She died less than a year after Josiah. Her maiden name, Wood, comes from one family tree. Sources: http://files.usgwarchives.net/ga/pickens/census/1860/pg00922.txt",
       "warmingEvidenceNeeded": "",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-126",
@@ -1035,9 +1035,9 @@
       "confidence": "medium",
       "childId": "A-63",
       "parentIds": [],
-      "summary": "about 1819–1856 Catherine’s death certificate, made in 1933, names a Taylor as her father. The clerk wrote Joseph, and a second first name above it is hard to read. The full name and dates come from a family tree, which says he died when Catherine was about 5. Sources: https://ancestors.familysearch.org/en/L7ZY-6WD",
+      "summary": "about 1819–1856 Catherine’s death certificate, made in 1933, names a Taylor as her father. The clerk wrote Joseph, and a second first name above it is hard to read. The full name and dates come from one family tree, which says he died when Catherine was about 5. Sources: https://ancestors.familysearch.org/en/L7ZY-6WD",
       "warmingEvidenceNeeded": "The 1850 census of Pickens or Cherokee County.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-127",
@@ -1049,9 +1049,9 @@
       "confidence": "medium",
       "childId": "A-63",
       "parentIds": [],
-      "summary": "about 1820–1860 Catherine’s death certificate, made in 1933, names Eveline as her mother. Eveline’s dates come from a family tree. If they are right, she was widowed at about 36 and died when Catherine was about 9. Sources: https://ancestors.familysearch.org/en/L7ZY-6WD",
+      "summary": "about 1820–1860 Eveline is named as the mother on Catherine’s death certificate of 1933. Eveline’s dates come from one family tree. If they are right, she was widowed at about 36 and died when Catherine was about 9. Sources: https://ancestors.familysearch.org/en/L7ZY-6WD",
       "warmingEvidenceNeeded": "The 1860 census of Pickens County.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-132",
@@ -1105,9 +1105,9 @@
       "confidence": "medium",
       "childId": "A-81",
       "parentIds": [],
-      "summary": "1791–1864 In 1850 Mary was 58 and had five grown daughters at home near Charlestown. She had been born in Maryland. She outlived Joseph by nine years. Her surname at birth is not known. Sources: https://us-census.org/pub/usgenweb/census/in/clark/1850/pg0118a.txt https://www.findagrave.com/memorial/117300304/joseph_b-campbell",
+      "summary": "1791–1864 Mary had five grown daughters at home near Charlestown in 1850, when she was 58. She had been born in Maryland. She outlived Joseph by nine years. Her surname at birth is not known. Sources: https://us-census.org/pub/usgenweb/census/in/clark/1850/pg0118a.txt https://www.findagrave.com/memorial/117300304/joseph_b-campbell",
       "warmingEvidenceNeeded": "",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-168",
@@ -1271,9 +1271,9 @@
       "confidence": "low",
       "childId": "A-169",
       "parentIds": [],
-      "summary": "1753–1830 Hezekiah was a Baptist minister in the mountains of Lee County, Virginia. Volunteer pages say he was clerk of his church in 1801 and its pastor by 1816. The same kind of pages say he served as a ranger from Westmoreland County, Pennsylvania, in the Revolution. They cite Daughters of the American Revolution patriot number A002942, but that record has not been checked. He appears twice because two of his children are on this chart. Sources: https://www.findagrave.com/memorial/13696608/nancy-mount",
+      "summary": "1753–1830 Hezekiah was a Baptist minister in the mountains of Lee County, Virginia. Volunteer pages say he was clerk of his church in 1801 and its pastor by 1816. The same kind of pages say he served as a ranger from Westmoreland County, Pennsylvania, in the Revolution. They cite Daughters of the American Revolution patriot number A002942, but the record has not been seen. He appears twice because two of his children are on this chart. Sources: https://www.findagrave.com/memorial/13696608/nancy-mount",
       "warmingEvidenceNeeded": "Lee County, Virginia, records.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-339",
@@ -1299,9 +1299,9 @@
       "confidence": "low",
       "childId": "A-170",
       "parentIds": [],
-      "summary": "1753–1830 Hezekiah was a Baptist minister in the mountains of Lee County, Virginia. Volunteer pages say he was clerk of his church in 1801 and its pastor by 1816. The same kind of pages say he served as a ranger from Westmoreland County, Pennsylvania, in the Revolution. They cite Daughters of the American Revolution patriot number A002942, but that record has not been checked. He appears twice because two of his children are on this chart. Sources: https://www.findagrave.com/memorial/142572162/thomas_jefferson-applegate",
+      "summary": "1753–1830 Hezekiah was a Baptist minister in the mountains of Lee County, Virginia. Volunteer pages say he was clerk of his church in 1801 and its pastor by 1816. The same kind of pages say he served as a ranger from Westmoreland County, Pennsylvania, in the Revolution. They cite Daughters of the American Revolution patriot number A002942, but the record has not been seen. He appears twice because two of his children are on this chart. Sources: https://www.findagrave.com/memorial/142572162/thomas_jefferson-applegate",
       "warmingEvidenceNeeded": "Lee County, Virginia, records.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-341",
@@ -1327,9 +1327,9 @@
       "confidence": "medium",
       "childId": "A-230",
       "parentIds": [],
-      "summary": "about 1760–1815 Robert made his will in Hancock County, Georgia, in January 1815. A summary of it says he left his wife Sallie land and the use of five enslaved people for the rest of her life. A family tree says he served in the Revolution under Captain John Dickinson, Sallie’s father. That has not been checked. Sources: https://www.wikitree.com/wiki/Simms-905 https://www.wikitree.com/wiki/Simms-725",
+      "summary": "about 1760–1815 Robert made his will in Hancock County, Georgia, in January 1815. A summary of it says he left his wife Sallie land and the use of five enslaved people for the rest of her life. One family tree says he served in the Revolution under Captain John Dickinson, Sallie’s father. That has not been checked. Sources: https://www.wikitree.com/wiki/Simms-905 https://www.wikitree.com/wiki/Simms-725",
       "warmingEvidenceNeeded": "The page image of his 1815 will.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     },
     {
       "id": "A-461",
@@ -1341,9 +1341,9 @@
       "confidence": "medium",
       "childId": "A-230",
       "parentIds": [],
-      "summary": "about 1762–1850 Sarah was called Sallie. She was widowed in 1815 and lived about 35 more years. A summary of her husband’s will says he left her land and the use of five enslaved people for her lifetime. A family tree says she spent her last years in Coweta County with her son Brittain, and died in June 1850 at about 87. Sources: https://www.wikitree.com/wiki/Simms-905 https://www.wikitree.com/wiki/Simms-725",
+      "summary": "about 1762–1850 Sarah was called Sallie. She was widowed in 1815 and lived about 35 more years. A summary of her husband’s will says he left her land and the use of five enslaved people for her lifetime. One family tree says she spent her last years in Coweta County with her son Brittain, and died in June 1850 at about 87. Sources: https://www.wikitree.com/wiki/Simms-905 https://www.wikitree.com/wiki/Simms-725",
       "warmingEvidenceNeeded": "",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "updatedAt": "2026-12-22T21:30:58.285Z"
     }
   ]
 }
