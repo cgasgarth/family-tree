@@ -13,9 +13,9 @@ Result: birth surname, parents and first marriage are NOT found. Treat as possib
 
 ## Leads (unverified)
 
-1. Broward County: a business-data page lists Don Gasgarth at Broward College 1961-1963 (https://rocketreach.co/don-gasgarth-email_24826043). If right, Bette may have lived there about 1961, before the Buckley marriage. Check Broward divorce and marriage files and city directories.
+1. Broward County: a business-data page lists Don Gasgarth at Broward College 1961-1963. If right, Bette may have lived there about 1961, before the Buckley marriage. Check Broward divorce and marriage files and city directories.
 2. Boston: Ancestry's public index has Donald John Gasgarth (born 3 Mar 1917 Boston, died 15 Apr 1994 Boston), son of William Rood Gasgarth. Nothing links this person to Bette or Donald Sr. Do not attach. https://www.ancestry.com/genealogy/records/results?firstName=donald&lastName=gasgarth
-3. Gary Gasgarth: director of a 2009 documentary (https://icarusfilms.com/if-fall). No page read gives a mother's maiden name.
+3. A son of Bette's directed a documentary in 2009. No page read gives a mother's maiden name. Living person: nothing further recorded.
 
 ## Searched without a hit
 
