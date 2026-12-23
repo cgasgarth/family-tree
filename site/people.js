@@ -43,10 +43,11 @@ const PEOPLE = {
   conf: "high",
   story: [
     "Don came from Ontario, Canada, and founded Gasgarth Ford in Port Charlotte, Florida.",
-    "His likely father was Donald John Gasgarth, a florist’s salesman in Toronto. William Buckley’s obituary lists Don and Kay Gasgarth among the family he left behind. William’s wife, Bette, had married him under the name Gasgarth. The records have yet to name Don’s father directly."
+    "He and Kay Cronin married in Broward County in 1976. His likely father was Donald John Gasgarth, a florist’s salesman in Toronto. William Buckley’s obituary lists Don and Kay Gasgarth among the family he left behind. William’s wife, Bette, had married him under the name Gasgarth. The records have yet to name Don’s father directly."
   ],
   next: "Don’s Ontario birth registration or a birth certificate with parental information.",
   src: [
+    ["Florida marriage index, 1976","https://www.ancestry.com/search/collections/8784/records/7885735"],
     ["Silver Sands, 1963, p. 58","https://archive.org/details/silversands1963juni/page/n61"],
     ["Silver Sands, 1962, p. 116","https://archive.org/details/silversands1962juni/page/n119"],
     ["Silver Sands, 1963, p. 133","https://archive.org/details/silversands1963juni/page/n136"],
@@ -142,6 +143,7 @@ const PEOPLE = {
   conf: "medium",
   story: [
     "Donald John Gasgarth is the strongest candidate for Don’s father. His family lived in Ontario for years. Donald himself was born in Boston. In 1920 the census taker found him in Waltham, Massachusetts, with his parents William and Mae and his two older half-brothers.",
+    "His father grew up on Guernsey and his mother came from Ireland. His father’s birth was registered in Southampton as William Rood Blackler. The Gasgarth name came from William’s mother Jane, who had used it during an earlier marriage.",
     "By 1938 Donald was a clerk at Concord Floral in Toronto. He and his widowed mother Mary shared a home on Mutual Street. Five years later he was the company’s secretary-treasurer and lived at the Riviera Apartments on Maitland Street.",
     "Toronto’s 1951 directory gives two addresses for Donald. The street guide lists him in apartment 34 at the Windsor Apartments on Jarvis Street. The alphabetical section lists him as a roomer on Petman Avenue. In 1952 the two Gasgarth entries appear together. Donald was still on Petman and Betty, who worked at Dunlop Tires, was in apartment 34.",
     "A Betty Gasgarth appears in Fort Lauderdale in 1958, the year a Betty and Donald Gasgarth divorced in Broward County. The index gives no middle name for Donald. A Boston resident list places a Donald Gasgarth born in 1917 in Illinois in 1959 and working in a Boston hotel in 1960. He later worked as a cook and died in Boston in 1994."
@@ -315,6 +317,9 @@ const PEOPLE = {
     ["1954","Listed at 709 Leonard Street in the Brooklyn telephone book."],
     ["1962","Still listed at the same address and telephone number."],
     ["1985","Died in Brooklyn on January 11 and was buried in Mount Olivet Cemetery, Maspeth."]
+  ],
+  leads: [
+    {"conf":"low","chain":["The surname Datz","Vladimir’s European origins"],"note":"The Dictionary of American Family Names traces one German use of Datz to the personal name Dado. That history cannot identify Vladimir’s family. The places recorded as Russia and Poland belong to Sophie’s parents. A record giving Vladimir’s own parents is still needed.","src":[["Dictionary of American Family Names","https://www.familysearch.org/en/surname?surname=Datz"],["Social Security application records","https://www.ssa.gov/foia/request.html"]]}
   ],
   next: "The full 1951 Manhattan marriage file for license 20157 may name Vladimir’s parents and describe an earlier marriage. The index gives no parents or ceremony date.",
   photos: [
@@ -815,7 +820,7 @@ const PEOPLE = {
     ["1876","William Rood Blackler, probably his son, was born at Southampton."],
     ["1881","Jane was living in Guernsey as a widow named Gasgarth."]
   ],
-  next: "The 1875 marriage certificate, which gives his age, trade and father’s name.",
+  next: "The 1875 Walton St Mary marriage entry, reference 2012WD/9/204. Check for John’s age, trade and father’s name.",
   leads: [
     {"conf":"low","chain":["John Blackler, master mariner, born Harberton 1824","John Blackler who married Jane Rood"],"note":"He was certified as a master at Guernsey in 1850, which is where Jane later kept hotels. A second candidate, born Torbryan in 1832, took a mate’s certificate at Liverpool in 1854 and is closer to her age. Neither is tied to her by any record.","src":[["Crew list index, masters","https://crewlist.org.uk/people/BT124masters"]]}
   ],
@@ -1287,7 +1292,7 @@ const PEOPLE = {
     ["1840","Lost two of her children."],
     ["1878","Died on September 12 in West Derby."]
   ],
-  next: "The 1834 Port Glasgow marriage entry, which should name her parents.",
+  next: "The 1834 Port Glasgow marriage entry may identify her home parish. Check it for relatives and witnesses.",
   src: [
     ["Compiled family tree","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"]
   ]
@@ -1721,7 +1726,7 @@ const PEOPLE = {
   story: [
     "William Henry came from Hamble in Hampshire. He married Eleanor Lawrence at Alverstoke in 1809. Their children included William, who is probably the later sea captain, and George James, a mariner who drowned in the Mersey in 1875.",
     "William Henry’s own trade is not known. He was buried at St Mary’s, Southampton, in 1836.",
-    "This comes from one family tree that cites the parish registers. The registers themselves have not been seen."
+    "Two baptisms in the register of St Mary’s, Alverstoke, support part of this account. A daughter Eleanor was baptised there in 1813 and a son George James in 1815. The entries give the father as William. We still need the Hamble baptism to tie the future sea captain to this couple."
   ],
   events: [
     ["1790","Baptised at Hamble on August 15."],
@@ -1730,10 +1735,12 @@ const PEOPLE = {
   ],
   next: "The Hamble baptism register for August 15, 1790, and the marriage or baptism record that identifies Henry’s parents.",
   leads: [
-    {"conf":"low","chain":["Andrew Rood and Ann","Henry Rood and Mary Ann","William Henry Rood"],"note":"A compiled family tree names Henry and Mary Ann as William Henry’s parents and Andrew and Ann as Henry’s parents. It cites Hampshire baptisms but gives no date or parish for Henry’s own baptism. Neither woman’s birth surname is known.","src":[["Henry and Mary Ann","https://attagab.co.uk/fam16348.html"],["Andrew and Ann","https://attagab.co.uk/fam16349.html"],["Hampshire parish registers","https://www.hants.gov.uk/librariesandarchives/archives/popular-records/parish-registers"]]}
+    {"conf":"low","chain":["Andrew Rood and Ann","Henry Rood and Mary Ann","William Henry Rood"],"note":"A compiled family tree names Henry and Mary Ann as William Henry’s parents and Andrew and Ann as Henry’s parents. It cites Hampshire baptisms but gives no date or parish for Henry’s own baptism. A marriage at Hound in 1785 names Andrew Rood of Hamble and Ann Straftan. A child born after that wedding would have been under five at William Henry’s baptism in 1790. That marriage cannot explain the proposed two generations on its own.","src":[["Henry and Mary Ann","https://attagab.co.uk/fam16348.html"],["Andrew and Ann","https://attagab.co.uk/fam16349.html"],["Hound marriages, 1785","https://www.tinstaafl.co.uk/eandwhmi/hampshire/church%20pages/hound.htm#801648"],["Hampshire parish registers","https://www.hants.gov.uk/librariesandarchives/archives/popular-records/parish-registers"]]}
   ],
   src: [
-    ["Compiled family tree","https://attagab.co.uk/fam16347.html"]
+    ["Compiled family tree","https://attagab.co.uk/fam16347.html"],
+    ["Eleanor’s baptism, 1813","https://www.freereg.org.uk/search_records/683723438655749cd63b5e18/eleanor-rood-baptism-hampshire-alverstoke-1813-09-15"],
+    ["George James’s baptism, 1815","https://www.freereg.org.uk/search_records/6837234a8655749cd63b62d1/george-james-rood-baptism-hampshire-alverstoke-1815-11-17"]
   ]
 },
 133: {
@@ -1745,16 +1752,19 @@ const PEOPLE = {
   conf: "low",
   story: [
     "Eleanor married William Henry Rood at Alverstoke, Hampshire, in 1809. Their children were born between 1811 and 1818. She was buried at Titchfield in January 1822, when the children were still young.",
-    "Her parents are not known. Everything here comes from one family tree, and the parish registers have not been seen."
+    "The baptism transcriptions for two of her likely children give the mother’s name as Eleanor in 1813 and Ellen in 1815. Both took place at St Mary’s, Alverstoke. The dates match the family history. Her own parents remain unknown."
   ],
   events: [
     ["1809","Married William Henry Rood at Alverstoke."],
-    ["1813","Had a daughter, also named Eleanor."],
+    ["1813","Eleanor, daughter of William and Eleanor Rood, baptised on September 15 at St Mary’s, Alverstoke."],
+    ["1815","George James, son of William and Ellen Rood, baptised there on November 17."],
     ["1822","Buried at Titchfield on January 23."]
   ],
   next: "Her baptism and her parents’ names.",
   src: [
-    ["Compiled family tree","https://attagab.co.uk/fam16347.html"]
+    ["Compiled family tree","https://attagab.co.uk/fam16347.html"],
+    ["Eleanor’s baptism, 1813","https://www.freereg.org.uk/search_records/683723438655749cd63b5e18/eleanor-rood-baptism-hampshire-alverstoke-1813-09-15"],
+    ["George James’s baptism, 1815","https://www.freereg.org.uk/search_records/6837234a8655749cd63b62d1/george-james-rood-baptism-hampshire-alverstoke-1815-11-17"]
   ]
 },
 162: {
@@ -2112,6 +2122,37 @@ const PEOPLE = {
 // Relatives outside the direct line have stable slugs instead of ancestor numbers.
 // A partner link describes a marriage. Only an explicit parents list adds a child.
 const RELATIVES = {
+  "daniel-gasgarth": {
+    given: "Daniel",
+    last: "Gasgarth",
+    role: "Father",
+    branch: "peter-gasgarth",
+    conf: "medium",
+    story: [
+      "Daniel and Frances appear with William and Peter in the 1841 Westmorland index. A published account of William’s 1836 baptism places the family in Sleagill, in the parish of Morland. Peter’s place in this household is probable.",
+      "A 1777 window tax index puts John Gasgarth in nearby Newby. The Morland burial register records a young blacksmith named Peter Gasgarth there in 1794. Neither entry establishes Daniel’s parents."
+    ],
+    src: [
+      ["1841 census index, Westmorland","https://www.ancestry.com/search/collections/8978/?name=_Gasgarth&name_x=_1"],
+      ["William’s Morland baptism, compiled account","https://www.wikitree.com/wiki/Gasgarth-7"],
+      ["Civil registration index","https://www.freebmd.org.uk/"],
+      ["Cumbria Family History Society, Gaskarth index","https://www.cumbriafhs.com/indexes/peoplefinder"]
+    ],
+    years: "about 1804–1881",
+    next: "Look for Daniel’s baptism and his marriage to Frances in the Morland area."
+  },
+  "frances-gasgarth": {
+    given: "Frances",
+    last: "Gasgarth",
+    role: "Mother",
+    branch: "peter-gasgarth",
+    conf: "medium",
+    story: ["The Morland baptism account names Frances and Daniel as William’s parents in 1836. The 1841 index puts a younger Peter with the family. Frances’s birth surname remains open."],
+    src: [
+      ["1841 census index, Westmorland","https://www.ancestry.com/search/collections/8978/?name=_Gasgarth&name_x=_1"],
+      ["William’s Morland baptism, compiled account","https://www.wikitree.com/wiki/Gasgarth-7"]
+    ]
+  },
   "william-cronin": {
     given: "William F.",
     last: "Cronin",
@@ -2505,11 +2546,20 @@ const RELATIVES = {
     role: "Second husband",
     partner: 33,
     conf: "high",
-    story: ["Peter married Jane in Birkenhead in 1869 and died in 1873. Jane’s son William later used Peter’s surname, though he was born three years after Peter died."],
+    story: [
+      "Peter came from Westmorland in northern England. A family history gives Reagill as his birthplace and describes him as a flour dealer. The 1841 census index suggests that he was the younger boy in Daniel and Frances Gasgarth’s family.",
+      "Peter and Jane married in Birkenhead in 1869. Peter died aged 33 in 1873. Jane’s son William was born three years later, registered as Blackler and raised as Gasgarth. This branch follows the family that gave William his surname."
+    ],
     src: [
       ["Liverpool Mercury marriage notices, 1869","http://www.old-merseytimes.co.uk/marriages1869.html"],
-      ["Jane Rood’s family history","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"]
-    ]
+      ["Jane Rood’s family history","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"],
+      ["1841 census index, Westmorland","https://www.ancestry.com/search/collections/8978/?name=_Gasgarth&name_x=_1"],
+      ["William’s Morland baptism, compiled account","https://www.wikitree.com/wiki/Gasgarth-7"],
+      ["Civil registration index","https://www.freebmd.org.uk/"]
+    ],
+    years: "1840–1873",
+    parents: ["daniel-gasgarth","frances-gasgarth"],
+    next: "The West Ward birth entry for Peter in the June quarter of 1840 should identify his parents. Check it against the 1841 household."
   },
   "hannah-overman": {
     given: "Hannah",
