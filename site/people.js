@@ -879,22 +879,29 @@ const PEOPLE = {
   years: "1886 or 1887–1935",
   conf: "high",
   story: [
+    "Felix was 23 and living on Maple Avenue when he married Carolina Chyrchel on January 19, 1910. She was 19 and lived on High Street. The priest recorded in the Central Falls register was Francis Kluger.",
     "Felix worked in an iron foundry in Central Falls, Rhode Island. In 1920 he rented a home on Cross Street for his wife, Karolina, their five children and a boarder from the same part of the world. Karolina worked as a weaver in a mill. The census taker wrote that Felix could write but not read, and that he did not speak English.",
-    "The strongest lead to Felix’s birthplace is Kozakowszczyzna, a village in Raduń parish in what is now Belarus. The parish index records a Feliks Babula born there on September 26, 1887. His parents, Dominik and Józefa, match the Dominick and Josephine on his New York death certificate. An American genealogy index gives the same day and month a year earlier. The difference remains unresolved.",
+    "The strongest lead to Felix’s birthplace is Kozakowszczyzna, a village in Raduń parish in what is now Belarus. The parish index records a Feliks Babula born there on September 26, 1887. His parents, Dominik and Józefa, match the Dominick and Josephine on his New York death certificate. The marriage register also gives a surname for Josephine that closely matches Ziemianczuk in the birth index. An American genealogy index gives the same day and month a year earlier. The difference remains unresolved.",
     "The village records give his mother’s surname as Ziemienczuk or Ziemianczuk. They also show that the family lost two little girls, Michalina and Marianna, in 1886, the year before Feliks was born. The original register images still need checking.",
     "In January 1935 he was found drowned in the East River in Manhattan, far from his home in Pawtucket. The medical examiner could not say how it happened. His last job was listed as kitchen man. He was brought back to Pawtucket for burial."
   ],
   events: [
     ["1886","An American index gives September 26, 1886. The likely Raduń birth entry gives September 26, 1887."],
     ["1907","Came to the United States, according to the 1920 census."],
+    ["1910","Felix and Karolina married on January 19 in Central Falls, Rhode Island. The register calls this the first marriage for both."],
     ["1916","Working in a cotton mill when Mary was born. The register spells his name Philix."],
     ["1919","The June 13 birth register lists a fifth child, Antonia, at 55 Cross Street. Felix was a liquor dealer."],
     ["1920","Working in an iron foundry in Central Falls, Rhode Island."],
     ["1935","Drowned in the East River at 22nd Street, Manhattan, and died about January 8."],
     ["1935","Buried in Notre Dame Cemetery, Pawtucket."]
   ],
-  next: "A passenger list or American naturalization record naming Kozakowszczyzna or Raduń would help confirm the match. Compare the original birth entry with the indexed date.",
+  next: "The marriage age of 23 in January 1910 fits September 1886. Look for a passenger list or church register naming his village and compare the original Raduń birth date.",
   photos: [
+    [
+      "Babul-1910",
+      "January 19, 1910, Central Falls. The first strip shows Felix and Carolina and their ages. The second shows where they were born, their parents and the priest.",
+      "doc"
+    ],
     [
       "A13-birth",
       "Mary’s January 5 birth, Central Falls, 1916. Follow the seventh entry in both halves of the register. The clerk typed Philix Babul and Carolina Herkel.",
@@ -905,6 +912,7 @@ const PEOPLE = {
     ["A26-1920","1920 census, Central Falls: Felix and Caroline Babul with their children","strip"]
   ],
   src: [
+    ["Central Falls marriages, 1910, page 13, ninth couple","https://sosri.access.preservica.com/uncategorized/IO_a71e76ad-58e1-4024-a5c1-983bfa075dbd/"],
     ["Central Falls birth register, 1916, p. 16, seventh entry","https://sosri.access.preservica.com/uncategorized/IO_f7621547-11e5-464c-af32-4075d3937b93/"],
     ["Central Falls births, 1919, p. 27, June 13","https://sosri.access.preservica.com/uncategorized/IO_fac7fd21-6bcd-4441-be47-32ff76976bff/"],
     [
@@ -941,21 +949,29 @@ const PEOPLE = {
   years: "about 1888–1976",
   conf: "high",
   story: [
+    "Her wedding entry in Central Falls gives her name as Carolina Chyrchel. She was living on High Street when she married Felix Babul on January 19, 1910. Her parents are named as John Chyrchel and Catherine, whose surname appears to read Stepien.",
     "In 1920 Karolina was weaving in a mill while raising five children, the youngest six months old. The family lived in Central Falls, Rhode Island. The census taker wrote that she could read and write but did not speak English.",
     "She was born in Galicia, a Polish region then ruled by Austria, and came to America in 1906. She was widowed in 1935 and lived until 1976.",
-    "The clerk who recorded Mary’s birth typed Carolina Herkel. Three years later a clerk wrote Carolina Hyichel for Antonia Babola. Her birth date, city and parents match those given by Anita Babul. As adults, Mary and Anita gave versions of the same name on their federal applications. Mary gave Karolina Chyrchel and Anita gave Karoline Herchel. Herhel also appears in obituary transcriptions. Her own spelling remains uncertain."
+    "The clerk who recorded Mary’s birth typed Carolina Herkel. Three years later a clerk wrote Carolina Hyichel for Antonia Babola. Her birth date, city and parents match those given by Anita Babul. As adults, Mary and Anita gave versions of the same name on their federal applications. Mary gave Karolina Chyrchel and Anita gave Karoline Herchel. Herhel also appears in obituary transcriptions. Her own spelling remains uncertain.",
+    "In what is now southeastern Poland, Jan Chyrchel and Katarzyna Stępień had a son Władysław in Wielowieś and a daughter Antonina in Machów. They may be Karolina’s family. We have yet to find her own baptism in that area."
   ],
   events: [
-    ["1888","Mary’s 1916 birth registration puts her birth around 1888. Other records disagree on the year."],
+    ["1888","Her daughters’ birth records suggest about 1888. Her age of 19 at her wedding suggests 1890 or early 1891."],
     ["1906","Came to the United States."],
+    ["1910","Felix and Karolina married on January 19 in Central Falls, Rhode Island. The register calls this the first marriage for both."],
     ["1916","Her daughter Mary was born in Rhode Island."],
     ["1919","The June 13 birth register lists a fifth child, Antonia, at 55 Cross Street. Felix was a liquor dealer."],
     ["1920","Weaving in a mill in Central Falls, Rhode Island, with five children at home."],
     ["1935","Widowed."],
     ["1976","Died and was buried in Notre Dame Cemetery, Pawtucket."]
   ],
-  next: "Look for Karolina’s own spelling and her home parish in her marriage and arrival records.",
+  next: "Look for Karolina’s birthplace in the church register behind the 1910 civil entry. Compare the parents, witnesses and any parish of baptism with the Tarnobrzeg records.",
   photos: [
+    [
+      "Babul-1910",
+      "January 19, 1910, Central Falls. The first strip shows Felix and Carolina and their ages. The second shows where they were born, their parents and the priest.",
+      "doc"
+    ],
     [
       "A13-birth",
       "Mary’s January 5 birth, Central Falls, 1916. Follow the seventh entry in both halves of the register. The clerk typed Philix Babul and Carolina Herkel.",
@@ -965,12 +981,18 @@ const PEOPLE = {
     ["A26-1920","1920 census, Central Falls: Felix and Caroline Babul with their children","strip"]
   ],
   src: [
+    ["Central Falls marriages, 1910, page 13, ninth couple","https://sosri.access.preservica.com/uncategorized/IO_a71e76ad-58e1-4024-a5c1-983bfa075dbd/"],
     ["Central Falls birth register, 1916, p. 16, seventh entry","https://sosri.access.preservica.com/uncategorized/IO_f7621547-11e5-464c-af32-4075d3937b93/"],
     ["Central Falls births, 1919, p. 27, June 13","https://sosri.access.preservica.com/uncategorized/IO_fac7fd21-6bcd-4441-be47-32ff76976bff/"],
     ["Mary Giglio’s federal application entry","https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=5133465"],
     ["Anita Babul’s federal application entry","https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=2328332"],
     ["1920 census, Babul household","https://archive.org/details/14thcensusofpopu1673unit/page/n591"],
-    ["Ancestry index","https://www.ancestry.com/genealogy/records/mary-babul-24-3v7z5n"]
+    ["Ancestry index","https://www.ancestry.com/genealogy/records/mary-babul-24-3v7z5n"],
+    [
+      "Władysław and Antonina, 1889 and 1890",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=B&search_lastname=Chyrchel&search_name=&from_date=1887&to_date=1890&bdm=B"
+    ],
+    ["Machów, baptism 13, left page · via the index if needed","https://fotolubgens.lubgens.eu/USC_Tarnobrzeg/USC_Tarnobrzeg/Machow_U_1889-1922/Skan0004.jpg"]
   ]
 },
 28: {
@@ -1266,22 +1288,29 @@ const PEOPLE = {
 52: {
   given: "Dominik",
   last: "Babul",
-  conf: "medium",
+  conf: "high",
   story: [
-    "Felix’s New York death certificate gives his father’s name as Dominick. In Raduń parish, a groom named Dominik Babul was 26 when he married Józefa Ziemienczuk on May 9, 1882. Both came from Kozakowszczyzna.",
+    "The register of Felix’s wedding in Rhode Island names both parents. It gives his father as Dominique Babul, later recorded as Dominick at Felix’s death. His mother’s surname closely matches the name in Raduń parish. There, Dominik Babul was 26 when he married Józefa Ziemienczuk on May 9, 1882. Both came from Kozakowszczyzna.",
     "The same village appears in an 1856 birth entry for Dominik Babula, son of Jan and Rozalia. Those first names agree with the marriage index. The surname given for his mother varies between records."
   ],
   events: [
     ["1856","A likely birth entry gives August 7 in Kozakowszczyzna."],
     ["1882","Married Józefa in Raduń parish on May 9."],
     ["1885","Daughter Marianna was born on September 1."],
-    ["1887","Son Feliks appears in the parish index on September 26."]
+    ["1887","Son Feliks appears in the parish index on September 26."],
+    ["1910","Named in Felix’s marriage register in Central Falls, Rhode Island."]
   ],
-  next: "Compare the mother’s surname on the original birth and marriage records. The American connection depends on the identification of Feliks.",
+  next: "Verify Rozalia’s surname in the original Raduń birth and marriage records.",
   photos: [
+    [
+      "Babul-1910",
+      "January 19, 1910, Central Falls. The first strip shows Felix and Carolina and their ages. The second shows where they were born, their parents and the priest.",
+      "doc"
+    ],
     ["A26-1","Felix Babul’s death certificate, January 1935","doc"]
   ],
   src: [
+    ["Central Falls marriages, 1910, page 13, ninth couple","https://sosri.access.preservica.com/uncategorized/IO_a71e76ad-58e1-4024-a5c1-983bfa075dbd/"],
     ["Felix Babul, Manhattan 1076, 1935","https://a860-historicalvitalrecords.nyc.gov/view/6550806"],
     [
       "Dominik and Józefa, Raduń 35, 1882 · parish index",
@@ -1311,21 +1340,28 @@ const PEOPLE = {
   given: "Józefa",
   last: "Ziemienczuk",
   full: "Józefa “Josephine” Ziemienczuk",
-  conf: "medium",
+  conf: "high",
   story: [
-    "The New York record names Felix’s mother as Josephine. A close match in Raduń is Józefa Ziemienczuk, 23, daughter of Antoni and Anna. She and Dominik Babul came from the same village.",
+    "The register of Felix’s 1910 marriage gives his mother’s name as Josephine and a surname that appears to read Ziemianczuk. The New York death record also names Josephine. In Raduń, Józefa Ziemienczuk was 23 when she married Dominik Babul. Her parents were Antoni and Anna. The bride and groom came from the same village.",
     "Their daughter Marianna was born in 1885. The following year the parish recorded the deaths of Michalina in May and Marianna in October. The index spells their mother’s surname Ziemianczuk, the spelling also used in her son Feliks’s birth entry."
   ],
   events: [
     ["1882","Married Dominik on May 9 in Raduń parish."],
     ["1886","The parish recorded the deaths of two daughters."],
-    ["1887","The parish index records the birth of Feliks."]
+    ["1887","The parish index records the birth of Feliks."],
+    ["1910","Named in Felix’s marriage register in Central Falls, Rhode Island."]
   ],
   next: "Check her mother’s surname on the original marriage page. The index reads Nidul, while other candidates give Hajdul or Gajduk.",
   photos: [
+    [
+      "Babul-1910",
+      "January 19, 1910, Central Falls. The first strip shows Felix and Carolina and their ages. The second shows where they were born, their parents and the priest.",
+      "doc"
+    ],
     ["A26-1","Felix Babul’s death certificate, January 1935","doc"]
   ],
   src: [
+    ["Central Falls marriages, 1910, page 13, ninth couple","https://sosri.access.preservica.com/uncategorized/IO_a71e76ad-58e1-4024-a5c1-983bfa075dbd/"],
     ["Felix Babul, Manhattan 1076, 1935","https://a860-historicalvitalrecords.nyc.gov/view/6550806"],
     [
       "Dominik and Józefa, Raduń 35, 1882 · parish index",
@@ -1354,6 +1390,135 @@ const PEOPLE = {
     ["Feliks, Raduń 257, 1887 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-HSW1-F"]
   ],
   years: "born about 1859"
+},
+54: {
+  key: "jan-chyrchel",
+  given: "Jan",
+  last: "Chyrchel",
+  conf: "high",
+  story: [
+    "The 1910 marriage register names Carolina’s father as John Chyrchel and gives Austria as his birthplace. Jan is the Polish form of John.",
+    "The parish indexes near Tarnobrzeg include three children with parents named Jan Chyrchel and Katarzyna Stępień. Józef was born in Kajmów in 1885, Władysław in Wielowieś in 1889 and Antonina in Machów in 1890. They may be Karolina’s siblings. Her own baptism would help decide whether these entries belong to her family.",
+    "Władysław died in April 1889, only a few months old. A death entry in Gawłuszowice names another Józef with parents of the same names in June 1884, before the birth of the boy in Kajmów."
+  ],
+  events: [
+    ["1910","Named as the bride’s father at Karolina’s marriage in Central Falls."]
+  ],
+  photos: [
+    [
+      "Babul-1910",
+      "January 19, 1910, Central Falls. The first strip shows Felix and Carolina and their ages. The second shows where they were born, their parents and the priest.",
+      "doc"
+    ]
+  ],
+  src: [
+    ["Central Falls marriages, 1910, page 13, ninth couple","https://sosri.access.preservica.com/uncategorized/IO_a71e76ad-58e1-4024-a5c1-983bfa075dbd/"],
+    [
+      "Józef, Kajmów, 1885",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=B&search_lastname=Chyrchel&search_name=&from_date=1885&to_date=1885&bdm=B"
+    ],
+    [
+      "Władysław and Antonina, 1889 and 1890",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=B&search_lastname=Chyrchel&search_name=&from_date=1887&to_date=1890&bdm=B"
+    ],
+    ["Machów, baptism 13, left page · via the index if needed","https://fotolubgens.lubgens.eu/USC_Tarnobrzeg/USC_Tarnobrzeg/Machow_U_1889-1922/Skan0004.jpg"],
+    [
+      "Józef and Władysław, deaths in 1884 and 1889",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=D&search_lastname=Chyrchel&from_date=1882&to_date=1889&bdm=D"
+    ]
+  ],
+  leads: [
+    {
+      conf: "low",
+      chain: ["Wojciech and a mother whose name is disputed","Jan Chyrchel","Karolina Chyrchel"],
+      note: "Antonina’s baptism on July 17, 1890 names her father Joannes Chyrchel and describes him as a servant. His parents appear as Adalbert and Marcella, probably Midura. We still need to show that this Jan was Karolina’s father. A marriage indexed in Wojków on October 12, 1875 names Jan Hirschel and Katarzyna Stępień. The bride’s parents agree with the baptism, but the groom’s mother is indexed as Marcjanna Jasińska. These names need checking against the original.",
+      src: [
+        [
+          "Jan Hirschel and Katarzyna Stępień, Wojków, 1875, no. 6",
+          "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=S&search_lastname=St%C4%99pie%C5%84&search_name=Katarzyna&from_date=1875&to_date=1875&bdm=S"
+        ],
+        [
+          "Władysław and Antonina, 1889 and 1890",
+          "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=B&search_lastname=Chyrchel&search_name=&from_date=1887&to_date=1890&bdm=B"
+        ],
+        ["Machów, baptism 13, left page · via the index if needed","https://fotolubgens.lubgens.eu/USC_Tarnobrzeg/USC_Tarnobrzeg/Machow_U_1889-1922/Skan0004.jpg"]
+      ]
+    }
+  ]
+},
+55: {
+  key: "katarzyna-stepien",
+  given: "Katarzyna",
+  last: "Stępień",
+  conf: "medium",
+  story: [
+    "Karolina’s marriage register names her mother as Catherine. Her surname looks like Stepien. A family in Galicia used the Polish forms Katarzyna Stępień and Jan Chyrchel.",
+    "Antonina Chyrchel’s baptism at Machów gives a valuable clue. Her mother Katarzyna was a daughter of Łukasz Stępień and Marianna Woszczyna. In Rożniaty, a girl with those exact parents was born on November 14, 1852, in house 31. Whether she was also Karolina’s mother remains an open question.",
+    "A bride named Katarzyna Stępień married Jan Hirschel at Wojków in 1875. She was 23 and the index names her parents as Łukasz and Marianna Waszczyna. Her age and the names fit the Rożniaty family closely."
+  ],
+  events: [
+    ["1910","Named in the record of Karolina’s wedding in Rhode Island."]
+  ],
+  photos: [
+    [
+      "Babul-1910",
+      "January 19, 1910, Central Falls. The first strip shows Felix and Carolina and their ages. The second shows where they were born, their parents and the priest.",
+      "doc"
+    ]
+  ],
+  src: [
+    ["Central Falls marriages, 1910, page 13, ninth couple","https://sosri.access.preservica.com/uncategorized/IO_a71e76ad-58e1-4024-a5c1-983bfa075dbd/"],
+    [
+      "Władysław and Antonina, 1889 and 1890",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=B&search_lastname=Chyrchel&search_name=&from_date=1887&to_date=1890&bdm=B"
+    ],
+    ["Machów, baptism 13, left page · via the index if needed","https://fotolubgens.lubgens.eu/USC_Tarnobrzeg/USC_Tarnobrzeg/Machow_U_1889-1922/Skan0004.jpg"],
+    [
+      "Katarzyna, Rożniaty, birth 10, 1852",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=B&search_lastname=St%C4%99pie%C5%84&search_name=Katarzyna&from_date=1852&to_date=1852&bdm=B"
+    ],
+    [
+      "Łukasz and Marianna, Rożniaty, marriage 2, 1851",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=S&search_lastname=St%C4%99pie%C5%84&search_name=%C5%81ukasz&from_date=1851&to_date=1851&bdm=S"
+    ]
+  ],
+  leads: [
+    {
+      conf: "low",
+      chain: ["Łukasz Stępień and Marianna Woszczyna","Katarzyna of Rożniaty","Karolina Chyrchel"],
+      note: "The Rożniaty couple married on November 13, 1851. Both the marriage and their daughter’s birth give the same grandparents. Łukasz was the son of Wincenty Stępień and Elżbieta Babula. Marianna’s parents were Wojciech Woszczyna and Marianna Dydo. The surname Babula alone gives no reason to connect Elżbieta with Felix’s family in Raduń. The Rożniaty index records marriages for these two couples in 1811 and 1825.",
+      src: [
+        [
+          "Jan Hirschel and Katarzyna Stępień, Wojków, 1875, no. 6",
+          "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=S&search_lastname=St%C4%99pie%C5%84&search_name=Katarzyna&from_date=1875&to_date=1875&bdm=S"
+        ],
+        [
+          "Katarzyna, Rożniaty, birth 10, 1852",
+          "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=B&search_lastname=St%C4%99pie%C5%84&search_name=Katarzyna&from_date=1852&to_date=1852&bdm=B"
+        ],
+        [
+          "Łukasz and Marianna, Rożniaty, marriage 2, 1851",
+          "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=S&search_lastname=St%C4%99pie%C5%84&search_name=%C5%81ukasz&from_date=1851&to_date=1851&bdm=S"
+        ],
+        [
+          "Łukasz, Rożniaty, birth 12, 1829",
+          "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=B&search_lastname=St%C4%99pie%C5%84&search_name=%C5%81ukasz&from_date=1829&to_date=1829&bdm=B"
+        ],
+        [
+          "Marianna, Rożniaty, birth 6, 1833",
+          "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=B&search_lastname=Woszczyna&search_name=Marianna&from_date=1833&to_date=1833&bdm=B"
+        ],
+        [
+          "Wincenty and Elżbieta, Rożniaty, 1811",
+          "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=S&search_lastname=St%C4%99pie%C5%84&search_name=Wincenty&from_date=1811&to_date=1811&bdm=S"
+        ],
+        [
+          "Wojciech and Marianna, Rożniaty, 1825",
+          "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=09pk&rid=S&search_lastname=Woszczyna&search_name=Wojciech&from_date=1825&to_date=1825&bdm=S"
+        ]
+      ]
+    }
+  ]
 },
 56: {
   given: "Leonidas A.",
