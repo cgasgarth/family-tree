@@ -7,7 +7,7 @@ Reading labels: image = page image read by me; index = Ancestry logged-out resul
 ### Dated facts
 - 1917 | Born 3 Mar in Boston | NUMIDENT / SSDI (earlier rounds) | https://www.ancestry.com/search/collections/3693/records/21567070 | index
 - 1917 | Birth and baptism entries for Donald Gasgarth, Suffolk, in Boston Archdiocese Catholic sacramental registers | https://www.ancestry.com/search/collections/61585/?name=_Gasgarth&name_x=_1 (ids 2547527, 3585118) | index, date masked
-- 1920 | Aged about 2 1/2 in Waltham with William, Mae, stepbrothers William and Clement Douglas | 1920 census (r4-crossing) | image (earlier round)
+- 1920 | Aged about 2 1/2 in Waltham with William, Mae, half-brothers William and Clement Douglas | 1920 census (r4-crossing) | image (earlier round)
 - 1919-24 | Form 30A card "Donald Gasgartt" (misindexed), born Boston, arrived Halifax | https://www.ancestry.com/search/collections/1588/?name=Donald+John_Gasgarth&birth=1917 (id 191295) | index
 - n.d. | UK arrival at Liverpool with Mae, Douglas and Clement (1518/21576816-19); US border records at Buffalo (1075/4747978) and, for Mary, Niagara Falls (1075/4747991) | index, dates masked
 - 1938 | "Gasgarth Donald clk Concord Floral Co Ltd r 115 1/2 Mutual EL 3620"; next line "-Mary (wid Wm) h 115 1/2 Mutual EL 3620" | Might's Toronto p.510 | https://archive.org/details/torontocitydirectory1938 (leaf 764) | image
@@ -64,7 +64,7 @@ Notes on the story:
 - 1921 | Waltham: Mrs May Gasgarth, manager, C & G Co bakers, 89 Moody | Waltham directory | OCR (r3)
 - 1928 | Toronto, widow "May (wid Wm T)", 115 1/2 Mutual | image (r3)
 - 1929-33 | "Wm D", clerk, at Mutual St (probably son William Douglas) | OCR
-- 1931-32, 1936-37 | "Clement L", clerk/bookkeeper (Dominion Rubber 1931-32), at 115 1/2 Mutual, listed under Gasgarth | OCR
+- 1931-32, 1936-37 | "Clement L", clerk/bookkeeper (Dominion Rubber 1931-32), at 115 1/2 Mutual, under Douglas in the 1931 scan. The other years need image checks | corrected in [r11](r11-toronto.md)
 - 1934 | "Clement clk" and "Wm clk J H Crang & Co" both r 115-115 1/2 Mutual | Toronto 1934 | OCR
 - 1935-39 | Mary (wid Wm), 115 1/2 Mutual. Many other surnames share telephone EL 3620, so she appears to have kept lodgers | OCR (1938 image)
 - 1939 | Died. "Molly Gasgarth", also indexed as "Molly Lawlor", York, Ontario | https://www.ancestry.com/search/collections/8946/?name=_Gasgarth&name_x=_1 (24596382) | index
@@ -78,7 +78,7 @@ Mae came from Ireland in 1908, married Clement Douglas in Vermont and had two bo
 - Irish county and parents: not found. Two records should name them: the Vermont marriage record (1606) and the Ontario death registration 1939 (8946). Both are behind sign-in (FamilySearch is free with an account).
 
 ## Douglas stepsons
-- Clement Lawlor Douglas (1912-2002): married Christine Bray (1897-1975) in York, Ontario (7921/24739764, date masked); died Oliver, British Columbia; buried Oliver Cemetery. Used the Gasgarth name in Toronto in the 1930s.
+- Clement Lawlor Douglas (1912-2002): married Christine Bray (1897-1975) in York, Ontario (7921/24739764, date masked); died Oliver, British Columbia; buried Oliver Cemetery. The 1931 and 1934 Toronto entries are under Douglas. See [r11](r11-toronto.md).
 - William Douglas (b. abt 1911-12 Vermont): in the Mutual St house to at least 1934. Not traced further.
 
 ## Images (evidence/r8/donald/)

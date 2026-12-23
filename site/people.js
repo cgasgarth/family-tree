@@ -141,7 +141,7 @@ const PEOPLE = {
   conf: "medium",
   story: [
     "Donald John Gasgarth is the strongest candidate for Don’s father. His family lived in Ontario for years. Donald himself was born in Boston. In 1920 the census taker found him in Waltham, Massachusetts, with his parents William and Mae and his two older half-brothers.",
-    "By 1938 Donald was a clerk at Concord Floral in Toronto. He and his widowed mother Mary shared a home on Mutual Street. Five years later he was the company’s secretary-treasurer.",
+    "By 1938 Donald was a clerk at Concord Floral in Toronto. He and his widowed mother Mary shared a home on Mutual Street. Five years later he was the company’s secretary-treasurer and lived at the Riviera Apartments on Maitland Street.",
     "Toronto’s 1951 directory gives two addresses for Donald. The street guide lists him in apartment 34 at the Windsor Apartments on Jarvis Street. The alphabetical section lists him as a roomer on Petman Avenue. In 1952 the two Gasgarth entries appear together. Donald was still on Petman and Betty, who worked at Dunlop Tires, was in apartment 34.",
     "A Betty Gasgarth appears in Fort Lauderdale in 1958, the year a Betty and Donald Gasgarth divorced in Broward County. The index gives no middle name for Donald. A Boston resident list places a Donald Gasgarth born in 1917 in Illinois in 1959 and working in a Boston hotel in 1960. He later worked as a cook and died in Boston in 1994."
   ],
@@ -149,8 +149,9 @@ const PEOPLE = {
     ["1917","Born March 3 in Boston."],
     ["1920","Aged 2, living in Waltham, Massachusetts, with his parents and two half-brothers."],
     ["1938","A clerk at Concord Floral in Toronto, living at his mother’s house on Mutual Street."],
-    ["1943","Secretary-treasurer of Concord Floral."],
+    ["1943","Secretary-treasurer of Concord Floral, living in C10 at 56 Maitland Street."],
     ["1944","Marked in the Toronto directory as on active service, and again in 1945."],
+    ["1945","Listed at 34, 414 Jarvis Street, the same apartment as John Link, a painter. Both entries recur in 1946."],
     ["1949","A salesman for Central Wholesale Florists in Toronto."],
     ["1951","Listed at both the Windsor Apartments and 78 Petman Avenue in Toronto."],
     ["1952","Listed on Petman Avenue, with Betty Gasgarth now at the Windsor Apartments."],
@@ -164,21 +165,25 @@ const PEOPLE = {
   ],
   next: "Don’s Ontario birth registration would be the most direct check. The 1958 divorce petition may also name children.",
   photos: [
+    ["A8-link45","Toronto directory, 1945, pages 519 and 852. Donald and the painter John Link both give apartment 34 at 414 Jarvis. The next John worked at CGE and lived on Birchview Crescent.","doc"],
     ["A8-link","Toronto directory, 1946. Donald’s entry is above the Link entries from page 842. The last line places John, a painter, in apartment 34 at 414 Jarvis.","doc"],
     ["A16-1920","Waltham census, 1920. Donald is the youngest boy in William and Mae’s household.","strip"],
     ["A8-1938","Toronto directory, 1938. Donald and Mary, widow of William, share a home and telephone.","doc"],
+    ["A8-riviera","Toronto, 1943. The alphabetical entry and the Riviera Apartments tenant list agree on C10. Mary Quinlan occupied C11.","doc"],
     ["A8-1944","Toronto directory, 1944. Donald at Concord Floral and in apartment 34 on Jarvis Street.","doc"],
     ["A8-jarvis","Windsor Apartments, Toronto. The 1951 street guide lists Donald in unit 34 on the left. The 1952 guide lists Betty in the same unit on the right.","doc"],
     ["A8-1952","Toronto directory, 1952. Betty worked at Dunlop Tires and Donald sold flowers. The entries give different addresses.","doc"],
     ["A8-1960","Boston residents, 1960. The column headings and Donald’s row show his birth year, hotel work and previous residence in Illinois.","doc"]
   ],
   leads: [
-    {"conf":"low","chain":["John Link, painter","Donald Gasgarth’s Toronto household"],"note":"Toronto’s 1946 directory lists John Link and Donald Gasgarth at the same apartment. The 1945 index text gives the same address. The directory does not say how they knew each other or whether they were related.","src":[["Donald, 1946, p. 515","https://archive.org/details/torontocitydirectory1946/page/n684"],["John Link, 1946, p. 842","https://archive.org/details/torontocitydirectory1946/page/n1009"],["Link entries, 1945","https://archive.org/details/torontocitydirectory1945/page/n1027"]]},
+    {"conf":"low","chain":["John Link, painter","Donald Gasgarth’s Toronto household"],"note":"The family remembers a great-grandfather called “Link.” In both 1945 and 1946 Toronto directories list John Link, a painter, at Donald’s exact apartment. Donald was marked on active service in 1945. The entries give no relationship and do not identify Betty’s parents.","src":[["Donald, 1946, p. 515","https://archive.org/details/torontocitydirectory1946/page/n684"],["John Link, 1946, p. 842","https://archive.org/details/torontocitydirectory1946/page/n1009"],["Donald, 1945, p. 519","https://archive.org/details/torontocitydirectory1945/page/n698"],["John Link, 1945, p. 852","https://archive.org/details/torontocitydirectory1945/page/n1027"]]},
     {"conf":"medium","chain":["Donald John Gasgarth (1917–1994)","Donald Gasgarth Sr."],"note":"The Toronto listings connect Donald and Betty to the same apartment in successive years. The Florida index connects a couple of those names, and the Buckley obituary connects Bette’s household with Don. None of these records names the Toronto salesman as Don’s father.","src":[["Toronto directory, 1952","https://archive.org/details/torontocitydirectory1952/page/n744"],["Florida divorce index, 1958","https://www.ancestry.com/search/collections/8837/records/594782"],["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],["Ontario birth records","https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate"],["Broward County court records","https://www.browardclerk.org/GeneralInformation/RecordsRequest"]]}
   ],
   src: [
     ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
     ["Toronto directory, 1938","https://archive.org/details/torontocitydirectory1938/page/n764"],
+    ["Riviera Apartments, 1943","https://archive.org/details/torontocitydirectory1943/page/n2032"],
+    ["Toronto directory, 1943","https://archive.org/details/torontocitydirectory1943/page/n665"],
     ["Toronto directory, 1944","https://archive.org/details/torontocitydirectory1944/page/n679"],
     ["Toronto directory, 1951","https://archive.org/details/torontocitydirectory1951/page/n711"],
     ["Toronto street guide, 1951","https://archive.org/details/torontocitydirectory1951/page/n2120"],
@@ -457,7 +462,7 @@ const PEOPLE = {
   story: [
     "Mae was born in Ireland and came to America in 1908. An index shows that she married Clement R. Douglas in Windham County, Vermont. Her son Clement was born in Brattleboro in 1912. She later married William Gasgarth.",
     "By 1920 Mae and William were living at 85 Pond Street in Waltham, Massachusetts. With them were her sons William and Clement Douglas, aged 8 and 7 and born in Vermont, and young Donald Gasgarth, born in Massachusetts. A Waltham list from 1921 calls her Mary and gives her age as 29. That year she also ran a bakery at 89 Moody Street.",
-    "She appears in Toronto after that. From 1928 the city directories call her William’s widow. She kept the house at 115½ Mutual Street for more than ten years. She appears to have taken lodgers, since people with many other surnames shared her telephone.",
+    "She appears in Toronto after that. From 1928 the city directories call her William’s widow. The 1934 directory puts two clerks named Clement and William Douglas at her address on Mutual Street. The following year the directory lists Mary Gasgarth under boarding houses. Her telephone number, EL 3620, appears again beside both Mary and Donald in 1938.",
     "She died in 1939 in York, Ontario. An index lists her both as Molly Gasgarth and as Molly Lawlor. The marriage and death records themselves have not been seen."
   ],
   events: [
@@ -467,16 +472,24 @@ const PEOPLE = {
     ["1920","Aged 28, living at 85 Pond Street, Waltham, with her husband and three boys."],
     ["1921","Listed in Waltham as Mary, aged 29, and as manager of a bakery on Moody Street."],
     ["1928","Named in Toronto as William’s widow, living on Mutual Street."],
+    ["1935","Listed in the boarding house section at 115–115½ Mutual Street, Toronto."],
     ["1939","Died in York, Ontario, according to an index."]
   ],
   next: "Her Vermont marriage record and her Irish birthplace.",
   photos: [
     ["A16-1920","1920 census, Waltham: Mae on the second line, born Ireland, arrived 1908","strip"],
+    ["A17-clem","Toronto, 1931. Under Douglas, Clement L. worked for Dominion Rubber and lived at 115½ Mutual.","doc"],
+    ["A17-douglas","Toronto, 1934. Excerpts from the Douglas entries on successive pages show Clement and William at 115–115½ Mutual.","doc"],
+    ["A17-board","Toronto, 1935. The heading and Mary’s listing come from two columns on the same page.","doc"],
     ["A8-1938","Toronto directory, 1938: “Mary (wid Wm)” at 115½ Mutual Street, with her son Donald","doc"]
   ],
   src: [
     ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
-    ["Toronto directory, 1938","https://archive.org/details/torontocitydirectory1938"]
+    ["Clement Douglas, 1931","https://archive.org/details/torontocitydirectory1931/page/n449"],
+    ["Clement Douglas, 1934","https://archive.org/details/torontocitydirectory1934/page/n432"],
+    ["William Douglas, 1934","https://archive.org/details/torontocitydirectory1934/page/n433"],
+    ["Boarding houses, 1935","https://archive.org/details/torontocitydirectory1935/page/n45"],
+    ["Toronto directory, 1938","https://archive.org/details/torontocitydirectory1938/page/n764"]
   ]
 },
 20: {
