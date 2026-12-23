@@ -27,10 +27,12 @@ Open `site/index.html` in a browser, or use the link above. There is no build st
 
 Edit `site/people.js`. The numbered entries in `PEOPLE` start with Connor at 1. For each number n, the father is 2n and the mother is 2n + 1. An ancestor can appear on two branches.
 
-Use a unique lowercase key in `RELATIVES` for a sibling or an additional spouse. Give a sibling a `parents` list such as `[2, 3]`. Give a spouse a single `partner` number and a role such as `"Second husband"`. The chart links both people automatically. Marriage alone never creates a parent link.
+Use a unique lowercase key in `RELATIVES` for a sibling, an additional spouse or an ancestor of that spouse. Give a sibling a `parents` list such as `[2, 3]`. Give a spouse a single `partner` number and a role such as `"Second husband"`. The chart links both people automatically. Marriage alone never creates a parent link.
 
-Run `node --test tools/family.test.mjs` and `node tools/sync-data.mjs` with Node 22 or newer. The JSON export keeps relatives in a separate list with links to the numbered records. The CSV covers Connor and the direct line.
+When a spouse’s parents are known, add their keys to the spouse as a `parents` list. Give each of those ancestors the role `"Father"` or `"Mother"` and set `branch` to the spouse’s key. Earlier generations use the same `branch` value and are listed in the `parents` of their own child. The page writes roles such as “Father of Kathleen Eleanor Cronin” and adds a “Show ancestors” button under the spouse’s card.
+
+Run `node --test tools/family.test.mjs` and `node tools/sync-data.mjs` with Node 22 or newer. The JSON export keeps relatives in a separate list with links to the numbered records and counts the ancestors of spouses on their own. The CSV covers Connor and the direct line.
 
 ## How facts are marked
 
-Select a person to see the evidence and confidence level where available. A pale card and a dashed line mark low confidence. A striped card marks an open question. Small outlined cards show additional spouses. The “Open questions” list collects possible links for further research.
+Select a person to see the evidence and confidence level where available. A pale card and a dashed line mark low confidence. A striped card marks an open question. Gray cards show additional spouses and their families. The “Open questions” list collects possible links for further research.

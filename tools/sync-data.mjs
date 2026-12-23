@@ -7,7 +7,7 @@ import path from 'node:path';
 import family from '../site/family.js';
 
 const at = (...p) => path.join(import.meta.dirname, '..', ...p);
-const { people, ancestorIds, relativeIds, depth, parentsOf, partnersOf } = family;
+const { people, ancestorIds, relativeIds, spouseAncestorIds, depth, parentsOf, partnersOf } = family;
 const ids = [...ancestorIds, ...relativeIds];
 const recordId = id => typeof id === 'number' ? `A-${id}` : `R-${id}`;
 
@@ -22,6 +22,7 @@ for (const id of ids) {
   if (!p.living && !p.story?.length) problems.push(`${id}: missing story`);
   if (!p.living && typeof id === 'number' && !p.events?.length) problems.push(`${id}: missing events`);
   if (p.partner && !p.src?.length) problems.push(`${id}: missing source for marriage`);
+  if (p.branch && !p.src?.length) problems.push(`${id}: missing source for parent link`);
   const years = (p.events ?? []).map(([y]) => parseInt(y) + (/s$/.test(y) ? 9 : 0));
   if (years.some((y, i) => i && y < years[i - 1])) problems.push(`${id}: events out of order`);
 }
@@ -51,6 +52,7 @@ const relatives = relativeIds.map(id => {
   return {
     id: recordId(id), title: p.name, relation: p.role,
     parentIds: parentsOf(id).map(recordId), partnerIds: partnersOf(id).map(recordId),
+    ...(p.branch && { spouseBranchId: recordId(p.branch) }),
     confidence: p.conf, years: p.years, summary: (p.story ?? []).join(' '),
     sources: (p.src ?? []).map(([, url]) => url),
   };
@@ -80,7 +82,8 @@ const leaves = ancestors.filter(a => !a.parentIds.length);
 const stats = {
   generatedAt: changed ? now : old.stats?.generatedAt ?? now,
   totalNodes: ancestors.length,
-  relativeCount: relatives.length,
+  relativeCount: relatives.length - spouseAncestorIds.length,
+  spouseAncestorCount: spouseAncestorIds.length,
   maxGeneration: Math.max(...ancestors.map(a => a.generation)),
   byStatus: countBy('status'),
   byConfidence: countBy('confidence'),

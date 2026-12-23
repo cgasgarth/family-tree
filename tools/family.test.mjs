@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import family from '../site/family.js';
 
-const { ancestorIds, relativeIds, parentsOf, childrenOf, siblingsOf, partnersOf, anchorOf } = family;
+const { people, ancestorIds, relativeIds, parentsOf, childrenOf, siblingsOf, partnersOf, anchorOf, buildFamily } = family;
 
 test('Connor and Trevor share two parents and appear once in each family', () => {
   assert.deepEqual(parentsOf('trevor'), [2, 3]);
@@ -30,10 +30,53 @@ test('family links work in both directions and only ancestors have numbers', () 
   for (const id of [...ancestorIds, ...relativeIds]) {
     assert.ok(ancestorIds.includes(anchorOf(id)));
     for (const parent of parentsOf(id)) {
-      assert.ok(ancestorIds.includes(parent));
+      const spouse = people[id].branch ?? (people[id].partner && id);
+      if (spouse) assert.equal(people[parent].branch, spouse);
+      else assert.ok(ancestorIds.includes(parent));
       assert.ok(childrenOf(parent).includes(id));
     }
     for (const child of childrenOf(id)) assert.ok(parentsOf(child).includes(id));
     for (const partner of partnersOf(id)) assert.ok(partnersOf(partner).includes(id));
   }
+});
+
+const person = (given, extra) => ({ given, last: 'Example', ...extra });
+const example = changes => ({
+  ancestors: { 1: person('Child', { line: 'gasgarth' }), 2: person('Dad'), 3: person('Mom') },
+  relatives: {
+    wife: person('Wife', { full: 'Wife Married Name', role: 'Later wife', partner: 2, parents: ['wife-father', 'wife-mother'] }),
+    'wife-father': person('Fred', { role: 'Father', branch: 'wife' }),
+    'wife-mother': person('Mary', { role: 'Mother', branch: 'wife', parents: ['wife-grandmother'] }),
+    'wife-grandmother': person('Gran', { role: 'Mother', branch: 'wife' }),
+    husband: person('Husband', { role: 'Later husband', partner: 3 }),
+    ...changes,
+  },
+});
+
+test('a spouse’s parents and grandparents form their own branch', () => {
+  const tree = buildFamily(example());
+  assert.deepEqual(tree.parentsOf(1), [2, 3]);
+  assert.deepEqual(tree.childrenOf('wife'), []);
+  assert.deepEqual(tree.childrenOf('wife-grandmother'), ['wife-mother']);
+  assert.deepEqual(tree.pathTo('wife-grandmother'), [1, 2, 'wife', 'wife-mother', 'wife-grandmother']);
+  assert.equal(tree.anchorOf('wife-grandmother'), 2);
+  assert.equal(tree.generationOf('wife-grandmother'), 2);
+  assert.equal(tree.people['wife-father'].role, 'Father of Wife Example');
+  assert.equal(tree.people['wife-grandmother'].role, 'Mother of Mary Example');
+  assert.deepEqual(tree.spouseAncestorIds, ['wife-father', 'wife-mother', 'wife-grandmother']);
+});
+
+test('a spouse without known parents still links to their partner', () => {
+  const tree = buildFamily(example());
+  assert.deepEqual(tree.parentsOf('husband'), []);
+  assert.deepEqual(tree.partnersOf('husband'), [3]);
+  assert.deepEqual(tree.partnersOf(3), [2, 'husband']);
+});
+
+test('a spouse’s branch rejects parents from outside it', () => {
+  const husband = parents => ({ husband: person('Husband', { role: 'Later husband', partner: 3, parents }) });
+  assert.throws(() => buildFamily(example(husband([2]))), /Invalid parent of husband/);
+  assert.throws(() => buildFamily(example(husband(['wife-father']))), /Invalid parent of husband/);
+  assert.throws(() => buildFamily(example({ stray: person('Stray', { role: 'Father', branch: 'wife' }) })), /Not linked to a child/);
+  assert.throws(() => buildFamily(example({ 'wife-grandmother': person('Gran', { role: 'Mother', branch: 'wife', parents: ['wife-mother'] }) })), /Invalid parent of wife-grandmother/);
 });

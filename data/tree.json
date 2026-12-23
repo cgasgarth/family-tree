@@ -3,6 +3,7 @@
     "generatedAt": "2026-12-23T16:53:40.714Z",
     "totalNodes": 83,
     "relativeCount": 18,
+    "spouseAncestorCount": 0,
     "maxGeneration": 9,
     "byStatus": {
       "living": 5,
