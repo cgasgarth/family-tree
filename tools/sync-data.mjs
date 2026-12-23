@@ -14,7 +14,8 @@ const recordId = id => typeof id === 'number' ? `A-${id}` : `R-${id}`;
 const problems = [];
 for (const id of ids) {
   const p = people[id];
-  const images = new Set((p.photos ?? []).map(([file]) => file));
+  const leadPhotos = (p.leads ?? []).flatMap(lead => lead.photos ?? []);
+  const images = new Set([...(p.photos ?? []), ...leadPhotos].map(([file]) => file));
   if (p.face) images.add(p.face);
   for (const file of images) {
     if (!fs.existsSync(at('site/records', file + '.jpg'))) problems.push(`${id}: no picture ${file}`);

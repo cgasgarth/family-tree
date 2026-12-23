@@ -80,8 +80,10 @@ function placeCards() {
 function cardHTML(id, x, y, width, extraClass = '', extraStyle = '') {
   const p = people[id];
   const classes = ['card', DARK_TEXT_LINES.has(p.line) && 'dark', p.open && 'open', p.conf === 'low' && 'low', extraClass];
-  const lastLine = id === ROOT || siblings.includes(id) ? p.role : [p.partnerRole, p.years].filter(Boolean).join(', ');
-  return `<button class="${classes.filter(Boolean).join(' ')}" data-id="${id}" style="${color(id)};left:${x}px;top:${y}px;width:${width}px;${extraStyle}" aria-label="${esc(p.name + ', ' + roleAndYears(id))}">
+  const status = p.branch && ({ medium: 'Likely', low: 'Possible' })[p.conf];
+  const lastLine = id === ROOT || siblings.includes(id) ? p.role : [p.partnerRole, p.years, status].filter(Boolean).join(', ');
+  const label = [p.name, roleAndYears(id), status].filter(Boolean).join(', ');
+  return `<button class="${classes.filter(Boolean).join(' ')}" data-id="${id}" style="${color(id)};left:${x}px;top:${y}px;width:${width}px;${extraStyle}" aria-label="${esc(label)}">
     <b>${esc(p.given)}</b><span class="last">${esc(p.last)}</span>${lastLine ? `<span>${esc(lastLine)}</span>` : ''}
     ${p.face ? `<img src="records/${p.face}.jpg" alt="">` : ''}</button>`;
 }
@@ -212,9 +214,11 @@ function proofHTML({ conf, next, src }) {
   return body && `<div class="proof">${body}</div>`;
 }
 
-const leadHTML = ({ chain, note, src }) => `<div class="lead">
+const leadHTML = ({ chain, note, src, conf, photos = [] }) => `<div class="lead">
+  <b>${conf === 'medium' ? 'Likely match' : 'Research lead'}</b>
   <ol class="chain">${chain.map(step => `<li>${esc(step)}</li>`).join('')}</ol>
-  <p>${esc(note)}</p>${src ? `<p>${sourceLinks(src)}</p>` : ''}</div>`;
+  <p>${esc(note)}</p>${photosHTML(photos, 'records')}
+  ${src ? `<p>${sourceLinks(src)}</p>` : ''}</div>`;
 
 function personHTML(id) {
   const p = people[id], photos = p.photos ?? [];
@@ -229,7 +233,7 @@ function personHTML(id) {
     ${section('Family', familyHTML(id))}
     ${canClimb ? `<p><button class="btn" data-focus="${id}">Show their ancestors</button></p>` : ''}
     ${section('How we know', proofHTML(p))}
-    ${section('Possible links, not proven', (p.leads ?? []).map(leadHTML).join(''))}`;
+    ${section('Open questions', (p.leads ?? []).map(leadHTML).join(''))}`;
 }
 
 /* Moving around */
@@ -284,7 +288,7 @@ const searchIndex = [...listedAncestors, ...relativeIds].map(id => {
   const { name, years, role, story = [], events = [], photos = [], leads = [] } = people[id];
   const details = id === ROOT ? [] : [years, role, ...story, ...events.flat()];
   const captions = photos.map(([, caption]) => caption);
-  const questions = leads.flatMap(lead => lead.chain);
+  const questions = leads.flatMap(lead => [...lead.chain, lead.note]);
   return { id, name: plain(name), all: plain([name, ...details, ...captions, ...questions].join(' ')) };
 });
 let activeHit = -1;

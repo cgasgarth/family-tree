@@ -1,0 +1,9 @@
+# Richard S. Diefenderfer Sr. and the Hialeah student
+
+[Richard Jr.’s obituary](https://www.genealogybuff.com/ucd/webbbs_config.pl/noframes/read/4586) establishes the family relationship and the son’s North Miami connection. The following are leads for his father. The two school references and the two telephone listings are separate pairs. No middle initial, spouse or parent links either pair to Richard Sr.
+
+* [Hialeah High Record, January 16, 1956, p. 4](https://www.longwebs.org/hhs/Record/HialeahHighSchoolRecord560116.pdf#page=4), third column, names a Richard Diefenderfer among the band sergeants. The boys in the adjacent photograph belong to the Key Club story.
+* [March 31, 1958, p. 7](https://longwebs.org/hhs/Record/HialeahHighSchoolRecord580331.pdf#page=7), second column, places a Richard Diefenderfer on the dean’s list in 12-5.
+* [Miami white pages, September 1962, image 96](https://www.loc.gov/resource/gdcmassbookdig.usteledirec07093/?sp=96) and [September 1964, image 99](https://www.loc.gov/resource/gdcmassbookdig.usteledirec07096/?sp=99) show a Richard with the same address and telephone number both years. The [excerpts](../site/records/Diefenderfer-leads.jpg) retain just the names from these pages.
+
+I checked the searchable text of 15 Miami white-page volumes spanning 1954–1973, then the two page images. Other Diefenderfers lived in the area. I also checked Hialeah census district 13-52B. [Image 48](https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-234416%2F43290879-Florida-234416-0048.jpg/full/2420,/0/default.jpg) has a different household at a later directory address for George W. Diefenderfer. A surname in the same town is insufficient to name a parent. A marriage application naming Richard’s parents, a family notice, or an identified school photograph could distinguish these men.

@@ -26,6 +26,13 @@ test('Richard’s parents stay Vladimir and Mary after both later relationships'
   assert.deepEqual(childrenOf('vincent-giglio'), []);
 });
 
+test('Kay and Clement have independent branches without changing Don’s ancestry', () => {
+  assert.deepEqual(family.pathTo('august-kachelriess'), [1, 2, 4, 'kathleen-cronin', 'vivian-cronin', 'august-kachelriess']);
+  assert.deepEqual(parentsOf('clement-douglas'), ['albert-douglas', 'anna-rourke']);
+  assert.deepEqual(parentsOf(4), [8, 9]);
+  assert.deepEqual(parentsOf(8), [16, 17]);
+});
+
 test('family links work in both directions and only ancestors have numbers', () => {
   for (const id of [...ancestorIds, ...relativeIds]) {
     assert.ok(ancestorIds.includes(anchorOf(id)));

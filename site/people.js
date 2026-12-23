@@ -2519,7 +2519,21 @@ const RELATIVES = {
       ["Richard S. Diefenderfer Jr.’s obituary, 2001","https://www.genealogybuff.com/ucd/webbbs_config.pl/noframes/read/4586"],
       ["Addellyce Overman’s obituary, 2004","https://www.ocala.com/story/news/2004/07/26/obituaries/31313857007/"]
     ],
-    next: "Richard’s parents remain unidentified. A birthplace or family record would help distinguish him from several other Richards in the 1950 census."
+    next: "A marriage application or an obituary naming Richard’s parents would help identify his childhood home. The Miami records below give only a first and last name.",
+    leads: [
+      {
+        conf: "low",
+        chain: ["Richard Diefenderfer of Hialeah High","Richard S. Diefenderfer Sr."],
+        note: "In 1956 the Hialeah High band elected a Richard Diefenderfer as a sergeant. Two years later a student of that name made the dean’s list in grade 12. The Miami telephone books for 1962 and 1964 list a Richard Diefenderfer at the same address both years. Richard Jr.’s North Miami roots make the area worth checking, but no record yet connects the student or the subscriber to Berle’s husband.",
+        photos: [["Diefenderfer-leads","Possible matches only. School band officers in 1956, dean’s list in 1958 and Miami listings in 1962 and 1964. The four excerpts show the name without a middle initial.","doc"]],
+        src: [
+          ["Hialeah High Record, January 16, 1956, p. 4","https://www.longwebs.org/hhs/Record/HialeahHighSchoolRecord560116.pdf#page=4"],
+          ["Hialeah High Record, March 31, 1958, p. 7","https://longwebs.org/hhs/Record/HialeahHighSchoolRecord580331.pdf#page=7"],
+          ["Miami, September 1962, image 96","https://www.loc.gov/resource/gdcmassbookdig.usteledirec07093/?sp=96"],
+          ["Miami, September 1964, image 99","https://www.loc.gov/resource/gdcmassbookdig.usteledirec07096/?sp=99"]
+        ]
+      }
+    ]
   },
   "felicidad-torres-gomez": {
     given: "Felicidad",
