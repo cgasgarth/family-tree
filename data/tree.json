@@ -1,9 +1,9 @@
 {
   "stats": {
-    "generatedAt": "2026-12-23T18:35:25.960Z",
+    "generatedAt": "2026-12-23T19:28:03.680Z",
     "totalNodes": 83,
     "relativeCount": 18,
-    "spouseAncestorCount": 20,
+    "spouseAncestorCount": 22,
     "maxGeneration": 9,
     "byStatus": {
       "living": 5,
@@ -1381,58 +1381,98 @@
       ]
     },
     {
-      "id": "R-william-cronin",
-      "title": "William F. Cronin",
-      "relation": "Father of Kathleen Eleanor Cronin",
+      "id": "R-john-joseph-cronin",
+      "title": "John Joseph Cronin",
+      "relation": "Father of William Francis Cronin",
       "parentIds": [],
       "partnerIds": [],
       "spouseBranchId": "R-kathleen-cronin",
       "confidence": "high",
-      "years": "1912–1999",
-      "summary": "William served as a corporal in the U.S. Army during World War II. Back in New York, he worked as an assistant gardener for the city parks department. In 1950 he and his wife lived on Staten Island with their three children. William and Vivian share a plot at Florida National Cemetery in Bushnell. The cemetery register identifies Vivian as his wife.",
+      "summary": "William named his father John Joseph Cronin on his marriage affidavit and John J. Cronin on his federal application. The affidavit gives the United States as John’s birthplace. His son William was born in Brooklyn in 1912.",
       "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/11739203",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3447&rid=4815860"
+      ]
+    },
+    {
+      "id": "R-rose-vandeputte",
+      "title": "Rose Vandeputte",
+      "relation": "Mother of William Francis Cronin",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-kathleen-cronin",
+      "confidence": "high",
+      "summary": "William Francis Cronin gave his mother’s full birth name twice, once on his marriage affidavit and again on his federal application. He spelled it Rose Vandeputte. A likely match is the Rose Cronin who died on Staten Island on October 20, 1935, aged 63. The certificate gives a very similar surname for her father and names her mother as Cecelia Smith. It leaves the husband’s name and informant blank, so the identity still needs checking.",
+      "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/11739203",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3447&rid=4815860",
+        "https://a860-historicalvitalrecords.nyc.gov/view/6348404"
+      ]
+    },
+    {
+      "id": "R-william-cronin",
+      "title": "William Francis Cronin",
+      "relation": "Father of Kathleen Eleanor Cronin",
+      "parentIds": [
+        "R-john-joseph-cronin",
+        "R-rose-vandeputte"
+      ],
+      "partnerIds": [],
+      "spouseBranchId": "R-kathleen-cronin",
+      "confidence": "high",
+      "years": "1912–1999",
+      "summary": "William was born on May 7, 1912, in Kings County, New York. In his marriage affidavit he named his parents as John Joseph Cronin and Rose Vandeputte. His federal application gives the same names, with just an initial for his father’s middle name. A clerk turned the paper sideways to write down an earlier wedding. William and Kathleen had married in Hardin County, Kentucky, on March 15, 1941. Three months later, on June 14, they stood together again at St. Thomas Chapel on Staten Island. Martin Cronin was a witness. William served as a corporal in the U.S. Army during World War II. Back in New York, he worked as an assistant gardener for the city parks department. In 1950 he and his wife lived on Staten Island with their three children. William and Vivian share a plot at Florida National Cemetery in Bushnell. The cemetery register identifies Vivian as his wife.",
+      "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/11739203",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3447&rid=4815860",
         "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009535%2F43290879-New_York-009535-0019.jpg/full/2420,/0/default.jpg",
         "https://www.legacy.com/us/obituaries/heraldtribune/name/vivian-cronin-obituary?id=50412064",
-        "https://www.interment.net/data/us/fl/sumter/flornat/surnames-cr-cs.htm",
-        "https://archive.org/details/NYC_Marriage_Index_Staten_Island_1941-1942/page/n50",
-        "https://archive.org/details/NYC_Marriage_Index_Staten_Island_1941-1942/page/n122"
+        "https://www.interment.net/data/us/fl/sumter/flornat/surnames-cr-cs.htm"
       ]
     },
     {
       "id": "R-august-kachelriess",
       "title": "August Godfrey Kachelriess",
-      "relation": "Father of Vivian K. Cronin",
+      "relation": "Father of Kathleen Vivian Kalriess",
       "parentIds": [],
       "partnerIds": [],
       "spouseBranchId": "R-kathleen-cronin",
-      "confidence": "medium",
-      "summary": "August worked as a toolmaker on Staten Island in 1950. The census lists three grown sons at home. Two of them, Lawrence and Theodore, worked as a truck driver and a machinist. The page gives New York as August’s birthplace. The family history lists Kathleen Vivian among the children. The county birth index matches Kay’s mother by first name, county and exact birth date. The parent link is probable until her birth or marriage record confirms it.",
+      "confidence": "high",
+      "years": "born 1887",
+      "summary": "August was a toolmaker. His daughter placed his birth in Astoria, Long Island. The New York index has an August under a variant spelling there on August 18, 1887. That date agrees with the family history. In 1920 August owned a home in Mountainside, New Jersey. The census lists five children, including Vivian, and gives Germany as the birthplace of both his parents. By 1950 August and Catherine lived on Staten Island. Three sons were still at home. Two of his children, August Jr. and Kathleen, used Kalriess when they married. His son Theodore gave his own surname as Kalriess and his father’s as Kachelriess. Both spellings appear on the same federal entry.",
       "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/11739203",
+        "https://archive.org/details/New_York_State_Birth_Index_1887/page/n355",
+        "https://archive.org/details/14thcensusofpopu1071unit/page/n291",
+        "https://a860-historicalvitalrecords.nyc.gov/view/10182843",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=94081",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=94078",
         "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009538%2F43290879-New_York-009538-0003.jpg/full/2420,/0/default.jpg",
-        "https://ancestors.familysearch.org/en/GVD2-GL4/john-dewar-kachelriess-1920-1970",
-        "https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n281",
-        "https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n285"
+        "https://ancestors.familysearch.org/en/GVD2-GL4/john-dewar-kachelriess-1920-1970"
       ]
     },
     {
       "id": "R-catherine-murray",
       "title": "Catherine Murray",
-      "relation": "Mother of Vivian K. Cronin",
+      "relation": "Mother of Kathleen Vivian Kalriess",
       "parentIds": [],
       "partnerIds": [],
       "spouseBranchId": "R-kathleen-cronin",
-      "confidence": "medium",
-      "summary": "The 1950 census calls her Katherine and gives Canada as her birthplace. She was living on Staten Island with August and three sons. Their son John’s family history gives her name as Catherine Murray. Her Canadian hometown and birth surname still need confirmation from an original record. The family history lists Kathleen Vivian among the children. The county birth index matches Kay’s mother by first name, county and exact birth date. The parent link is probable until her birth or marriage record confirms it.",
+      "confidence": "high",
+      "summary": "Catherine came from Prince Edward Island, Canada. Her daughter’s marriage affidavit gives the island by name. Her children’s records variously call her Catherine and Katherine Murray. The 1920 census places her in Mountainside, New Jersey, with August and their children. By 1950 she lived on Staten Island. The enumerator recorded Canada as her birthplace.",
       "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/11739203",
+        "https://archive.org/details/14thcensusofpopu1071unit/page/n291",
+        "https://a860-historicalvitalrecords.nyc.gov/view/10182843",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=94081",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=94078",
         "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009538%2F43290879-New_York-009538-0003.jpg/full/2420,/0/default.jpg",
-        "https://ancestors.familysearch.org/en/GVD2-GL4/john-dewar-kachelriess-1920-1970",
-        "https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n281",
-        "https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n285"
+        "https://ancestors.familysearch.org/en/GVD2-GL4/john-dewar-kachelriess-1920-1970"
       ]
     },
     {
       "id": "R-vivian-cronin",
-      "title": "Vivian K. Cronin",
+      "title": "Kathleen Vivian “Vivian” Kalriess Cronin",
       "relation": "Mother of Kathleen Eleanor Cronin",
       "parentIds": [
         "R-august-kachelriess",
@@ -1442,17 +1482,20 @@
       "spouseBranchId": "R-kathleen-cronin",
       "confidence": "high",
       "years": "1915–2004",
-      "summary": "Vivian was born in Roselle Park, New Jersey. On Staten Island, she led Girl Scouts, guided visitors along the nature trails at High Rock and served as president of the South Shore Garden Club. She also volunteered at Richmond Memorial Hospital. The census lists her as Kathleen V. Her obituary uses Vivian K. and names all three children in the same order as the census. The cemetery register links her to William. She later lived in St. Petersburg and Port Charlotte, Florida. Her likely birth name was Kathleen Vivian Kachelriess. The Union County index gives Kathleen’s birth as January 22, 1915, the date recorded for Vivian at Florida National Cemetery. A family tree names Kathleen Vivian and Augusta Edna as sisters. Augusta E. also appears in the county index. The strongest candidates for their parents are August and Catherine. On Staten Island in 1950, someone crossed out a shorter spelling of August’s surname and wrote Kachelriess above it. That may explain the shorter name beside Kathleen in the marriage index. Her own birth certificate would settle the question.",
+      "summary": "Vivian was born on January 22, 1915. Her family used several spellings of their surname. The Union County birth index lists Kathleen Kachelriess. The 1920 census calls her Vivian, five years old, with four siblings in Mountainside. On her marriage affidavit she signed Kathleen Kalriess Cronin. Her federal records use Vivian Kathlyn. Both the Kalriess and Cronin entries name August G. Kalriess and Katherine Murray. She spelled her mother’s name Catherine on the marriage papers and gave her birthplace as Prince Edward Island, Canada. On Staten Island Vivian led Girl Scouts, guided visitors along the nature trails at High Rock and served as president of the South Shore Garden Club. She volunteered at Richmond Memorial Hospital and later lived in St. Petersburg and Port Charlotte, Florida.",
       "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/11739203",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=94081",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3447&rid=4817865",
+        "https://archive.org/details/14thcensusofpopu1071unit/page/n291",
+        "https://a860-historicalvitalrecords.nyc.gov/view/10182843",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=94078",
         "https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n281",
         "https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n285",
         "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009538%2F43290879-New_York-009538-0003.jpg/full/2420,/0/default.jpg",
-        "https://ancestors.familysearch.org/en/GVD2-GL4/john-dewar-kachelriess-1920-1970",
         "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009535%2F43290879-New_York-009535-0019.jpg/full/2420,/0/default.jpg",
         "https://www.legacy.com/us/obituaries/heraldtribune/name/vivian-cronin-obituary?id=50412064",
-        "https://www.interment.net/data/us/fl/sumter/flornat/surnames-cr-cs.htm",
-        "https://archive.org/details/NYC_Marriage_Index_Staten_Island_1941-1942/page/n50",
-        "https://archive.org/details/NYC_Marriage_Index_Staten_Island_1941-1942/page/n122"
+        "https://www.interment.net/data/us/fl/sumter/flornat/surnames-cr-cs.htm"
       ]
     },
     {
@@ -1655,11 +1698,13 @@
         "A-4"
       ],
       "confidence": "high",
-      "summary": "Kay grew up on Staten Island with two older brothers, William and Theodore. In 1950 their father worked in the city parks and their mother worked in payroll at a shipbuilding business. The census taker put Kathleen E. on the very last line of the page. Kay’s mother appears in records as both Kathleen and Vivian. A New Jersey birth entry and a family history point to the Kachelriess family. Kay’s maternal grandparents were probably August, a toolmaker, and Catherine, who was born in Canada. Kay and Don married in Broward County, Florida, in 1976. Her mother’s obituary names her as Kathleen C. Gasgarth. In the Buckley family’s notice, the couple are Don and Kay of Port Charlotte.",
+      "summary": "Kay grew up on Staten Island with two older brothers, William and Theodore. In 1950 their father worked in the city parks and their mother worked in payroll at a shipbuilding business. The census taker put Kathleen E. on the very last line of the page. Her parents celebrated their marriage twice in 1941. A clerk wrote the details of the Kentucky wedding along the edge of their New York affidavit. The second ceremony took place in June at St. Thomas Chapel on Staten Island. Kay’s father William was born in Brooklyn. Her mother, known as Vivian, grew up in New Jersey. The couple signed their marriage papers as William Francis Cronin and Kathleen Vivian Kalriess. Those papers take Kay’s family back to four grandparents, John and Rose on one side and August and Catherine on the other. Kay and Don married in Broward County, Florida, in 1976. Her mother’s obituary names her as Kathleen C. Gasgarth. In the Buckley family’s notice, the couple are Don and Kay of Port Charlotte.",
       "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/11739203",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3447&rid=4815860",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=94081",
         "https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n281",
         "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009538%2F43290879-New_York-009538-0003.jpg/full/2420,/0/default.jpg",
-        "https://ancestors.familysearch.org/en/GVD2-GL4/john-dewar-kachelriess-1920-1970",
         "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009535%2F43290879-New_York-009535-0019.jpg/full/2420,/0/default.jpg",
         "https://www.ancestry.com/search/collections/8784/records/7885735",
         "https://www.legacy.com/us/obituaries/heraldtribune/name/vivian-cronin-obituary?id=50412064",

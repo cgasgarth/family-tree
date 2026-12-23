@@ -575,10 +575,30 @@
    "caption": "1860 slave schedule. Lines 5 to 31, right side, list 27 people held by John Simms"
   }
  ],
+ "R-john-joseph-cronin": [
+  {
+   "src": "records/Cronin-affidavit.jpg",
+   "caption": "William and Kathleen signed the affidavit on May 24, 1941. Excerpts show their birth dates, their parents and the signatures."
+  }
+ ],
+ "R-rose-vandeputte": [
+  {
+   "src": "records/Cronin-affidavit.jpg",
+   "caption": "William and Kathleen signed the affidavit on May 24, 1941. Excerpts show their birth dates, their parents and the signatures."
+  }
+ ],
  "R-william-cronin": [
   {
-   "src": "records/Cronin-1941.jpg",
-   "caption": "Richmond County, 1941. William F. Cronin and Kathleen V. appear on separate pages under license 564, May 24. The handwriting leaves the bride’s surname uncertain."
+   "src": "records/Cronin-affidavit.jpg",
+   "caption": "William and Kathleen signed the affidavit on May 24, 1941. Excerpts show their birth dates, their parents and the signatures."
+  },
+  {
+   "src": "records/Cronin-Hardin.jpg",
+   "caption": "The clerk’s note in the margin of the May affidavit, rotated to read horizontally. It gives Hardin County, Kentucky, license 334 and March 15, 1941."
+  },
+  {
+   "src": "records/Cronin-return.jpg",
+   "caption": "The priest recorded the ceremony at St. Thomas Chapel on June 14, 1941, at half past five in the afternoon."
   },
   {
    "src": "records/Cronin-1950.jpg",
@@ -587,25 +607,61 @@
  ],
  "R-august-kachelriess": [
   {
-   "src": "records/Kachelriess-1950.jpg",
-   "caption": "Staten Island, 1950. A correction above August’s name gives the longer surname. The next four lines show Katherine and sons John, Lawrence and Theodore."
+   "src": "records/Kalriess-Astoria.jpg",
+   "caption": "The 1887 New York birth index lists August in Astoria on August 18, entry 27594. The index spells the name Kachalreis."
   },
   {
-   "src": "records/Cronin-1915.jpg",
-   "caption": "Union County, New Jersey. Kathleen Kachelriess appears under January 1915 and Augusta E. Kachelreiss under October 1917. Excerpts from pages 275 and 277."
+   "src": "records/Cronin-affidavit.jpg",
+   "caption": "William and Kathleen signed the affidavit on May 24, 1941. Excerpts show their birth dates, their parents and the signatures."
+  },
+  {
+   "src": "records/Kalriess-1920.jpg",
+   "caption": "Mountainside, New Jersey, 1920. The census lists August and his family. Vivian is five on line 77, between August and Edna."
+  },
+  {
+   "src": "records/Kalriess-1937.jpg",
+   "caption": "In 1937 Kathleen’s brother August Godfrey Kalriess named his parents as August and Katherine Murray."
+  },
+  {
+   "src": "records/Kachelriess-1950.jpg",
+   "caption": "Staten Island, 1950. A correction above August’s name gives the longer surname. The next four lines show Katherine and sons John, Lawrence and Theodore."
   }
  ],
  "R-catherine-murray": [
   {
-   "src": "records/Kachelriess-1950.jpg",
-   "caption": "Staten Island, 1950. A correction above August’s name gives the longer surname. The next four lines show Katherine and sons John, Lawrence and Theodore."
+   "src": "records/Cronin-affidavit.jpg",
+   "caption": "William and Kathleen signed the affidavit on May 24, 1941. Excerpts show their birth dates, their parents and the signatures."
   },
   {
-   "src": "records/Cronin-1915.jpg",
-   "caption": "Union County, New Jersey. Kathleen Kachelriess appears under January 1915 and Augusta E. Kachelreiss under October 1917. Excerpts from pages 275 and 277."
+   "src": "records/Kalriess-1920.jpg",
+   "caption": "Mountainside, New Jersey, 1920. The census lists August and his family. Vivian is five on line 77, between August and Edna."
+  },
+  {
+   "src": "records/Kalriess-1937.jpg",
+   "caption": "In 1937 Kathleen’s brother August Godfrey Kalriess named his parents as August and Katherine Murray."
+  },
+  {
+   "src": "records/Kachelriess-1950.jpg",
+   "caption": "Staten Island, 1950. A correction above August’s name gives the longer surname. The next four lines show Katherine and sons John, Lawrence and Theodore."
   }
  ],
  "R-vivian-cronin": [
+  {
+   "src": "records/Cronin-affidavit.jpg",
+   "caption": "William and Kathleen signed the affidavit on May 24, 1941. Excerpts show their birth dates, their parents and the signatures."
+  },
+  {
+   "src": "records/Cronin-Hardin.jpg",
+   "caption": "The clerk’s note in the margin of the May affidavit, rotated to read horizontally. It gives Hardin County, Kentucky, license 334 and March 15, 1941."
+  },
+  {
+   "src": "records/Kalriess-1920.jpg",
+   "caption": "Mountainside, New Jersey, 1920. The census lists August and his family. Vivian is five on line 77, between August and Edna."
+  },
+  {
+   "src": "records/Cronin-return.jpg",
+   "caption": "The priest recorded the ceremony at St. Thomas Chapel on June 14, 1941, at half past five in the afternoon."
+  },
   {
    "src": "records/Cronin-1915.jpg",
    "caption": "Union County, New Jersey. Kathleen Kachelriess appears under January 1915 and Augusta E. Kachelreiss under October 1917. Excerpts from pages 275 and 277."
@@ -617,10 +673,6 @@
   {
    "src": "records/Cronin-1950.jpg",
    "caption": "The Cronin family on Staten Island, April 29, 1950. Kay appears on the last line, below William Jr. and Theodore."
-  },
-  {
-   "src": "records/Cronin-1941.jpg",
-   "caption": "Richmond County, 1941. William F. Cronin and Kathleen V. appear on separate pages under license 564, May 24. The handwriting leaves the bride’s surname uncertain."
   }
  ],
  "R-george-basalyga": [
@@ -709,6 +761,14 @@
   {
    "src": "records/Cronin-1950.jpg",
    "caption": "The Cronin family on Staten Island, April 29, 1950. Kay appears on the last line, below William Jr. and Theodore."
+  },
+  {
+   "src": "records/Cronin-affidavit.jpg",
+   "caption": "William and Kathleen signed the affidavit on May 24, 1941. Excerpts show their birth dates, their parents and the signatures."
+  },
+  {
+   "src": "records/Cronin-Hardin.jpg",
+   "caption": "The clerk’s note in the margin of the May affidavit, rotated to read horizontally. It gives Hardin County, Kentucky, license 334 and March 15, 1941."
   },
   {
    "src": "records/Cronin-1915.jpg",
