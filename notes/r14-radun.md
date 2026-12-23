@@ -1,0 +1,31 @@
+# The Babul family in Raduń parish
+
+## Following the birthday
+
+The [New York death record for Felix Babul](https://a860-historicalvitalrecords.nyc.gov/view/6550806) names Dominick and Josephine. His American [genealogical index](https://www.ancestry.com/genealogy/records/felix-babul-24-6q3tk1) gives September 26, 1886 and Vilna. The [1920 household](https://archive.org/details/14thcensusofpopu1673unit/page/n591) gives the Vilnius area. The [Raduń index](https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Feliks&from_date=1887&to_date=1887&bdm=B) records Feliks Babula, September 26, **1887**, entry 257. His parents were Dominik and Józefa. Both first names, the surname variant and the exact day and month make a strong case. The one-year difference remains. We still need a U.S. record naming his village.
+
+Kozakowszczyzna belonged to [Raduń parish in the Lida area](https://www.zl.pawet.net/zl/2005_68/6.html). The [modern Voranava district list](https://voronovo.rajon.by/mesta/) distinguishes two places with versions of that name, old and new. The nineteenth-century entry does not distinguish them. Avoid a precise map pin or an inference about nationality from changing borders.
+
+## Reading the index
+
+The Polish Genealogical Society’s Geneteka database links these entries to images. Hover over the information icon to see the date and remarks. The FamilySearch images required sign-in. I read the index and its annotations. The links in the last column are for verification against the original. Dates follow the index without calendar conversions. The entries below are in Raduń unless otherwise noted.
+
+| Date and entry | Interpretation | Linked register |
+| --- | --- | --- |
+| [May 9, 1882, marriage 35](https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S) | Dominik Babul, bachelor, 26, and Józefa Ziemienczuk, unmarried, 23, both from Kozakowszczyzna. Parents Jan and Rozalia, Antoni and Anna. | [Marriage](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS) |
+| [September 1, 1885, birth 243](https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&from_date=1885&to_date=1887&bdm=B) | Marianna Babula, daughter of the same couple in the village. | [Birth](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Z47K-5) |
+| [May 22 and October 27, 1886, deaths 128 and 225](https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&from_date=1886&to_date=1886&bdm=D) | Michalina and Marianna, daughters of Dominik and Józefa. Marianna’s indexed age of two differs from the 1885 birth. | [Michalina](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-DS3W-S) and [Marianna](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-DSMF-Q) |
+| September 26, 1887, birth 257 | Feliks, with the mother’s surname written Ziemianczuk. | [Birth](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-HSW1-F) |
+
+## Two surname conflicts
+
+* **Rozalia.** [Dominik’s likely birth](https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Dominik&from_date=1856&to_date=1856&bdm=B) was August 7, 1856, entry 108. The mother’s surname is uncertain there. The 1882 marriage index reads Babarik. [Other births](https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&from_date=1846&to_date=1859&bdm=B) include Ewa in 1846 and Michał in 1851 with Jodź. [Jan’s death, 1869, entry 50](https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Jan&from_date=1869&to_date=1869&bdm=D) gives age 52, widow Rozalia of the Jodź family and children. His date and identification are provisional.
+* **Anna.** The 1882 index reads Nidul. [Osowo marriage 11, February 2, 1847](https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Ziemienczuk&search_name=Antoni&from_date=1847&to_date=1847&bdm=S) pairs Antoni of Raduń with Anna Hajdul. In the [village death entries](https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Ziemianczuk&search_name=Anna&from_date=1877&to_date=1878&bdm=D), Anna Gajduk left Antoni in 1877, while the Anna who died in 1878 left Andrzej. The 1847 record names Jan and Katarzyna Szostajć for the groom and Bartłomiej and Teresa Laskowska for the bride. The possible [1823 birth](https://www.familysearch.org/ark:/61903/3:1:3QS7-89FL-92B6?i=97&cat=2325345) and [1821 wedding](https://www.familysearch.org/ark:/61903/3:1:3QS7-99FL-SX2B?i=933&cat=2325345) are leads. The age and mother’s surname need checking.
+
+## Rhode Island
+
+[Central Falls, 1916, page 16](https://sosri.access.preservica.com/uncategorized/IO_f7621547-11e5-464c-af32-4075d3937b93/), PDF page 21, seventh entry. The [register excerpt](../evidence/r14/Central-Falls-1916-p16.jpg) gives January 5, Mary Babul, fourth child, 547 High Street. Philix Babul, 29, worked in a cotton mill. Carolina Herkel was 27. The recorded birth countries are Russia and Austria. [Mary’s application](https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=5133465) connects Mary Datz and Mary Giglio and names her parents Felix Babul and Karolina Chyrchel. [Anita’s entry](https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=2328332) uses Herchel. These records outweigh the New York birthplace on the 1940 census.
+
+A Karolina Hyrchel in Breń Osuchowski in 1897 is too young given the other dates. I left that family out. The name alone cannot identify her home parish.
+
+[Central Falls, 1919, page 27](https://sosri.access.preservica.com/uncategorized/IO_fac7fd21-6bcd-4441-be47-32ff76976bff/), PDF page 30. The [June 13 entry](../evidence/r14/Central-Falls-1919-p27.jpg) records Antonia Babola, fifth child at 55 Cross Street. Father Felix Babola, 33, liquor dealer, born Russia. Mother Carolina Hyichel, 31, born Austria. The birth date and city match Anita’s application. The parents’ names, the birth order after Mary and the Cross Street address at the next census support the identification despite the different given name.

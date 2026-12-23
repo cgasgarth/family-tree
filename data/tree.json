@@ -1,19 +1,19 @@
 {
   "stats": {
-    "generatedAt": "2026-12-23T19:28:03.680Z",
-    "totalNodes": 83,
+    "generatedAt": "2026-12-23T19:40:08.306Z",
+    "totalNodes": 87,
     "relativeCount": 18,
     "spouseAncestorCount": 22,
     "maxGeneration": 9,
     "byStatus": {
       "living": 5,
-      "partial": 63,
+      "partial": 67,
       "open": 2,
       "low_confidence": 13
     },
     "byConfidence": {
       "high": 42,
-      "medium": 28,
+      "medium": 32,
       "low": 13
     },
     "byGeneration": {
@@ -23,11 +23,11 @@
       "4": 8,
       "5": 12,
       "6": 16,
-      "7": 20,
+      "7": 24,
       "8": 12,
       "9": 8
     },
-    "terminalLeafCount": 42,
+    "terminalLeafCount": 44,
     "nonColdLeaves": [
       "A-9 (partial)",
       "A-12 (partial)",
@@ -37,14 +37,16 @@
       "A-27 (partial)",
       "A-32 (open)",
       "A-43 (partial)",
-      "A-52 (partial)",
-      "A-53 (partial)",
       "A-59 (partial)",
       "A-61 (partial)",
       "A-67 (partial)",
       "A-80 (partial)",
       "A-82 (partial)",
       "A-83 (partial)",
+      "A-104 (partial)",
+      "A-105 (partial)",
+      "A-106 (partial)",
+      "A-107 (partial)",
       "A-112 (partial)",
       "A-113 (partial)",
       "A-120 (partial)",
@@ -75,9 +77,9 @@
         "A-2",
         "A-3"
       ],
-      "summary": "This chart holds 80 of your ancestors, across nine generations counting you. One of them put a doughnut machine in his shop window and drew such crowds that the police ordered him to stop. Another worked in a Rhode Island iron foundry and was later found drowned in New York’s East River. There is also a mill girl who was spinning cotton at ten, and there are soldiers from both sides of the Civil War. Your mother’s Houston and Rich lines and your father’s Overman line are the best documented, while the Gasgarth line is still broken at one link, because the father of Donald Sr. is likely but not confirmed. Sources: https://www.uretf.com/current-managers",
+      "summary": "The chart spans nine generations, counting you. One of them put a doughnut machine in his shop window and drew such crowds that the police ordered him to stop. Another worked in a Rhode Island iron foundry and was later found drowned in New York’s East River. There is also a mill girl who was spinning cotton at ten, and there are soldiers from both sides of the Civil War. Your mother’s Houston and Rich lines and your father’s Overman line are the best documented, while the Gasgarth line is still broken at one link, because the father of Donald Sr. is likely but not confirmed. Sources: https://www.uretf.com/current-managers",
       "warmingEvidenceNeeded": "",
-      "updatedAt": "2026-12-22T22:51:13.477Z"
+      "updatedAt": "2026-12-23T19:33:44.880Z"
     },
     {
       "id": "A-2",
@@ -273,9 +275,9 @@
         "A-26",
         "A-27"
       ],
-      "summary": "1916–1997 Mary grew up in a Polish-speaking home in the mill town of Central Falls, Rhode Island. Her father worked in an iron foundry and her mother was a weaver. In 1920 Mary was three, the second youngest of five children. She was 19 when her father drowned in New York. Five years later she was living with Vladimir and their little boy Richard on Broome Street in Brooklyn. A circled X beside Mary’s name identifies her as the person who answered the census questions. The page gives New York as her birthplace, in conflict with the earlier Rhode Island census. She later married Vincent Giglio. She is buried in Pawtucket, in the same cemetery as her parents. Sources: https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1429/m-t0627-02583-00619.jpg https://archive.org/details/14thcensusofpopu1673unit/page/n591 https://www.findagrave.com/memorial/230818843/mary-josephine-datz_giglio https://www.ancestry.com/genealogy/records/mary-babul-24-3v7z5n",
-      "warmingEvidenceNeeded": "Her 1916 Rhode Island birth record.",
-      "updatedAt": "2026-12-23T18:19:16.130Z"
+      "summary": "1916–1997 Mary was born at 547 High Street in Central Falls on January 5, 1916. The birth register lists her as the fourth child. Her father, 29, worked in a cotton mill. Her mother was 27. Mary grew up in a Polish-speaking home in the mill town of Central Falls, Rhode Island. Her father worked in an iron foundry and her mother was a weaver. In 1920 Mary was three, the second youngest of five children. She was 19 when her father drowned in New York. Five years later she was living with Vladimir and their little boy Richard on Broome Street in Brooklyn. A circled X beside Mary’s name identifies her as the person who answered the census questions. That page gives New York as her birthplace. Her federal application points back to Central Falls, Rhode Island, where the 1920 census found her as a child. Mary’s Social Security record connects her two married names, Datz and Giglio, and gives her parents as Felix Babul and Karolina Chyrchel. She later lived as Mary Giglio and is buried in Pawtucket, in the same cemetery as her parents. Sources: https://sosri.access.preservica.com/uncategorized/IO_f7621547-11e5-464c-af32-4075d3937b93/ https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=5133465 https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1429/m-t0627-02583-00619.jpg https://archive.org/details/14thcensusofpopu1673unit/page/n591 https://www.findagrave.com/memorial/230818843/mary-josephine-datz_giglio https://www.ancestry.com/genealogy/records/mary-babul-24-3v7z5n",
+      "warmingEvidenceNeeded": "A marriage record with Vladimir would give the date and place they married.",
+      "updatedAt": "2026-12-23T19:36:12.107Z"
     },
     {
       "id": "A-14",
@@ -417,23 +419,23 @@
         "A-52",
         "A-53"
       ],
-      "summary": "1886–1935 Felix worked in an iron foundry in Central Falls, Rhode Island. In 1920 he rented a home on Cross Street for his wife, Karolina, their five children and a boarder from the same part of the world. Karolina worked as a weaver in a mill. The census taker wrote that Felix could write but not read, and that he did not speak English. He was a Polish speaker from the Vilnius area, which was then part of the Russian Empire. He came to America in 1907. In January 1935 he was found drowned in the East River in Manhattan, far from his home in Pawtucket. The medical examiner could not say how it happened. His last job was listed as kitchen man. He was brought back to Pawtucket for burial. Sources: https://archive.org/details/14thcensusofpopu1673unit/page/n591 https://a860-historicalvitalrecords.nyc.gov/view/6550806 https://www.ancestry.com/genealogy/records/felix-babul-24-6q3tk1",
-      "warmingEvidenceNeeded": "His Rhode Island naturalization papers should give his birthplace in full.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "summary": "1886 or 1887–1935 Felix worked in an iron foundry in Central Falls, Rhode Island. In 1920 he rented a home on Cross Street for his wife, Karolina, their five children and a boarder from the same part of the world. Karolina worked as a weaver in a mill. The census taker wrote that Felix could write but not read, and that he did not speak English. The strongest lead to Felix’s birthplace is Kozakowszczyzna, a village in Raduń parish in what is now Belarus. The parish index records a Feliks Babula born there on September 26, 1887. His parents, Dominik and Józefa, match the Dominick and Josephine on his New York death certificate. An American genealogy index gives the same day and month a year earlier. The difference remains unresolved. The village records give his mother’s surname as Ziemienczuk or Ziemianczuk. They also show that the family lost two little girls, Michalina and Marianna, in 1886, the year before Feliks was born. The original register images still need checking. In January 1935 he was found drowned in the East River in Manhattan, far from his home in Pawtucket. The medical examiner could not say how it happened. His last job was listed as kitchen man. He was brought back to Pawtucket for burial. Sources: https://sosri.access.preservica.com/uncategorized/IO_f7621547-11e5-464c-af32-4075d3937b93/ https://sosri.access.preservica.com/uncategorized/IO_fac7fd21-6bcd-4441-be47-32ff76976bff/ https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Feliks&from_date=1887&to_date=1887&bdm=B https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-HSW1-F https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS https://www.zl.pawet.net/zl/2005_68/6.html https://archive.org/details/14thcensusofpopu1673unit/page/n591 https://a860-historicalvitalrecords.nyc.gov/view/6550806 https://www.ancestry.com/genealogy/records/felix-babul-24-6q3tk1 https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=5133465 https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=2328332 https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Michalina&from_date=1886&to_date=1886&bdm=D https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-DS3W-S https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Marianna&from_date=1886&to_date=1886&bdm=D https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-DSMF-Q",
+      "warmingEvidenceNeeded": "A passenger list or American naturalization record naming Kozakowszczyzna or Raduń would help confirm the match. Compare the original birth entry with the indexed date.",
+      "updatedAt": "2026-12-23T19:40:08.306Z"
     },
     {
       "id": "A-27",
       "ahnentafel": 27,
       "generation": 5,
       "relation": "Maternal 2x great-grandmother",
-      "title": "Karolina Herhel",
+      "title": "Karolina Chyrchel",
       "status": "partial",
       "confidence": "high",
       "childId": "A-13",
       "parentIds": [],
-      "summary": "about 1887–1976 In 1920 Karolina was weaving in a mill while raising five children, the youngest six months old. The family lived in Central Falls, Rhode Island. The census taker wrote that she could read and write but did not speak English. She was born in Galicia, a Polish region then ruled by Austria, and came to America in 1906. She was widowed in 1935 and lived until 1976. Two newspaper obituaries, as quoted on grave pages, give her maiden name as Herhel or Herchel. One index says Wojcik, which has less support. Sources: https://archive.org/details/14thcensusofpopu1673unit/page/n591 https://www.ancestry.com/genealogy/records/mary-babul-24-3v7z5n",
-      "warmingEvidenceNeeded": "Mary’s birth record, to settle her maiden name.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "summary": "about 1888–1976 In 1920 Karolina was weaving in a mill while raising five children, the youngest six months old. The family lived in Central Falls, Rhode Island. The census taker wrote that she could read and write but did not speak English. She was born in Galicia, a Polish region then ruled by Austria, and came to America in 1906. She was widowed in 1935 and lived until 1976. The clerk who recorded Mary’s birth typed Carolina Herkel. Three years later a clerk wrote Carolina Hyichel for Antonia Babola. Her birth date, city and parents match those given by Anita Babul. As adults, Mary and Anita gave versions of the same name on their federal applications. Mary gave Karolina Chyrchel and Anita gave Karoline Herchel. Herhel also appears in obituary transcriptions. Her own spelling remains uncertain. Sources: https://sosri.access.preservica.com/uncategorized/IO_f7621547-11e5-464c-af32-4075d3937b93/ https://sosri.access.preservica.com/uncategorized/IO_fac7fd21-6bcd-4441-be47-32ff76976bff/ https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=5133465 https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=2328332 https://archive.org/details/14thcensusofpopu1673unit/page/n591 https://www.ancestry.com/genealogy/records/mary-babul-24-3v7z5n",
+      "warmingEvidenceNeeded": "Look for Karolina’s own spelling and her home parish in her marriage and arrival records.",
+      "updatedAt": "2026-12-23T19:40:08.306Z"
     },
     {
       "id": "A-28",
@@ -604,28 +606,34 @@
       "ahnentafel": 52,
       "generation": 6,
       "relation": "Maternal 3x great-grandfather",
-      "title": "Dominick Babul",
+      "title": "Dominik “Dominick” Babul",
       "status": "partial",
       "confidence": "medium",
       "childId": "A-26",
-      "parentIds": [],
-      "summary": "Dominick is known mainly as a name on his son Felix’s death certificate of 1935, which says he was born in Poland. The 1920 census adds that Felix’s parents came from the Vilnius area and spoke Polish. Nothing else is known about him yet. Sources: https://archive.org/details/14thcensusofpopu1673unit/page/n591 https://a860-historicalvitalrecords.nyc.gov/view/6550806",
-      "warmingEvidenceNeeded": "Catholic church registers from the Vilnius area, about 1886.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "parentIds": [
+        "A-104",
+        "A-105"
+      ],
+      "summary": "born about 1856 Felix’s New York death certificate gives his father’s name as Dominick. In Raduń parish, a groom named Dominik Babul was 26 when he married Józefa Ziemienczuk on May 9, 1882. Both came from Kozakowszczyzna. The same village appears in an 1856 birth entry for Dominik Babula, son of Jan and Rozalia. Those first names agree with the marriage index. The surname given for his mother varies between records. Sources: https://a860-historicalvitalrecords.nyc.gov/view/6550806 https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Dominik&from_date=1856&to_date=1856&bdm=B https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B8-S988-Y https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Marianna&from_date=1885&to_date=1885&bdm=B https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Z47K-5 https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Feliks&from_date=1887&to_date=1887&bdm=B https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-HSW1-F",
+      "warmingEvidenceNeeded": "Compare the mother’s surname on the original birth and marriage records. The American connection depends on the identification of Feliks.",
+      "updatedAt": "2026-12-23T19:33:44.880Z"
     },
     {
       "id": "A-53",
       "ahnentafel": 53,
       "generation": 6,
       "relation": "Maternal 3x great-grandmother",
-      "title": "Josephine, wife of Dominick Babul",
+      "title": "Józefa “Josephine” Ziemienczuk",
       "status": "partial",
       "confidence": "medium",
       "childId": "A-26",
-      "parentIds": [],
-      "summary": "Felix’s death certificate of 1935 names his mother as Josephine, born in Poland. The 1920 census says she was a Polish speaker from the Vilnius area. Her maiden name is not known. Sources: https://archive.org/details/14thcensusofpopu1673unit/page/n591 https://a860-historicalvitalrecords.nyc.gov/view/6550806",
-      "warmingEvidenceNeeded": "Catholic church registers from the Vilnius area, about 1886.",
-      "updatedAt": "2026-12-22T21:27:33.697Z"
+      "parentIds": [
+        "A-106",
+        "A-107"
+      ],
+      "summary": "born about 1859 The New York record names Felix’s mother as Josephine. A close match in Raduń is Józefa Ziemienczuk, 23, daughter of Antoni and Anna. She and Dominik Babul came from the same village. Their daughter Marianna was born in 1885. The following year the parish recorded the deaths of Michalina in May and Marianna in October. The index spells their mother’s surname Ziemianczuk, the spelling also used in her son Feliks’s birth entry. Sources: https://a860-historicalvitalrecords.nyc.gov/view/6550806 https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Marianna&from_date=1885&to_date=1885&bdm=B https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Z47K-5 https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Michalina&from_date=1886&to_date=1886&bdm=D https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-DS3W-S https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Marianna&from_date=1886&to_date=1886&bdm=D https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-DSMF-Q https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Feliks&from_date=1887&to_date=1887&bdm=B https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-HSW1-F",
+      "warmingEvidenceNeeded": "Check her mother’s surname on the original marriage page. The index reads Nidul, while other candidates give Hajdul or Gajduk.",
+      "updatedAt": "2026-12-23T19:33:44.880Z"
     },
     {
       "id": "A-56",
@@ -880,6 +888,62 @@
       "summary": "1830–1912 In 1850 Thomas’s wife was a young farm woman with a three-year-old son, living next door to her husband’s mother. The census calls her Elizabeth. That is very probably Deliah, whose third name was Elizabeth, and a grave page gives her the nickname “Aunt Betty”. One thing does not quite fit. The census gives her age as 18, which would mean she was born about 1832, not 1830. Grave pages also suggest that she and Thomas were first cousins. Sources: https://archive.org/details/populationschedu0171iunix/page/n290 https://www.findagrave.com/memorial/58615194/deliah_susannah_elizabeth-mount",
       "warmingEvidenceNeeded": "Scott County marriage and probate records.",
       "updatedAt": "2026-12-22T21:27:33.697Z"
+    },
+    {
+      "id": "A-104",
+      "ahnentafel": 104,
+      "generation": 7,
+      "relation": "Maternal 4x great-grandfather",
+      "title": "Jan Babul",
+      "status": "partial",
+      "confidence": "medium",
+      "childId": "A-52",
+      "parentIds": [],
+      "summary": "about 1817–1869 Dominik’s marriage index names Jan and Rozalia as his parents. In Kozakowszczyzna the parish recorded the death of a Jan Babula, aged 52, on February 20, 1869. He left a wife Rozalia and children. That family is a likely match. Sources: https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Dominik&from_date=1856&to_date=1856&bdm=B https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B8-S988-Y https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Jan&from_date=1869&to_date=1869&bdm=D https://www.familysearch.org/ark:/61903/3:1:3QS7-8924-2S56",
+      "warmingEvidenceNeeded": "",
+      "updatedAt": "2026-12-23T19:33:44.880Z"
+    },
+    {
+      "id": "A-105",
+      "ahnentafel": 105,
+      "generation": 7,
+      "relation": "Maternal 4x great-grandmother",
+      "title": "Rozalia Babul",
+      "status": "partial",
+      "confidence": "medium",
+      "childId": "A-52",
+      "parentIds": [],
+      "summary": "living in 1869 The Raduń records consistently pair Jan with Rozalia in Kozakowszczyzna. A daughter’s birth and Jan’s death point to Jodź as her birth surname. Dominik’s marriage index reads Babarik. Until the registers resolve that disagreement, Babul is used here as her married name. Sources: https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Dominik&from_date=1856&to_date=1856&bdm=B https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B8-S988-Y https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Ewa&from_date=1846&to_date=1846&bdm=B https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BZ-H3NP https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Jan&from_date=1869&to_date=1869&bdm=D https://www.familysearch.org/ark:/61903/3:1:3QS7-8924-2S56",
+      "warmingEvidenceNeeded": "",
+      "updatedAt": "2026-12-23T19:33:44.880Z"
+    },
+    {
+      "id": "A-106",
+      "ahnentafel": 106,
+      "generation": 7,
+      "relation": "Maternal 4x great-grandfather",
+      "title": "Antoni Ziemienczuk",
+      "status": "partial",
+      "confidence": "medium",
+      "childId": "A-53",
+      "parentIds": [],
+      "summary": "19th century Józefa named Antoni and Anna in the Raduń marriage index. An earlier couple with these names married in Osowo on February 2, 1847. That groom belonged to Raduń parish. The different spellings of Anna’s surname leave this identification open. Sources: https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Ziemienczuk&search_name=Antoni&from_date=1847&to_date=1847&bdm=S https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B8-QQ9K-7 https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Ziemianczuk&search_name=Anna&from_date=1877&to_date=1877&bdm=D https://www.familysearch.org/ark:/61903/3:1:3QS7-L924-2J3",
+      "warmingEvidenceNeeded": "",
+      "updatedAt": "2026-12-23T19:33:44.880Z"
+    },
+    {
+      "id": "A-107",
+      "ahnentafel": 107,
+      "generation": 7,
+      "relation": "Maternal 4x great-grandmother",
+      "title": "Anna Ziemienczuk",
+      "status": "partial",
+      "confidence": "medium",
+      "childId": "A-53",
+      "parentIds": [],
+      "summary": "19th century The index to Józefa’s marriage gives her mother’s name as Anna Nidul. One possibility is Anna Hajdul, who married Antoni Ziemienczuk of Raduń parish in 1847. A death in Kozakowszczyzna in 1877 names Anna Gajduk and her surviving husband Antoni. A second Anna who died there in 1878 was married to Andrzej. The name shown here is her married name. The evidence for the earlier Hajdul family is listed below. Sources: https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Ziemienczuk&search_name=Antoni&from_date=1847&to_date=1847&bdm=S https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B8-QQ9K-7 https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Ziemianczuk&search_name=Anna&from_date=1877&to_date=1877&bdm=D https://www.familysearch.org/ark:/61903/3:1:3QS7-L924-2J3",
+      "warmingEvidenceNeeded": "",
+      "updatedAt": "2026-12-23T19:33:44.880Z"
     },
     {
       "id": "A-112",
@@ -1529,13 +1593,15 @@
       ],
       "partnerIds": [],
       "spouseBranchId": "R-sophie-basalyga",
-      "confidence": "medium",
-      "summary": "Julia and George both gave 51 Box Street when they married. Nearly three decades later, Julia’s death certificate gives the same address. Their daughter Sophie was a teenager when Julia died in 1942. The surname looks like Legezy on the marriage record. Her death certificate gives her father’s name as Zachary Legeza. The records disagree about Julia’s birth year.",
+      "confidence": "high",
+      "summary": "Julia and George both gave 51 Box Street when they married. Nearly three decades later, Julia’s death certificate gives the same address. Their daughter Sophie was a teenager when Julia died in 1942. The surname looks like Legezy on the marriage record. Her death certificate gives her father’s name as Zachary Legeza. The records disagree about Julia’s birth year. Two of Julia’s sons, Fred and John, independently gave the name Julia Legeza on their federal applications. Both named George Basalyga as their father.",
       "sources": [
         "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1570/m-t0627-02586-00895.jpg",
         "https://a860-historicalvitalrecords.nyc.gov/view/8922037",
         "https://a860-historicalvitalrecords.nyc.gov/view/7011769",
-        "https://www.findagrave.com/memorial/112479665"
+        "https://www.findagrave.com/memorial/112479665",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=3454426",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=3454449"
       ]
     },
     {
@@ -1775,7 +1841,9 @@
         "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1570/m-t0627-02586-00895.jpg",
         "https://a860-historicalvitalrecords.nyc.gov/view/8922037",
         "https://a860-historicalvitalrecords.nyc.gov/view/7011769",
-        "https://www.findagrave.com/memorial/112479665"
+        "https://www.findagrave.com/memorial/112479665",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=3454426",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=3454449"
       ]
     },
     {

@@ -8,7 +8,7 @@ const PEOPLE = {
   given: "Connor",
   last: "Gasgarth",
   story: [
-    "This chart holds 80 of your ancestors, across nine generations counting you. One of them put a doughnut machine in his shop window and drew such crowds that the police ordered him to stop. Another worked in a Rhode Island iron foundry and was later found drowned in New York’s East River. There is also a mill girl who was spinning cotton at ten, and there are soldiers from both sides of the Civil War.",
+    "The chart spans nine generations, counting you. One of them put a doughnut machine in his shop window and drew such crowds that the police ordered him to stop. Another worked in a Rhode Island iron foundry and was later found drowned in New York’s East River. There is also a mill girl who was spinning cotton at ten, and there are soldiers from both sides of the Civil War.",
     "Your mother’s Houston and Rich lines and your father’s Overman line are the best documented, while the Gasgarth line is still broken at one link, because the father of Donald Sr. is likely but not confirmed."
   ],
   photos: [
@@ -365,25 +365,36 @@ const PEOPLE = {
   years: "1916–1997",
   conf: "high",
   story: [
+    "Mary was born at 547 High Street in Central Falls on January 5, 1916. The birth register lists her as the fourth child. Her father, 29, worked in a cotton mill. Her mother was 27.",
     "Mary grew up in a Polish-speaking home in the mill town of Central Falls, Rhode Island. Her father worked in an iron foundry and her mother was a weaver. In 1920 Mary was three, the second youngest of five children.",
-    "She was 19 when her father drowned in New York. Five years later she was living with Vladimir and their little boy Richard on Broome Street in Brooklyn. A circled X beside Mary’s name identifies her as the person who answered the census questions. The page gives New York as her birthplace, in conflict with the earlier Rhode Island census.",
-    "She later married Vincent Giglio. She is buried in Pawtucket, in the same cemetery as her parents."
+    "She was 19 when her father drowned in New York. Five years later she was living with Vladimir and their little boy Richard on Broome Street in Brooklyn. A circled X beside Mary’s name identifies her as the person who answered the census questions. That page gives New York as her birthplace. Her federal application points back to Central Falls, Rhode Island, where the 1920 census found her as a child.",
+    "Mary’s Social Security record connects her two married names, Datz and Giglio, and gives her parents as Felix Babul and Karolina Chyrchel. She later lived as Mary Giglio and is buried in Pawtucket, in the same cemetery as her parents."
   ],
   events: [
-    ["1916","Born in Rhode Island on January 5, probably in Central Falls."],
+    ["1916","Born in Central Falls, Rhode Island, on January 5."],
     ["1920","Living in Central Falls with her parents, three sisters and a brother."],
     ["1935","Her father drowned in New York."],
     ["1940","Recorded as Mary Datz, 24, in Brooklyn with Vladimir and Richard."],
     ["1997","Died on June 23 and was buried in Notre Dame Cemetery, Pawtucket."]
   ],
-  next: "Her 1916 Rhode Island birth record.",
+  next: "A marriage record with Vladimir would give the date and place they married.",
   photos: [
+    [
+      "A13-birth",
+      "Mary’s January 5 birth, Central Falls, 1916. Follow the seventh entry in both halves of the register. The clerk typed Philix Babul and Carolina Herkel.",
+      "doc"
+    ],
     ["A12-broome","Brooklyn, April 1940. Lines 52–54 list Vladimir, Mary and Richard. The lower excerpt shows Vladimir’s work, weeks and wages on line 52.","strip"],
     ["A13-giglio","Vincent Giglio and Mary Babul at Notre Dame Cemetery, Pawtucket. Photograph by Bill Roberge on Find a Grave.","doc"],
     ["A26-1920","1920 census, Central Falls: Felix and Caroline Babul with their children","strip"]
   ],
   src: [
-    ["Datz family, 1940 census, lines 52–54","https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1429/m-t0627-02583-00619.jpg"],
+    ["Central Falls birth register, 1916, p. 16, seventh entry","https://sosri.access.preservica.com/uncategorized/IO_f7621547-11e5-464c-af32-4075d3937b93/"],
+    ["Mary Giglio’s federal application entry","https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=5133465"],
+    [
+      "Datz family, 1940 census, lines 52–54",
+      "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1429/m-t0627-02583-00619.jpg"
+    ],
     ["1920 census, Babul household","https://archive.org/details/14thcensusofpopu1673unit/page/n591"],
     ["Giglio family marker","https://www.findagrave.com/memorial/230818843/mary-josephine-datz_giglio"],
     ["Ancestry index","https://www.ancestry.com/genealogy/records/mary-babul-24-3v7z5n"]
@@ -666,54 +677,99 @@ const PEOPLE = {
 26: {
   given: "Felix",
   last: "Babul",
-  years: "1886–1935",
+  years: "1886 or 1887–1935",
   conf: "high",
   story: [
     "Felix worked in an iron foundry in Central Falls, Rhode Island. In 1920 he rented a home on Cross Street for his wife, Karolina, their five children and a boarder from the same part of the world. Karolina worked as a weaver in a mill. The census taker wrote that Felix could write but not read, and that he did not speak English.",
-    "He was a Polish speaker from the Vilnius area, which was then part of the Russian Empire. He came to America in 1907.",
+    "The strongest lead to Felix’s birthplace is Kozakowszczyzna, a village in Raduń parish in what is now Belarus. The parish index records a Feliks Babula born there on September 26, 1887. His parents, Dominik and Józefa, match the Dominick and Josephine on his New York death certificate. An American genealogy index gives the same day and month a year earlier. The difference remains unresolved.",
+    "The village records give his mother’s surname as Ziemienczuk or Ziemianczuk. They also show that the family lost two little girls, Michalina and Marianna, in 1886, the year before Feliks was born. The original register images still need checking.",
     "In January 1935 he was found drowned in the East River in Manhattan, far from his home in Pawtucket. The medical examiner could not say how it happened. His last job was listed as kitchen man. He was brought back to Pawtucket for burial."
   ],
   events: [
-    ["1886","Born in Vilna on September 26, according to an index."],
+    ["1886","An American index gives September 26, 1886. The likely Raduń birth entry gives September 26, 1887."],
     ["1907","Came to the United States, according to the 1920 census."],
+    ["1916","Working in a cotton mill when Mary was born. The register spells his name Philix."],
+    ["1919","The June 13 birth register lists a fifth child, Antonia, at 55 Cross Street. Felix was a liquor dealer."],
     ["1920","Working in an iron foundry in Central Falls, Rhode Island."],
     ["1935","Drowned in the East River at 22nd Street, Manhattan, and died about January 8."],
     ["1935","Buried in Notre Dame Cemetery, Pawtucket."]
   ],
-  next: "His Rhode Island naturalization papers should give his birthplace in full.",
+  next: "A passenger list or American naturalization record naming Kozakowszczyzna or Raduń would help confirm the match. Compare the original birth entry with the indexed date.",
   photos: [
+    [
+      "A13-birth",
+      "Mary’s January 5 birth, Central Falls, 1916. Follow the seventh entry in both halves of the register. The clerk typed Philix Babul and Carolina Herkel.",
+      "doc"
+    ],
+    ["A27-anita","Central Falls, June 13, 1919. The middle line in each half gives Antonia Babola, fifth child of Felix Babola and Carolina Hyichel.","doc"],
     ["A26-1","Felix Babul’s death certificate, January 1935","doc"],
     ["A26-1920","1920 census, Central Falls: Felix and Caroline Babul with their children","strip"]
   ],
   src: [
+    ["Central Falls birth register, 1916, p. 16, seventh entry","https://sosri.access.preservica.com/uncategorized/IO_f7621547-11e5-464c-af32-4075d3937b93/"],
+    ["Central Falls births, 1919, p. 27, June 13","https://sosri.access.preservica.com/uncategorized/IO_fac7fd21-6bcd-4441-be47-32ff76976bff/"],
+    [
+      "Feliks, Raduń 257, 1887 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Feliks&from_date=1887&to_date=1887&bdm=B"
+    ],
+    ["Feliks, Raduń 257, 1887 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-HSW1-F"],
+    [
+      "Dominik and Józefa, Raduń 35, 1882 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S"
+    ],
+    ["Dominik and Józefa, Raduń 35, 1882 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS"],
+    ["Kozakowszczyzna in Raduń parish, Ziemia Lidzka","https://www.zl.pawet.net/zl/2005_68/6.html"],
     ["1920 census, Babul household","https://archive.org/details/14thcensusofpopu1673unit/page/n591"],
     ["Death certificate, 1935","https://a860-historicalvitalrecords.nyc.gov/view/6550806"],
-    ["Ancestry index","https://www.ancestry.com/genealogy/records/felix-babul-24-6q3tk1"]
+    ["Ancestry index","https://www.ancestry.com/genealogy/records/felix-babul-24-6q3tk1"],
+    ["Mary Giglio’s federal application entry","https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=5133465"],
+    ["Anita Babul’s federal application entry","https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=2328332"],
+    [
+      "Michalina, Raduń 128, 1886 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Michalina&from_date=1886&to_date=1886&bdm=D"
+    ],
+    ["Michalina, Raduń 128, 1886 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-DS3W-S"],
+    [
+      "Marianna, Raduń 225, 1886 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Marianna&from_date=1886&to_date=1886&bdm=D"
+    ],
+    ["Marianna, Raduń 225, 1886 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-DSMF-Q"]
   ]
 },
 27: {
   given: "Karolina",
-  last: "Herhel",
-  years: "about 1887–1976",
+  last: "Chyrchel",
+  years: "about 1888–1976",
   conf: "high",
   story: [
     "In 1920 Karolina was weaving in a mill while raising five children, the youngest six months old. The family lived in Central Falls, Rhode Island. The census taker wrote that she could read and write but did not speak English.",
     "She was born in Galicia, a Polish region then ruled by Austria, and came to America in 1906. She was widowed in 1935 and lived until 1976.",
-    "Two newspaper obituaries, as quoted on grave pages, give her maiden name as Herhel or Herchel. One index says Wojcik, which has less support."
+    "The clerk who recorded Mary’s birth typed Carolina Herkel. Three years later a clerk wrote Carolina Hyichel for Antonia Babola. Her birth date, city and parents match those given by Anita Babul. As adults, Mary and Anita gave versions of the same name on their federal applications. Mary gave Karolina Chyrchel and Anita gave Karoline Herchel. Herhel also appears in obituary transcriptions. Her own spelling remains uncertain."
   ],
   events: [
-    ["1887","Born in Galicia about this year, though the 1920 census suggests about 1890."],
+    ["1888","Mary’s 1916 birth registration puts her birth around 1888. Other records disagree on the year."],
     ["1906","Came to the United States."],
     ["1916","Her daughter Mary was born in Rhode Island."],
+    ["1919","The June 13 birth register lists a fifth child, Antonia, at 55 Cross Street. Felix was a liquor dealer."],
     ["1920","Weaving in a mill in Central Falls, Rhode Island, with five children at home."],
     ["1935","Widowed."],
     ["1976","Died and was buried in Notre Dame Cemetery, Pawtucket."]
   ],
-  next: "Mary’s birth record, to settle her maiden name.",
+  next: "Look for Karolina’s own spelling and her home parish in her marriage and arrival records.",
   photos: [
+    [
+      "A13-birth",
+      "Mary’s January 5 birth, Central Falls, 1916. Follow the seventh entry in both halves of the register. The clerk typed Philix Babul and Carolina Herkel.",
+      "doc"
+    ],
+    ["A27-anita","Central Falls, June 13, 1919. The middle line in each half gives Antonia Babola, fifth child of Felix Babola and Carolina Hyichel.","doc"],
     ["A26-1920","1920 census, Central Falls: Felix and Caroline Babul with their children","strip"]
   ],
   src: [
+    ["Central Falls birth register, 1916, p. 16, seventh entry","https://sosri.access.preservica.com/uncategorized/IO_f7621547-11e5-464c-af32-4075d3937b93/"],
+    ["Central Falls births, 1919, p. 27, June 13","https://sosri.access.preservica.com/uncategorized/IO_fac7fd21-6bcd-4441-be47-32ff76976bff/"],
+    ["Mary Giglio’s federal application entry","https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=5133465"],
+    ["Anita Babul’s federal application entry","https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=2328332"],
     ["1920 census, Babul household","https://archive.org/details/14thcensusofpopu1673unit/page/n591"],
     ["Ancestry index","https://www.ancestry.com/genealogy/records/mary-babul-24-3v7z5n"]
   ]
@@ -1009,43 +1065,96 @@ const PEOPLE = {
   ]
 },
 52: {
-  given: "Dominick",
+  given: "Dominik",
   last: "Babul",
   conf: "medium",
   story: [
-    "Dominick is known mainly as a name on his son Felix’s death certificate of 1935, which says he was born in Poland. The 1920 census adds that Felix’s parents came from the Vilnius area and spoke Polish. Nothing else is known about him yet."
+    "Felix’s New York death certificate gives his father’s name as Dominick. In Raduń parish, a groom named Dominik Babul was 26 when he married Józefa Ziemienczuk on May 9, 1882. Both came from Kozakowszczyzna.",
+    "The same village appears in an 1856 birth entry for Dominik Babula, son of Jan and Rozalia. Those first names agree with the marriage index. The surname given for his mother varies between records."
   ],
   events: [
-    ["1886","His son Felix was born."]
+    ["1856","A likely birth entry gives August 7 in Kozakowszczyzna."],
+    ["1882","Married Józefa in Raduń parish on May 9."],
+    ["1885","Daughter Marianna was born on September 1."],
+    ["1887","Son Feliks appears in the parish index on September 26."]
   ],
-  next: "Catholic church registers from the Vilnius area, about 1886.",
+  next: "Compare the mother’s surname on the original birth and marriage records. The American connection depends on the identification of Feliks.",
   photos: [
     ["A26-1","Felix Babul’s death certificate, January 1935","doc"]
   ],
   src: [
-    ["1920 census, Babul household","https://archive.org/details/14thcensusofpopu1673unit/page/n591"],
-    ["Death certificate, 1935","https://a860-historicalvitalrecords.nyc.gov/view/6550806"]
-  ]
+    ["Felix Babul, Manhattan 1076, 1935","https://a860-historicalvitalrecords.nyc.gov/view/6550806"],
+    [
+      "Dominik and Józefa, Raduń 35, 1882 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S"
+    ],
+    ["Dominik and Józefa, Raduń 35, 1882 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS"],
+    [
+      "Dominik, Raduń 108, 1856 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Dominik&from_date=1856&to_date=1856&bdm=B"
+    ],
+    ["Dominik, Raduń 108, 1856 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B8-S988-Y"],
+    [
+      "Marianna, Raduń 243, 1885 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Marianna&from_date=1885&to_date=1885&bdm=B"
+    ],
+    ["Marianna, Raduń 243, 1885 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Z47K-5"],
+    [
+      "Feliks, Raduń 257, 1887 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Feliks&from_date=1887&to_date=1887&bdm=B"
+    ],
+    ["Feliks, Raduń 257, 1887 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-HSW1-F"]
+  ],
+  full: "Dominik “Dominick” Babul",
+  years: "born about 1856"
 },
 53: {
-  given: "Josephine",
-  last: "Babul",
-  full: "Josephine, wife of Dominick Babul",
+  given: "Józefa",
+  last: "Ziemienczuk",
+  full: "Józefa “Josephine” Ziemienczuk",
   conf: "medium",
   story: [
-    "Felix’s death certificate of 1935 names his mother as Josephine, born in Poland. The 1920 census says she was a Polish speaker from the Vilnius area. Her maiden name is not known."
+    "The New York record names Felix’s mother as Josephine. A close match in Raduń is Józefa Ziemienczuk, 23, daughter of Antoni and Anna. She and Dominik Babul came from the same village.",
+    "Their daughter Marianna was born in 1885. The following year the parish recorded the deaths of Michalina in May and Marianna in October. The index spells their mother’s surname Ziemianczuk, the spelling also used in her son Feliks’s birth entry."
   ],
   events: [
-    ["1886","Her son Felix was born."]
+    ["1882","Married Dominik on May 9 in Raduń parish."],
+    ["1886","The parish recorded the deaths of two daughters."],
+    ["1887","The parish index records the birth of Feliks."]
   ],
-  next: "Catholic church registers from the Vilnius area, about 1886.",
+  next: "Check her mother’s surname on the original marriage page. The index reads Nidul, while other candidates give Hajdul or Gajduk.",
   photos: [
     ["A26-1","Felix Babul’s death certificate, January 1935","doc"]
   ],
   src: [
-    ["1920 census, Babul household","https://archive.org/details/14thcensusofpopu1673unit/page/n591"],
-    ["Death certificate, 1935","https://a860-historicalvitalrecords.nyc.gov/view/6550806"]
-  ]
+    ["Felix Babul, Manhattan 1076, 1935","https://a860-historicalvitalrecords.nyc.gov/view/6550806"],
+    [
+      "Dominik and Józefa, Raduń 35, 1882 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S"
+    ],
+    ["Dominik and Józefa, Raduń 35, 1882 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS"],
+    [
+      "Marianna, Raduń 243, 1885 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Marianna&from_date=1885&to_date=1885&bdm=B"
+    ],
+    ["Marianna, Raduń 243, 1885 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-Z47K-5"],
+    [
+      "Michalina, Raduń 128, 1886 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Michalina&from_date=1886&to_date=1886&bdm=D"
+    ],
+    ["Michalina, Raduń 128, 1886 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-DS3W-S"],
+    [
+      "Marianna, Raduń 225, 1886 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Marianna&from_date=1886&to_date=1886&bdm=D"
+    ],
+    ["Marianna, Raduń 225, 1886 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-DSMF-Q"],
+    [
+      "Feliks, Raduń 257, 1887 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Feliks&from_date=1887&to_date=1887&bdm=B"
+    ],
+    ["Feliks, Raduń 257, 1887 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-HSW1-F"]
+  ],
+  years: "born about 1859"
 },
 56: {
   given: "Leonidas A.",
@@ -1586,6 +1695,161 @@ const PEOPLE = {
   ],
   src: [
     ["WikiTree","https://www.wikitree.com/wiki/Sims-2183"]
+  ]
+},
+104: {
+  key: "jan-babul",
+  given: "Jan",
+  last: "Babul",
+  years: "about 1817–1869",
+  conf: "medium",
+  story: [
+    "Dominik’s marriage index names Jan and Rozalia as his parents. In Kozakowszczyzna the parish recorded the death of a Jan Babula, aged 52, on February 20, 1869. He left a wife Rozalia and children. That family is a likely match."
+  ],
+  events: [
+    ["1856","A son Dominik was born in Kozakowszczyzna."],
+    ["1869","A likely death entry names his widow Rozalia."]
+  ],
+  src: [
+    [
+      "Dominik and Józefa, Raduń 35, 1882 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S"
+    ],
+    ["Dominik and Józefa, Raduń 35, 1882 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS"],
+    [
+      "Dominik, Raduń 108, 1856 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Dominik&from_date=1856&to_date=1856&bdm=B"
+    ],
+    ["Dominik, Raduń 108, 1856 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B8-S988-Y"],
+    [
+      "Jan, Raduń 50, 1869 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Jan&from_date=1869&to_date=1869&bdm=D"
+    ],
+    ["Jan, Raduń 50, 1869 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3QS7-8924-2S56"]
+  ]
+},
+105: {
+  key: "rozalia-babul",
+  given: "Rozalia",
+  last: "Babul",
+  years: "living in 1869",
+  conf: "medium",
+  story: [
+    "The Raduń records consistently pair Jan with Rozalia in Kozakowszczyzna. A daughter’s birth and Jan’s death point to Jodź as her birth surname. Dominik’s marriage index reads Babarik. Until the registers resolve that disagreement, Babul is used here as her married name."
+  ],
+  events: [
+    ["1846","Ewa’s birth entry names Jan Babul and Rozalia Jodź."],
+    ["1856","Dominik’s birth entry gives his mother’s first name as Rozalia."],
+    ["1869","Jan’s death entry names Rozalia as his widow."]
+  ],
+  src: [
+    [
+      "Dominik and Józefa, Raduń 35, 1882 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S"
+    ],
+    ["Dominik and Józefa, Raduń 35, 1882 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS"],
+    [
+      "Dominik, Raduń 108, 1856 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Dominik&from_date=1856&to_date=1856&bdm=B"
+    ],
+    ["Dominik, Raduń 108, 1856 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B8-S988-Y"],
+    [
+      "Ewa, Raduń 2, 1846 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Babul&search_name=Ewa&from_date=1846&to_date=1846&bdm=B"
+    ],
+    ["Ewa, Raduń 2, 1846 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BZ-H3NP"],
+    [
+      "Jan, Raduń 50, 1869 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Babul&search_name=Jan&from_date=1869&to_date=1869&bdm=D"
+    ],
+    ["Jan, Raduń 50, 1869 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3QS7-8924-2S56"]
+  ]
+},
+106: {
+  key: "antoni-ziemienczuk",
+  given: "Antoni",
+  last: "Ziemienczuk",
+  years: "19th century",
+  conf: "medium",
+  story: [
+    "Józefa named Antoni and Anna in the Raduń marriage index. An earlier couple with these names married in Osowo on February 2, 1847. That groom belonged to Raduń parish. The different spellings of Anna’s surname leave this identification open."
+  ],
+  events: [
+    ["1847","Possible wedding in Osowo, entry 11."],
+    ["1882","Named as Józefa’s father in her marriage entry."]
+  ],
+  src: [
+    [
+      "Dominik and Józefa, Raduń 35, 1882 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S"
+    ],
+    ["Dominik and Józefa, Raduń 35, 1882 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS"],
+    [
+      "Antoni and Anna, Osowo 11, 1847 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Ziemienczuk&search_name=Antoni&from_date=1847&to_date=1847&bdm=S"
+    ],
+    ["Antoni and Anna, Osowo 11, 1847 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B8-QQ9K-7"],
+    [
+      "Anna, Raduń 36, 1877 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Ziemianczuk&search_name=Anna&from_date=1877&to_date=1877&bdm=D"
+    ],
+    ["Anna, Raduń 36, 1877 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3QS7-L924-2J3"]
+  ]
+},
+107: {
+  key: "anna-ziemienczuk",
+  given: "Anna",
+  last: "Ziemienczuk",
+  years: "19th century",
+  conf: "medium",
+  story: [
+    "The index to Józefa’s marriage gives her mother’s name as Anna Nidul. One possibility is Anna Hajdul, who married Antoni Ziemienczuk of Raduń parish in 1847. A death in Kozakowszczyzna in 1877 names Anna Gajduk and her surviving husband Antoni. A second Anna who died there in 1878 was married to Andrzej.",
+    "The name shown here is her married name. The evidence for the earlier Hajdul family is listed below."
+  ],
+  events: [
+    ["1877","Possible death on February 1 in Kozakowszczyzna."],
+    ["1882","Named in the marriage entry of her daughter Józefa."]
+  ],
+  src: [
+    [
+      "Dominik and Józefa, Raduń 35, 1882 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Babul&search_name=Dominik&from_date=1882&to_date=1882&bdm=S"
+    ],
+    ["Dominik and Józefa, Raduń 35, 1882 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F4YS"],
+    [
+      "Antoni and Anna, Osowo 11, 1847 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Ziemienczuk&search_name=Antoni&from_date=1847&to_date=1847&bdm=S"
+    ],
+    ["Antoni and Anna, Osowo 11, 1847 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B8-QQ9K-7"],
+    [
+      "Anna, Raduń 36, 1877 · parish index",
+      "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=D&search_lastname=Ziemianczuk&search_name=Anna&from_date=1877&to_date=1877&bdm=D"
+    ],
+    ["Anna, Raduń 36, 1877 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3QS7-L924-2J3"]
+  ],
+  leads: [
+    {
+      conf: "low",
+      chain: ["Bartłomiej Hajdul and Teresa","Anna Hajdul of Osowo","Anna, mother of Józefa"],
+      note: "The 1847 wedding gives Bartłomiej and Teresa Laskowska as Anna’s parents. An Anna with those parental first names was born in Powiłańce on July 9, 1823. A local 1821 marriage gives Teresa’s surname as Laszczańska. The age at death in 1877 would suggest a birth around 1817. The names and years need to be reconciled before extending this branch.",
+      src: [
+        [
+          "Antoni and Anna, Osowo 11, 1847 · parish index",
+          "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Ziemienczuk&search_name=Antoni&from_date=1847&to_date=1847&bdm=S"
+        ],
+        ["Antoni and Anna, Osowo 11, 1847 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B8-QQ9K-7"],
+        [
+          "Anna, Osowo, 1823 · parish index",
+          "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=B&search_lastname=Hajdul&search_name=Anna&from_date=1823&to_date=1823&bdm=B"
+        ],
+        ["Anna, Osowo, 1823 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3QS7-89FL-92B6"],
+        [
+          "Bartłomiej and Teresa, Osowo, 1821 · parish index",
+          "https://geneteka.genealodzy.pl/index.php?lang=eng&op=gt&w=22br&rid=S&search_lastname=Hajdul&search_name=Bart%C5%82omiej&from_date=1821&to_date=1821&bdm=S"
+        ],
+        ["Bartłomiej and Teresa, Osowo, 1821 · register (sign-in)","https://www.familysearch.org/ark:/61903/3:1:3QS7-99FL-SX2B"]
+      ]
+    }
   ]
 },
 116: {
@@ -2454,16 +2718,19 @@ const RELATIVES = {
     last: "Legeza",
     role: "Mother",
     branch: "sophie-basalyga",
-    conf: "medium",
+    conf: "high",
     story: [
       "Julia and George both gave 51 Box Street when they married. Nearly three decades later, Julia’s death certificate gives the same address. Their daughter Sophie was a teenager when Julia died in 1942.",
-      "The surname looks like Legezy on the marriage record. Her death certificate gives her father’s name as Zachary Legeza. The records disagree about Julia’s birth year."
+      "The surname looks like Legezy on the marriage record. Her death certificate gives her father’s name as Zachary Legeza. The records disagree about Julia’s birth year.",
+      "Two of Julia’s sons, Fred and John, independently gave the name Julia Legeza on their federal applications. Both named George Basalyga as their father."
     ],
     src: [
       ["Brooklyn census, 1940","https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1570/m-t0627-02586-00895.jpg"],
       ["Brooklyn marriage certificate 4782","https://a860-historicalvitalrecords.nyc.gov/view/8922037"],
       ["Julia’s death certificate 9190","https://a860-historicalvitalrecords.nyc.gov/view/7011769"],
-      ["Basalyga marker","https://www.findagrave.com/memorial/112479665"]
+      ["Basalyga marker","https://www.findagrave.com/memorial/112479665"],
+      ["Fred’s federal application entry","https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=3454426"],
+      ["John’s federal application entry","https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=3454449"]
     ],
     parents: ["zachary-legeza","helen-legeza"],
     photos: [
@@ -2724,7 +2991,9 @@ const RELATIVES = {
       ["Brooklyn census, 1940","https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1570/m-t0627-02586-00895.jpg"],
       ["Brooklyn marriage certificate 4782","https://a860-historicalvitalrecords.nyc.gov/view/8922037"],
       ["Julia’s death certificate 9190","https://a860-historicalvitalrecords.nyc.gov/view/7011769"],
-      ["Basalyga marker","https://www.findagrave.com/memorial/112479665"]
+      ["Basalyga marker","https://www.findagrave.com/memorial/112479665"],
+      ["Fred’s federal application entry","https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=3454426"],
+      ["John’s federal application entry","https://aad.archives.gov/aad/record-detail.jsp?dt=3446&rid=3454449"]
     ],
     parents: ["george-basalyga","julia-legeza"]
   },
