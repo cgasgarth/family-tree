@@ -85,19 +85,23 @@ const PEOPLE = {
   face: "A6-richard",
   conf: "high",
   story: [
+    "When Richard was three, his family rented an apartment on Broome Street in Brooklyn. The census taker wrote his name just below his parents, Vladimir and Mary Datz.",
     "Richard, known as Dick, served in the Marine Corps. He was born in Brooklyn, New York, and later settled in Marietta, Georgia.",
     "Richard and Joyce share a grave site in Georgia National Cemetery. Richard’s obituary names Felicidad Torres-Gomez as his surviving spouse."
   ],
   events: [
     ["1936","Born in Brooklyn, New York, on October 29."],
+    ["1940","Living at 39½ Broome Street in Greenpoint, Brooklyn."],
     ["2017","Died in Marietta, Georgia, on August 3 and was buried in Georgia National Cemetery."]
   ],
-  next: "His parents are likely but rest on grave pages and an index. A birth record would confirm them.",
+  next: "Richard’s birth record could confirm Mary’s birth surname and the family’s address in 1936.",
   photos: [
+    ["A12-broome","Brooklyn, April 1940. Lines 52–54 list Vladimir, Mary and Richard. The lower excerpt shows Vladimir’s work, weeks and wages on line 52.","strip"],
     ["A6-richard","Richard Ronald Datz Sr., portrait from his 2017 obituary"],
     ["A6-1","Headstone, Georgia National Cemetery"]
   ],
   src: [
+    ["Datz family, 1940 census, lines 52–54","https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1429/m-t0627-02583-00619.jpg"],
     ["Obituary","https://www.collinsfuneralhome.org/obituaries/richard-datz-sr"],
     ["Find a Grave","https://www.findagrave.com/memorial/182074902"]
   ]
@@ -305,14 +309,16 @@ const PEOPLE = {
   given: "Vladimir",
   last: "Datz",
   years: "1910–1985",
-  conf: "medium",
+  conf: "high",
   story: [
+    "In April 1940 Vladimir drove for a lumber company. His wife Mary answered the census taker’s questions at 39½ Broome Street in Greenpoint. Their son Richard was three. The family paid $23 a month in rent. Vladimir had worked all 52 weeks of 1939 and earned $1,440.",
     "Vladimir Datz’s name is carved beneath George’s on a stone headed Basalyga in Mount Olivet Cemetery. The link runs through Sophie. Manhattan’s marriage license index pairs Vladimir Datz with Sophie Basalyga on July 30, 1951. The clerk recorded the same number, 20157, under each name.",
     "Eleven years earlier, a census taker found Sophie at 51 Box Street in Greenpoint, Brooklyn. She was 14 and lived with her parents George and Julia and her brothers Fred and John. George and Julia had both given that address when they married in 1913.",
     "By 1954 Vladimir had a telephone at 709 Leonard Street in Greenpoint. The same number appears again in 1955, 1956 and 1962. His memorial calls him Vladimir William Melko Datz. Both the stone and the license index use the shorter name."
   ],
   events: [
     ["1910","Born April 4. His memorial gives New York County as his birthplace."],
+    ["1940","Listed as a chauffeur for a lumber company, with 48 hours worked the previous week."],
     ["1951","The Manhattan marriage license index pairs him with Sophie Basalyga on July 30, volume 29, number 20157."],
     ["1954","Listed at 709 Leonard Street in the Brooklyn telephone book."],
     ["1962","Still listed at the same address and telephone number."],
@@ -323,12 +329,14 @@ const PEOPLE = {
   ],
   next: "The full 1951 Manhattan marriage file for license 20157 may name Vladimir’s parents and describe an earlier marriage. The index gives no parents or ceremony date.",
   photos: [
+    ["A12-broome","Brooklyn, April 1940. Lines 52–54 list Vladimir, Mary and Richard. The lower excerpt shows Vladimir’s work, weeks and wages on line 52.","strip"],
     ["A12-1951","Manhattan, 1951. Each excerpt shows a page heading followed by three rows. Read the middle row for Vladimir above and Sophie below. Both entries give volume 29, number 20157, July 30.","doc"],
     ["A12-stone","Mount Olivet Cemetery, Maspeth. Vladimir Datz is inscribed below George Basalyga, with Julia on the right. Photograph by Lisa F. on Find a Grave.","doc"],
     ["A12-book","Brooklyn telephone directories. Each year’s excerpt ends with Vladimir’s listing at 709 Leonard Street. The number stays the same.","doc"],
     ["A12-census","Brooklyn, 1940. The house number appears on line 21. George, Julia, Fred, Sophie and John Basalyga are on lines 28–32.","strip"]
   ],
   src: [
+    ["Datz family, 1940 census, lines 52–54","https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1429/m-t0627-02583-00619.jpg"],
     ["Vladimir’s license entry, 1951","https://archive.org/details/NYC_Marriage_Index_Manhattan_1951/page/n459"],
     ["Sophie’s license entry, 1951","https://archive.org/details/NYC_Marriage_Index_Manhattan_1951/page/n210"],
     ["Basalyga household, 1940","https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1570/m-t0627-02586-00895.jpg"],
@@ -349,20 +357,24 @@ const PEOPLE = {
   conf: "high",
   story: [
     "Mary grew up in a Polish-speaking home in the mill town of Central Falls, Rhode Island. Her father worked in an iron foundry and her mother was a weaver. In 1920 Mary was three, the second youngest of five children.",
-    "She was 19 when her father drowned in New York. She later married Vincent Giglio. She is buried in Pawtucket, in the same cemetery as her parents."
+    "She was 19 when her father drowned in New York. Five years later she was living with Vladimir and their little boy Richard on Broome Street in Brooklyn. A circled X beside Mary’s name identifies her as the person who answered the census questions. The page gives New York as her birthplace, in conflict with the earlier Rhode Island census.",
+    "She later married Vincent Giglio. She is buried in Pawtucket, in the same cemetery as her parents."
   ],
   events: [
     ["1916","Born in Rhode Island on January 5, probably in Central Falls."],
     ["1920","Living in Central Falls with her parents, three sisters and a brother."],
     ["1935","Her father drowned in New York."],
+    ["1940","Recorded as Mary Datz, 24, in Brooklyn with Vladimir and Richard."],
     ["1997","Died on June 23 and was buried in Notre Dame Cemetery, Pawtucket."]
   ],
   next: "Her 1916 Rhode Island birth record.",
   photos: [
+    ["A12-broome","Brooklyn, April 1940. Lines 52–54 list Vladimir, Mary and Richard. The lower excerpt shows Vladimir’s work, weeks and wages on line 52.","strip"],
     ["A13-giglio","Vincent Giglio and Mary Babul at Notre Dame Cemetery, Pawtucket. Photograph by Bill Roberge on Find a Grave.","doc"],
     ["A26-1920","1920 census, Central Falls: Felix and Caroline Babul with their children","strip"]
   ],
   src: [
+    ["Datz family, 1940 census, lines 52–54","https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1429/m-t0627-02583-00619.jpg"],
     ["1920 census, Babul household","https://archive.org/details/14thcensusofpopu1673unit/page/n591"],
     ["Giglio family marker","https://www.findagrave.com/memorial/230818843/mary-josephine-datz_giglio"],
     ["Ancestry index","https://www.ancestry.com/genealogy/records/mary-babul-24-3v7z5n"]
@@ -2209,17 +2221,21 @@ const RELATIVES = {
     conf: "high",
     story: [
       "George worked as a laborer when he married Julia in Brooklyn in 1913. The ceremony was performed by a Russian Orthodox priest. George gave his parents’ names as Theodor and Thekla.",
-      "The marriage record gives Russia as his birthplace. In 1940 the census gives Poland, and lists Fred, Sophie and John in his household. The two country names alone cannot identify the village."
+      "The marriage record gives Russia as his birthplace. In 1940 the census gives Poland, and lists Fred, Sophie and John in his household. The two country names alone cannot identify the village.",
+      "George became a U.S. citizen in Brooklyn on June 12, 1941. He signed the card in a flowing hand beneath the same Box Street address that he and Julia had given when they married 28 years before."
     ],
     src: [
+      ["George’s naturalization card, 1941","https://catalog.archives.gov/id/72267768"],
       ["Brooklyn census, 1940","https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1570/m-t0627-02586-00895.jpg"],
       ["Brooklyn marriage certificate 4782","https://a860-historicalvitalrecords.nyc.gov/view/8922037"],
       ["Julia’s death certificate 9190","https://a860-historicalvitalrecords.nyc.gov/view/7011769"],
       ["Basalyga marker","https://www.findagrave.com/memorial/112479665"]
     ],
+    next: "Look for his birthplace and ship in the Brooklyn federal court petition. The handwritten number appears to be 305672.",
     years: "1888–1961",
     parents: ["theodor-basalyga","thekla-basalyga"],
     photos: [
+      ["Basalyga-1941","George’s signature on his naturalization index card, June 12, 1941. A registration number has been covered.","doc"],
       ["A12-marriage","George and Julia’s 1913 Brooklyn marriage record names both sets of parents.","doc"],
       ["A12-census","The Basalyga household at 51 Box Street, lines 28–32.","strip"],
       ["A12-stone","Mount Olivet Cemetery. Photograph by Lisa F. on Find a Grave.","doc"]
