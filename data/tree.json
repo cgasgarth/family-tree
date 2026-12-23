@@ -1,19 +1,19 @@
 {
   "stats": {
-    "generatedAt": "2026-12-23T19:41:17.633Z",
-    "totalNodes": 87,
+    "generatedAt": "2026-12-23T19:44:08.598Z",
+    "totalNodes": 89,
     "relativeCount": 18,
     "spouseAncestorCount": 22,
     "maxGeneration": 9,
     "byStatus": {
       "living": 5,
       "partial": 67,
-      "open": 2,
+      "open": 4,
       "low_confidence": 13
     },
     "byConfidence": {
       "high": 42,
-      "medium": 32,
+      "medium": 34,
       "low": 13
     },
     "byGeneration": {
@@ -21,17 +21,18 @@
       "2": 2,
       "3": 4,
       "4": 8,
-      "5": 12,
+      "5": 14,
       "6": 16,
       "7": 24,
       "8": 12,
       "9": 8
     },
-    "terminalLeafCount": 44,
+    "terminalLeafCount": 45,
     "nonColdLeaves": [
-      "A-9 (partial)",
       "A-12 (partial)",
       "A-17 (partial)",
+      "A-18 (open)",
+      "A-19 (open)",
       "A-22 (partial)",
       "A-23 (partial)",
       "A-27 (partial)",
@@ -209,10 +210,13 @@
       "status": "partial",
       "confidence": "medium",
       "childId": "A-4",
-      "parentIds": [],
-      "summary": "1920–2010 The National Archives lists Bette Buckley under another name, Betty Gasgarth. The file description gives her birthplace as the United Kingdom and records an entry into the United States through Chicago on November 29, 1953. Bette L. Gasgarth married William H. Buckley in Broward County, Florida, in 1971. His obituary names Bette as his wife of 35 years and lists Don and Gary Gasgarth among his sons. She was probably the Betty Gasgarth who divorced Donald Gasgarth in the same county in 1958. The family remembers a great-grandfather called “Link.” An English birth entry puts a Betty Link in the right part of 1920, in Hunslet, south of Leeds. Her identity is still an open question. Sources: https://catalog.archives.gov/id/699954993 https://www.ancestry.com/search/collections/8837/records/594782 https://www.ancestry.com/search/collections/8784/records/6210048 https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481 https://www.ancestry.com/search/collections/3693/records/87048635 https://www.archives.gov.on.ca/topic/birth-marriage-and-death/",
+      "parentIds": [
+        "A-18",
+        "A-19"
+      ],
+      "summary": "1920–2010 The National Archives lists Bette Buckley under another name, Betty Gasgarth. The file description gives her birthplace as the United Kingdom and records an entry into the United States through Chicago on November 29, 1953. Bette L. Gasgarth married William H. Buckley in Broward County, Florida, in 1971. His obituary names Bette as his wife of 35 years and lists Don and Gary Gasgarth among his sons. She was probably the Betty Gasgarth who divorced Donald Gasgarth in Broward County in 1958. An older family memory gives us a clue to her earlier life. It is the name Link. A Betty Link whose mother’s surname was Nelson was registered in Hunslet, Leeds, in the quarter that includes Bette’s birthday. Three years old when she sailed to Canada in 1924, Betty was ten when the census taker found her in Toronto with her parents, John and Mary. Her father was a painter. In 1945 and 1946 a painter named John Link appeared at Donald Gasgarth’s exact apartment on Jarvis Street. Betty Gasgarth appeared there herself in 1952. That makes the Yorkshire girl a likely match for Bette. We still need a record giving both surnames or confirming her parents. Sources: https://catalog.archives.gov/id/699954993 https://www.ancestry.com/search/collections/8837/records/594782 https://www.ancestry.com/search/collections/8784/records/6210048 https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481 https://www.ancestry.com/search/collections/3693/records/87048635 https://www.archives.gov.on.ca/topic/birth-marriage-and-death/ https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04516&app=microform&op=img https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04534&app=microform&op=img https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04476&app=microform&op=img https://central.bac-lac.gc.ca/.item?id=e011682994&op=img&app=census1931 https://www.freebmd.org.uk/cgi/information.pl?r=144509055:5957&d=bmd_1795848739 https://www.yorkshirebmd.org.uk/marriagesearch.php",
       "warmingEvidenceNeeded": "Compare the original immigration file in Kansas City with the Hunslet birth entry. Look for a birth surname, parents, an exact town and the children’s names.",
-      "updatedAt": "2026-12-23T18:35:25.960Z"
+      "updatedAt": "2026-12-23T19:44:08.598Z"
     },
     {
       "id": "A-10",
@@ -343,6 +347,34 @@
       "summary": "about 1891–1939 Mae was born in Ireland and came to America in 1908. She waited tables at Hall’s restaurant and the Brattleboro House in Vermont. In 1910 she married a carpenter, Clement Robert Douglas, at St. Michael’s in Brattleboro. They named their first boy William. Just after his first birthday his father died. Mae gave birth to a second son, Clement, that August. By December 1912 she was inviting customers to try the Ideal Hand Laundry. She signed the advertisement “Mrs. May Douglas Gasgarth.” The paper had reported the sale to W. R. Gasgarth two weeks earlier. The following summer she advertised special care for fancy goods. In July 1919 the Green River news column reported that Mrs. Gasgarth of Waltham and three sons had rented Mr. Churchill’s house for a few weeks. In August the paper reported William’s arrival and the family’s trip home. By 1920 Mae and William were living at 85 Pond Street in Waltham, Massachusetts. With them were her sons William and Clement Douglas, aged 8 and 7 and born in Vermont, and young Donald Gasgarth, born in Massachusetts. A Waltham list from 1921 calls her Mary and gives her age as 29. That year she also ran a bakery at 89 Moody Street. In Toronto the directories call her William’s widow from 1928. The census taker found her in 1931 at 115½ Mutual Street. She owned a ten-room brick house, valued at $7,000, where she took in roomers. She also had a radio. The handwriting reads May Gasgarth, though the index calls her May Gazerath. In 1934 two clerks, Clement and William Douglas, appear at her address. In 1938 she and Donald shared a telephone number, EL 3620. Clement Lawler Douglas and Donald John Gasgarth both gave Mary Lawler as their mother on their Social Security applications. She died in 1939 in York, Ontario. An index lists her both as Molly Gasgarth and as Molly Lawlor. The marriage and death records themselves have not been seen. Sources: https://www.loc.gov/resource/sn98060050/1910-07-08/ed-1/?sp=4 https://www.loc.gov/resource/sn98060050/1910-07-22/ed-1/?sp=1 https://www.loc.gov/resource/sn98060050/1911-04-14/ed-1/?sp=7 https://www.loc.gov/resource/sn98060050/1912-04-19/ed-1/?sp=6 https://www.loc.gov/resource/sn98060050/1912-11-29/ed-1/?sp=7 https://www.loc.gov/resource/sn98060050/1912-12-13/ed-1/?sp=6 https://www.loc.gov/resource/sn86071593/1913-06-26/ed-1/?sp=5 https://www.loc.gov/resource/sn86071593/1919-07-17/ed-1/?sp=7 https://www.loc.gov/resource/sn86071593/1919-08-02/ed-1/?sp=6 https://archive.org/details/14thcensusofpopu719unit/page/n583 https://central.bac-lac.gc.ca/.item?id=e011682744&op=img&app=census1931 https://aad.archives.gov/aad/record-detail.jsp?dt=3447&rid=8000877 https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=4565481 https://archive.org/details/torontocitydirectory1931/page/n449 https://archive.org/details/torontocitydirectory1934/page/n432 https://archive.org/details/torontocitydirectory1934/page/n433 https://archive.org/details/torontocitydirectory1935/page/n45 https://archive.org/details/torontocitydirectory1938/page/n764",
       "warmingEvidenceNeeded": "Check the St. Michael’s marriage register for Mae’s parents, her Irish birthplace and the wedding date. The newspaper gives both a Monday and June 4, a Saturday.",
       "updatedAt": "2026-12-23T19:41:17.633Z"
+    },
+    {
+      "id": "A-18",
+      "ahnentafel": 18,
+      "generation": 5,
+      "relation": "Paternal 2x great-grandfather",
+      "title": "John Norton Link",
+      "status": "open",
+      "confidence": "medium",
+      "childId": "A-9",
+      "parentIds": [],
+      "summary": "born about 1887 John was the father of Betty Link of Leeds and Toronto. If she grew up to be Bette Buckley, he would be the great-grandfather remembered in the family as “Link.” John was 36 when he left England with Mary and Betty. A painter by trade, he planned to do the same work in Canada. He listed $75 and gave his brother William’s address on Almond Street in Leeds. Three-year-old Betty’s form gives the same address for her uncle. In 1931 the family rented six rooms in a brick house on Ann Street for $30 a month. The census recorded $832 in earnings for John, 30 weeks out of work and a job painting at a dairy. The family had no radio. A painter and decorator named John N. Link lived on Gledhill Avenue in 1942. The John Link at Donald’s address three years later also painted for a living. The directory leaves out his middle initial, so we cannot be certain they were the same man. Sources: https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04516&app=microform&op=img https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04534&app=microform&op=img https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04476&app=microform&op=img https://central.bac-lac.gc.ca/.item?id=e011682994&op=img&app=census1931 https://archive.org/details/torontocitydirectory1931/page/n931 https://www.yorkshirebmd.org.uk/birthsearch.php https://www.yorkshirebmd.org.uk/marriagesearch.php https://www.freebmd.org.uk/cgi/information.pl?r=144509055:5957&d=bmd_1795848739 https://archive.org/details/torontocitydirectory1942/page/n1070 https://archive.org/details/torontocitydirectory1945/page/n1027 https://archive.org/details/torontocitydirectory1945/page/n698",
+      "warmingEvidenceNeeded": "Check the 1915 marriage register for John’s father and occupation. Compare the British birth entry for Betty with Bette’s date of August 23, 1920.",
+      "updatedAt": "2026-12-23T19:44:08.598Z"
+    },
+    {
+      "id": "A-19",
+      "ahnentafel": 19,
+      "generation": 5,
+      "relation": "Paternal 2x great-grandmother",
+      "title": "Mary Emma Nelson",
+      "status": "open",
+      "confidence": "medium",
+      "childId": "A-9",
+      "parentIds": [],
+      "summary": "born about 1889 Mary Emma Link was the mother of Betty Link of Toronto. Her place here depends on that girl being the future Bette Buckley. The marriage index and Betty’s birth index both point to Nelson as Mary’s birth name. Mary gave Leeds as her birthplace when she sailed for Canada in 1924. On the line for her nearest relative back home she wrote that she had a sister, Mrs. Lodge, near Leeds. John and Mary named one another as husband and wife on their forms. By 1931 Mary was 41 and keeping house on Ann Street in Toronto. Her daughter Betty had spent eight months in public school that year. The census gives earlier arrival years than the passenger forms, which say this was their first trip to Canada. Sources: https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04534&app=microform&op=img https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04516&app=microform&op=img https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04476&app=microform&op=img https://central.bac-lac.gc.ca/.item?id=e011682994&op=img&app=census1931 https://www.yorkshirebmd.org.uk/birthsearch.php https://www.yorkshirebmd.org.uk/marriagesearch.php https://www.freebmd.org.uk/cgi/information.pl?r=144509055:5957&d=bmd_1795848739",
+      "warmingEvidenceNeeded": "Compare the father named on Mary’s marriage record with the father on the 1889 birth registration.",
+      "updatedAt": "2026-12-23T19:44:08.598Z"
     },
     {
       "id": "A-20",

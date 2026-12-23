@@ -1,6 +1,6 @@
 const LINES = {
   gasgarth: 'Gasgarth', overman: 'Overman', austin: 'Austin', datz: 'Datz',
-  babul: 'Babul', houston: 'Houston', rich: 'Rich', unknown: 'Birth surname unknown',
+  babul: 'Babul', houston: 'Houston', rich: 'Rich', link: 'Link (provisional)',
   spouse: 'Other spouses and their families',
 };
 const CONFIDENCE = {
@@ -9,7 +9,7 @@ const CONFIDENCE = {
   low: 'Only a guess so far. No record has confirmed it yet.',
 };
 const GENERATIONS = ['You', 'Parents', 'Grandparents', 'Great-grandparents', 'Great-great-grandparents'];
-const DARK_TEXT_LINES = new Set(['overman', 'unknown']);
+const DARK_TEXT_LINES = new Set(['overman', 'link']);
 
 const ROOT = 1;
 const CARD_HEIGHT = 64, CARD_GAP = 10, COUPLE_GAP = 8;
@@ -31,7 +31,10 @@ const otherPartners = id => family.partnersOf(id).filter(partner => isAncestor(p
 const ENTITIES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
 const esc = value => String(value).replace(/[&<>"]/g, c => ENTITIES[c]);
 const color = id => `--c:var(--${people[id].line})`;
-const roleAndYears = id => [people[id].role, people[id].years].filter(Boolean).join(', ');
+const roleAndYears = id => {
+  const { role, years, open } = people[id];
+  return [open ? 'Unconfirmed ' + role : role, years].filter(Boolean).join(', ');
+};
 
 /* A couple whose two children both appear on the chart is listed once. */
 const seen = new Set();
@@ -80,9 +83,9 @@ function placeCards() {
 function cardHTML(id, x, y, width, extraClass = '', extraStyle = '') {
   const p = people[id];
   const classes = ['card', DARK_TEXT_LINES.has(p.line) && 'dark', p.open && 'open', p.conf === 'low' && 'low', extraClass];
-  const status = p.branch && ({ medium: 'Likely', low: 'Possible' })[p.conf];
+  const status = p.open ? 'Unconfirmed' : p.branch && ({ medium: 'Likely', low: 'Possible' })[p.conf];
   const lastLine = id === ROOT || siblings.includes(id) ? p.role : [p.partnerRole, p.years, status].filter(Boolean).join(', ');
-  const label = [p.name, roleAndYears(id), status].filter(Boolean).join(', ');
+  const label = [p.name, roleAndYears(id), !p.open && status].filter(Boolean).join(', ');
   return `<button class="${classes.filter(Boolean).join(' ')}" data-id="${id}" style="${color(id)};left:${x}px;top:${y}px;width:${width}px;${extraStyle}" aria-label="${esc(label)}">
     <b>${esc(p.given)}</b><span class="last">${esc(p.last)}</span>${lastLine ? `<span>${esc(lastLine)}</span>` : ''}
     ${p.face ? `<img src="records/${p.face}.jpg" alt="">` : ''}</button>`;
@@ -202,8 +205,9 @@ function familyHTML(id) {
   };
   const row = (one, many, ids, link = k => nameButton(k)) => ids.length
     ? `<div><dt>${ids.length > 1 ? many : one}: </dt><dd>${ids.map(link).join(', ')}</dd></div>` : '';
-  const rows = row('Parent', 'Parents', parentsOf(id)) + row('Partner', 'Partners', family.partnersOf(id), partnerLink)
-    + row('Child', 'Children', childrenOf(id)) + row('Sibling', 'Siblings', family.siblingsOf(id));
+  const parentLink = k => nameButton(k) + (people[k].open ? ' (unconfirmed)' : '');
+  const rows = row('Parent', 'Parents', parentsOf(id), parentLink) + row('Partner', 'Partners', family.partnersOf(id), partnerLink)
+    + row(people[id].open ? 'Possible child' : 'Child', 'Children', childrenOf(id)) + row('Sibling', 'Siblings', family.siblingsOf(id));
   return rows && `<dl class="kin">${rows}</dl>`;
 }
 

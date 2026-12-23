@@ -3,7 +3,7 @@
 @font-face { font-family:"Alegreya Sans"; src:url(fonts/sans-700.woff2) format("woff2"); font-weight:700; font-display:swap; }
 :root {
   --ground:#dfe8e3; --raised:#edf3ef; --ink:#14302a; --soft:#48615a; --wire:#8ea099; --rule:#bccbc4;
-  --gasgarth:#23607f; --overman:#e0ab34; --datz:#7d3354; --houston:#55752b; --rich:#b8412b; --unknown:#8b9b95; --austin:#8a5a1e; --babul:#4a4a8c; --spouse:#5b6472;
+  --gasgarth:#23607f; --overman:#e0ab34; --datz:#7d3354; --houston:#55752b; --rich:#b8412b; --link:#8b9b95; --austin:#8a5a1e; --babul:#4a4a8c; --spouse:#5b6472;
   accent-color:var(--ink); scrollbar-color:var(--wire) transparent;
 }
 * { box-sizing:border-box; }

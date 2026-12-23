@@ -198,10 +198,13 @@ const PEOPLE = {
   ],
   leads: [
     {
-      conf: "low",
+      conf: "medium",
       chain: ["John Link, painter","Donald Gasgarth’s Toronto household"],
-      note: "The family remembers a great-grandfather called “Link.” In both 1945 and 1946 Toronto directories list John Link, a painter, at Donald’s exact apartment. Donald was marked on active service in 1945. Bette’s U.S. immigration entry and a possible Yorkshire birth now give us a place to look. The directories alone cannot identify Betty’s parents.",
+      note: "A father in the 1931 Toronto census was John N. Link, a painter with a daughter named Betty. A painter named John Link appeared at Donald’s apartment in 1945 and 1946. The directory omits his middle initial. Donald was marked on active service in 1945, so the shared address alone cannot tell us who was home or how the men were related.",
       src: [
+        ["The Links at 116 Ann Street, 1931, lines 21–23","https://central.bac-lac.gc.ca/.item?id=e011682994&op=img&app=census1931"],
+        ["John Norton Link · Form 30A, 1078","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04516&app=microform&op=img"],
+        ["Betty Link · Form 30A, 1080","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04476&app=microform&op=img"],
         ["Bette Buckley, National Archives file description","https://catalog.archives.gov/id/699954993"],
         ["Donald, 1946, p. 515","https://archive.org/details/torontocitydirectory1946/page/n684"],
         ["John Link, 1946, p. 842","https://archive.org/details/torontocitydirectory1946/page/n1009"],
@@ -243,7 +246,7 @@ const PEOPLE = {
 },
 9: {
   key: "bette",
-  line: "unknown",
+  line: "link",
   given: "Bette L.",
   last: "Buckley",
   years: "1920–2010",
@@ -251,10 +254,15 @@ const PEOPLE = {
   story: [
     "The National Archives lists Bette Buckley under another name, Betty Gasgarth. The file description gives her birthplace as the United Kingdom and records an entry into the United States through Chicago on November 29, 1953.",
     "Bette L. Gasgarth married William H. Buckley in Broward County, Florida, in 1971. His obituary names Bette as his wife of 35 years and lists Don and Gary Gasgarth among his sons.",
-    "She was probably the Betty Gasgarth who divorced Donald Gasgarth in the same county in 1958. The family remembers a great-grandfather called “Link.” An English birth entry puts a Betty Link in the right part of 1920, in Hunslet, south of Leeds. Her identity is still an open question."
+    "She was probably the Betty Gasgarth who divorced Donald Gasgarth in Broward County in 1958. An older family memory gives us a clue to her earlier life. It is the name Link.",
+    "A Betty Link whose mother’s surname was Nelson was registered in Hunslet, Leeds, in the quarter that includes Bette’s birthday. Three years old when she sailed to Canada in 1924, Betty was ten when the census taker found her in Toronto with her parents, John and Mary. Her father was a painter.",
+    "In 1945 and 1946 a painter named John Link appeared at Donald Gasgarth’s exact apartment on Jarvis Street. Betty Gasgarth appeared there herself in 1952. That makes the Yorkshire girl a likely match for Bette. We still need a record giving both surnames or confirming her parents."
   ],
   events: [
     ["1920","Born August 23 in the United Kingdom."],
+    ["1924","Possible match. Betty Link sailed with John and Mary from England to Canada aboard the Montcalm."],
+    ["1931","Betty Link was in public school in Toronto, living with her parents on Ann Street."],
+    ["1952","A Betty Gasgarth worked for Dunlop Tires and lived at the Windsor Apartments in Toronto."],
     ["1953","Entered the United States through Chicago on November 29."],
     ["1958","A divorce index names Betty Gasgarth, probably Bette, and Donald Gasgarth."],
     ["1971","Married William H. Buckley in Broward County on May 29."],
@@ -263,13 +271,44 @@ const PEOPLE = {
   ],
   next: "Compare the original immigration file in Kansas City with the Hunslet birth entry. Look for a birth surname, parents, an exact town and the children’s names.",
   photos: [
+    ["Link-b1924","Montcalm, April 25, 1924. Betty, age three, was travelling with her parents. Her uncle’s address matches the one on John’s form.","doc"],
+    ["Link-1931","Toronto, 1931. On lines 21–23 John N. Link, painter, his wife Mary E. and their daughter Betty, age ten, live at 116 Ann Street.","doc"],
     ["A8-link45","Toronto, 1945. Donald Gasgarth and John Link, a painter, both give apartment 34 at 414 Jarvis. Betty Gasgarth appears there in 1952.","doc"],
-    ["A8-jarvis","Windsor Apartments, Toronto. The 1951 street guide lists Donald in unit 34 on the left. The 1952 guide lists Betty in the same unit on the right.","doc"],
+    [
+      "A8-jarvis",
+      "Windsor Apartments, Toronto. The 1951 street guide lists Donald in unit 34 on the left. The 1952 guide lists Betty in the same unit on the right.",
+      "doc"
+    ],
     ["A8-1952","Toronto directory, 1952. Betty worked at Dunlop Tires and Donald sold flowers. The entries give different addresses.","doc"]
   ],
   leads: [
-    {"conf":"low","chain":["John N. Link and Mary E. Nelson","Betty Link of Hunslet","Bette L. Buckley"],"note":"Yorkshire records pair John and Mary at St Peter with St Cuthbert, Hunslet Moor, in 1915. A Betty Link whose mother’s surname was Nelson was registered in Hunslet in the quarter covering August 1920. In Toronto, a painter named John Link shared a directory address with Donald. The British index gives no day of birth, and the Toronto entries give no relationship. We still need a record linking the two families.","src":[["Betty Link, Hunslet, Sept. 1920, 9b 910","https://www.freebmd.org.uk/cgi/information.pl?r=144509055:5957&d=bmd_1795848739"],["Leeds marriage index, 1915, CE25/H/375","https://www.yorkshirebmd.org.uk/marriagesearch.php"],["John N. Link, painter, Toronto, 1942","https://archive.org/details/torontocitydirectory1942/page/n1070"],["John Link, Toronto, 1945","https://archive.org/details/torontocitydirectory1945/page/n1027"],["Donald Gasgarth, Toronto, 1945","https://archive.org/details/torontocitydirectory1945/page/n698"]]},
-    {"conf":"medium","chain":["Betty Gasgarth of Toronto","Bette L. Gasgarth Buckley"],"note":"The Toronto street guides list Betty in Donald’s former apartment from 1952 to 1954. No tenant is named for that unit in 1955. The U.S. file confirms Bette used the name Betty Gasgarth. It gives no Toronto address in the catalog, and the directory could have carried an old address forward.","src":[["Toronto street guide, 1952","https://archive.org/details/torontocitydirectory1952/page/n2106"],["Toronto street guide, 1953","https://archive.org/details/torontocitydirectory1953/page/n2030"],["Toronto directory, 1954","https://archive.org/details/torontocitydirectory1954/page/n587"],["Toronto street guide, 1955","https://archive.org/details/torontocitydirectory1955/page/n1945"]]}
+    {
+      conf: "medium",
+      chain: ["John Norton Link and Mary Emma Nelson","Betty Link of Leeds and Toronto","Bette L. Buckley"],
+      note: "The two adults name one another on their passenger forms. John calls William Link his brother and Betty calls him her uncle at the same Leeds address. In 1931 the census identifies Betty as their daughter. The census arrival years disagree with the ship’s forms. Neither source gives the exact date of Betty’s birth.",
+      src: [
+        ["Betty Link, Hunslet, Sept. 1920, 9b 910","https://www.freebmd.org.uk/cgi/information.pl?r=144509055:5957&d=bmd_1795848739"],
+        ["Leeds marriage index, 1915, CE25/H/375","https://www.yorkshirebmd.org.uk/marriagesearch.php"],
+        ["John Norton Link · Form 30A, 1078","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04516&app=microform&op=img"],
+        ["Mary Emma Link · Form 30A, 1079","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04534&app=microform&op=img"],
+        ["Betty Link · Form 30A, 1080","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04476&app=microform&op=img"],
+        ["The Links at 116 Ann Street, 1931, lines 21–23","https://central.bac-lac.gc.ca/.item?id=e011682994&op=img&app=census1931"],
+        ["John N. Link, painter, Toronto, 1942","https://archive.org/details/torontocitydirectory1942/page/n1070"],
+        ["John Link, Toronto, 1945","https://archive.org/details/torontocitydirectory1945/page/n1027"],
+        ["Donald Gasgarth, Toronto, 1945","https://archive.org/details/torontocitydirectory1945/page/n698"]
+      ]
+    },
+    {
+      conf: "medium",
+      chain: ["Betty Gasgarth of Toronto","Bette L. Gasgarth Buckley"],
+      note: "The Toronto street guides list Betty in Donald’s former apartment from 1952 to 1954. No tenant is named for that unit in 1955. The U.S. file confirms Bette used the name Betty Gasgarth. It gives no Toronto address in the catalog, and the directory could have carried an old address forward.",
+      src: [
+        ["Toronto street guide, 1952","https://archive.org/details/torontocitydirectory1952/page/n2106"],
+        ["Toronto street guide, 1953","https://archive.org/details/torontocitydirectory1953/page/n2030"],
+        ["Toronto directory, 1954","https://archive.org/details/torontocitydirectory1954/page/n587"],
+        ["Toronto street guide, 1955","https://archive.org/details/torontocitydirectory1955/page/n1945"]
+      ]
+    }
   ],
   src: [
     ["Bette Buckley, National Archives file description","https://catalog.archives.gov/id/699954993"],
@@ -277,7 +316,13 @@ const PEOPLE = {
     ["Florida marriage index, 1971","https://www.ancestry.com/search/collections/8784/records/6210048"],
     ["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],
     ["Social Security death index","https://www.ancestry.com/search/collections/3693/records/87048635"],
-    ["Archives of Ontario","https://www.archives.gov.on.ca/topic/birth-marriage-and-death/"]
+    ["Archives of Ontario","https://www.archives.gov.on.ca/topic/birth-marriage-and-death/"],
+    ["John Norton Link · Form 30A, 1078","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04516&app=microform&op=img"],
+    ["Mary Emma Link · Form 30A, 1079","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04534&app=microform&op=img"],
+    ["Betty Link · Form 30A, 1080","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04476&app=microform&op=img"],
+    ["The Links at 116 Ann Street, 1931, lines 21–23","https://central.bac-lac.gc.ca/.item?id=e011682994&op=img&app=census1931"],
+    ["Betty Link, Hunslet, Sept. 1920, 9b 910","https://www.freebmd.org.uk/cgi/information.pl?r=144509055:5957&d=bmd_1795848739"],
+    ["Leeds marriage index, 1915, CE25/H/375","https://www.yorkshirebmd.org.uk/marriagesearch.php"]
   ]
 },
 10: {
@@ -625,6 +670,110 @@ const PEOPLE = {
     ["William Douglas, 1934","https://archive.org/details/torontocitydirectory1934/page/n433"],
     ["Boarding houses, 1935","https://archive.org/details/torontocitydirectory1935/page/n45"],
     ["Toronto directory, 1938","https://archive.org/details/torontocitydirectory1938/page/n764"]
+  ]
+},
+18: {
+  key: "john-norton-link",
+  given: "John Norton",
+  last: "Link",
+  years: "born about 1887",
+  open: true,
+  conf: "medium",
+  story: [
+    "John was the father of Betty Link of Leeds and Toronto. If she grew up to be Bette Buckley, he would be the great-grandfather remembered in the family as “Link.”",
+    "John was 36 when he left England with Mary and Betty. A painter by trade, he planned to do the same work in Canada. He listed $75 and gave his brother William’s address on Almond Street in Leeds. Three-year-old Betty’s form gives the same address for her uncle.",
+    "In 1931 the family rented six rooms in a brick house on Ann Street for $30 a month. The census recorded $832 in earnings for John, 30 weeks out of work and a job painting at a dairy. The family had no radio.",
+    "A painter and decorator named John N. Link lived on Gledhill Avenue in 1942. The John Link at Donald’s address three years later also painted for a living. The directory leaves out his middle initial, so we cannot be certain they were the same man."
+  ],
+  events: [
+    ["1887","A John N. Link was registered in Hunslet. The year fits the age on the passenger form."],
+    ["1915","John N. Link married Mary E. Nelson at St Peter with St Cuthbert, Hunslet Moor, Leeds."],
+    ["1920","Betty Link’s birth was registered in Hunslet in the September quarter. The index gives Nelson as her mother’s surname."],
+    ["1924","The family’s three passenger forms give April 25 as the sailing date for the Montcalm. They were bound for Lindsay, Ontario."],
+    ["1931","Living at 116 Ann Street, Toronto, with Mary and Betty."]
+  ],
+  photos: [
+    ["Link-j1924","Montcalm, April 25, 1924. John, 36, a painter from Leeds, named his brother William on Almond Street.","doc"],
+    ["Link-b1924","Montcalm, April 25, 1924. Betty, age three, was travelling with her parents. Her uncle’s address matches the one on John’s form.","doc"],
+    ["Link-1931","Toronto, 1931. On lines 21–23 John N. Link, painter, his wife Mary E. and their daughter Betty, age ten, live at 116 Ann Street.","doc"],
+    ["A8-link45","Toronto, 1945. Donald Gasgarth and John Link, a painter, both give apartment 34 at 414 Jarvis. Betty Gasgarth appears there in 1952.","doc"]
+  ],
+  src: [
+    ["John Norton Link · Form 30A, 1078","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04516&app=microform&op=img"],
+    ["Mary Emma Link · Form 30A, 1079","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04534&app=microform&op=img"],
+    ["Betty Link · Form 30A, 1080","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04476&app=microform&op=img"],
+    ["The Links at 116 Ann Street, 1931, lines 21–23","https://central.bac-lac.gc.ca/.item?id=e011682994&op=img&app=census1931"],
+    ["Toronto directory, 1931, John N. Link","https://archive.org/details/torontocitydirectory1931/page/n931"],
+    ["John N. Link, Hunslet, 1887, HUNS/131/457","https://www.yorkshirebmd.org.uk/birthsearch.php"],
+    ["Leeds marriage index, 1915, CE25/H/375","https://www.yorkshirebmd.org.uk/marriagesearch.php"],
+    ["Betty Link, Hunslet, Sept. 1920, 9b 910","https://www.freebmd.org.uk/cgi/information.pl?r=144509055:5957&d=bmd_1795848739"],
+    ["John N. Link, painter, Toronto, 1942","https://archive.org/details/torontocitydirectory1942/page/n1070"],
+    ["John Link, Toronto, 1945","https://archive.org/details/torontocitydirectory1945/page/n1027"],
+    ["Donald Gasgarth, Toronto, 1945","https://archive.org/details/torontocitydirectory1945/page/n698"]
+  ],
+  next: "Check the 1915 marriage register for John’s father and occupation. Compare the British birth entry for Betty with Bette’s date of August 23, 1920.",
+  leads: [
+    {
+      conf: "low",
+      chain: ["Joseph and Mary Link","Abraham Link and Sarah Barker Norton","John Norton Link"],
+      note: "A family history lists both John Norton and Willie among Abraham and Sarah’s children. The name Norton and the brother William fit, but the family history puts John’s birth about three years too early. The Leeds marriage index pairs Abraham and Sarah in 1864. In 1861 Abraham worked in a foundry and lived with Joseph, a blacksmith, and Mary. The link from Abraham to the painter needs a birth or marriage record.",
+      src: [
+        ["Abraham Link and Sarah Barker Norton, compiled family","https://www.snookyhouse.com/f2123.htm#f18922"],
+        ["Link and Norton, 1864, CE46/68/198","https://www.yorkshirebmd.org.uk/marriagesearch.php"],
+        [
+          "Joseph and Abraham Link, Hunslet, 1861",
+          "https://www.freecen.org.uk/search_records/5acd034ef4040b6d5187a71f/mary-link-1861-yorkshire-west-riding-hunslet-1816-"
+        ],
+        ["Joseph and Mary Link, Holbeck, 1871","https://www.freecen.org.uk/search_records/6228e3def493fd6e56359d73/mary-link-1871-yorkshire-west-riding-holbeck-1811-"],
+        ["John N. Link, Hunslet, 1887, HUNS/131/457","https://www.yorkshirebmd.org.uk/birthsearch.php"]
+      ]
+    }
+  ]
+},
+19: {
+  key: "mary-emma-nelson",
+  given: "Mary Emma",
+  last: "Nelson",
+  years: "born about 1889",
+  open: true,
+  conf: "medium",
+  story: [
+    "Mary Emma Link was the mother of Betty Link of Toronto. Her place here depends on that girl being the future Bette Buckley. The marriage index and Betty’s birth index both point to Nelson as Mary’s birth name.",
+    "Mary gave Leeds as her birthplace when she sailed for Canada in 1924. On the line for her nearest relative back home she wrote that she had a sister, Mrs. Lodge, near Leeds. John and Mary named one another as husband and wife on their forms.",
+    "By 1931 Mary was 41 and keeping house on Ann Street in Toronto. Her daughter Betty had spent eight months in public school that year. The census gives earlier arrival years than the passenger forms, which say this was their first trip to Canada."
+  ],
+  events: [
+    ["1889","A Mary Emma Nelson was registered in Hunslet. Her age on the passenger form is consistent with this birth."],
+    ["1915","John N. Link married Mary E. Nelson at St Peter with St Cuthbert, Hunslet Moor, Leeds."],
+    ["1920","Betty Link’s birth was registered in Hunslet in the September quarter. The index gives Nelson as her mother’s surname."],
+    ["1924","The family’s three passenger forms give April 25 as the sailing date for the Montcalm. They were bound for Lindsay, Ontario."],
+    ["1931","Living with John and Betty on Ann Street in Toronto."]
+  ],
+  photos: [
+    ["Link-m1924","Montcalm, April 25, 1924. Mary, 34, gave her husband’s full name and identified a sister, Mrs. Lodge, near Leeds.","doc"],
+    ["Link-j1924","Montcalm, April 25, 1924. John, 36, a painter from Leeds, named his brother William on Almond Street.","doc"],
+    ["Link-1931","Toronto, 1931. On lines 21–23 John N. Link, painter, his wife Mary E. and their daughter Betty, age ten, live at 116 Ann Street.","doc"]
+  ],
+  src: [
+    ["Mary Emma Link · Form 30A, 1079","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04534&app=microform&op=img"],
+    ["John Norton Link · Form 30A, 1078","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04516&app=microform&op=img"],
+    ["Betty Link · Form 30A, 1080","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04476&app=microform&op=img"],
+    ["The Links at 116 Ann Street, 1931, lines 21–23","https://central.bac-lac.gc.ca/.item?id=e011682994&op=img&app=census1931"],
+    ["Mary Emma Nelson, Hunslet, 1889, HUNS/139/356","https://www.yorkshirebmd.org.uk/birthsearch.php"],
+    ["Leeds marriage index, 1915, CE25/H/375","https://www.yorkshirebmd.org.uk/marriagesearch.php"],
+    ["Betty Link, Hunslet, Sept. 1920, 9b 910","https://www.freebmd.org.uk/cgi/information.pl?r=144509055:5957&d=bmd_1795848739"]
+  ],
+  next: "Compare the father named on Mary’s marriage record with the father on the 1889 birth registration.",
+  leads: [
+    {
+      conf: "low",
+      chain: ["Mrs. Lodge near Leeds","Mary Emma Nelson"],
+      note: "A possible sister is Ada Nelson, who married George Lodge at Holy Trinity, Leeds, in 1901. Mary’s passenger form gives only her sister’s married surname. Matching the fathers on both marriage records would help test this idea.",
+      src: [
+        ["Mary Emma Link · Form 30A, 1079","https://central.bac-lac.gc.ca/.item/?id=30927_2000915014-04534&app=microform&op=img"],
+        ["Nelson and Lodge, Leeds, 1901, CE43/304","https://www.yorkshirebmd.org.uk/marriagesearch.php"]
+      ]
+    }
   ]
 },
 20: {
