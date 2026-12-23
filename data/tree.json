@@ -1,6 +1,6 @@
 {
   "stats": {
-    "generatedAt": "2026-12-23T18:31:05.975Z",
+    "generatedAt": "2026-12-23T18:35:25.960Z",
     "totalNodes": 83,
     "relativeCount": 18,
     "spouseAncestorCount": 20,
@@ -208,9 +208,9 @@
       "confidence": "medium",
       "childId": "A-4",
       "parentIds": [],
-      "summary": "1920–2010 Bette L. Gasgarth married William H. Buckley in Broward County, Florida, in 1971. His obituary names Bette as his wife of 35 years and lists Don and Gary Gasgarth among his sons. She was probably the Betty Gasgarth who divorced Donald Gasgarth in the same county in 1958. Her birth surname is still unknown. Sources: https://www.ancestry.com/search/collections/8837/records/594782 https://www.ancestry.com/search/collections/8784/records/6210048 https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481 https://www.ancestry.com/search/collections/3693/records/87048635 https://www.archives.gov.on.ca/topic/birth-marriage-and-death/",
-      "warmingEvidenceNeeded": "Don’s birth registration may give her birth surname. The Archives of Ontario also holds marriage registrations for 1944 and 1945, beyond the online index.",
-      "updatedAt": "2026-12-22T22:32:29.325Z"
+      "summary": "1920–2010 The National Archives lists Bette Buckley under another name, Betty Gasgarth. The file description gives her birthplace as the United Kingdom and records an entry into the United States through Chicago on November 29, 1953. Bette L. Gasgarth married William H. Buckley in Broward County, Florida, in 1971. His obituary names Bette as his wife of 35 years and lists Don and Gary Gasgarth among his sons. She was probably the Betty Gasgarth who divorced Donald Gasgarth in the same county in 1958. The family remembers a great-grandfather called “Link.” An English birth entry puts a Betty Link in the right part of 1920, in Hunslet, south of Leeds. Her identity is still an open question. Sources: https://catalog.archives.gov/id/699954993 https://www.ancestry.com/search/collections/8837/records/594782 https://www.ancestry.com/search/collections/8784/records/6210048 https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481 https://www.ancestry.com/search/collections/3693/records/87048635 https://www.archives.gov.on.ca/topic/birth-marriage-and-death/",
+      "warmingEvidenceNeeded": "Compare the original immigration file in Kansas City with the Hunslet birth entry. Look for a birth surname, parents, an exact town and the children’s names.",
+      "updatedAt": "2026-12-23T18:35:25.960Z"
     },
     {
       "id": "A-10",

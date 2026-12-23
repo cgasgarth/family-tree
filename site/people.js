@@ -185,7 +185,7 @@ const PEOPLE = {
     ["A8-1960","Boston residents, 1960. The column headings and Donald’s row show his birth year, hotel work and previous residence in Illinois.","doc"]
   ],
   leads: [
-    {"conf":"low","chain":["John Link, painter","Donald Gasgarth’s Toronto household"],"note":"The family remembers a great-grandfather called “Link.” In both 1945 and 1946 Toronto directories list John Link, a painter, at Donald’s exact apartment. Donald was marked on active service in 1945. The entries give no relationship and do not identify Betty’s parents.","src":[["Donald, 1946, p. 515","https://archive.org/details/torontocitydirectory1946/page/n684"],["John Link, 1946, p. 842","https://archive.org/details/torontocitydirectory1946/page/n1009"],["Donald, 1945, p. 519","https://archive.org/details/torontocitydirectory1945/page/n698"],["John Link, 1945, p. 852","https://archive.org/details/torontocitydirectory1945/page/n1027"]]},
+    {"conf":"low","chain":["John Link, painter","Donald Gasgarth’s Toronto household"],"note":"The family remembers a great-grandfather called “Link.” In both 1945 and 1946 Toronto directories list John Link, a painter, at Donald’s exact apartment. Donald was marked on active service in 1945. Bette’s U.S. immigration entry and a possible Yorkshire birth now give us a place to look. The directories alone cannot identify Betty’s parents.","src":[["Bette Buckley, National Archives file description","https://catalog.archives.gov/id/699954993"],["Donald, 1946, p. 515","https://archive.org/details/torontocitydirectory1946/page/n684"],["John Link, 1946, p. 842","https://archive.org/details/torontocitydirectory1946/page/n1009"],["Donald, 1945, p. 519","https://archive.org/details/torontocitydirectory1945/page/n698"],["John Link, 1945, p. 852","https://archive.org/details/torontocitydirectory1945/page/n1027"]]},
     {"conf":"medium","chain":["Donald John Gasgarth (1917–1994)","Donald Gasgarth Sr."],"note":"The Toronto listings connect Donald and Betty to the same apartment in successive years. The Florida index connects a couple of those names, and the Buckley obituary connects Bette’s household with Don. None of these records names the Toronto salesman as Don’s father.","src":[["Toronto directory, 1952","https://archive.org/details/torontocitydirectory1952/page/n744"],["Florida divorce index, 1958","https://www.ancestry.com/search/collections/8837/records/594782"],["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],["Ontario birth records","https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate"],["Broward County court records","https://www.browardclerk.org/GeneralInformation/RecordsRequest"]]}
   ],
   src: [
@@ -214,25 +214,30 @@ const PEOPLE = {
   years: "1920–2010",
   conf: "medium",
   story: [
+    "The National Archives lists Bette Buckley under another name, Betty Gasgarth. The file description gives her birthplace as the United Kingdom and records an entry into the United States through Chicago on November 29, 1953.",
     "Bette L. Gasgarth married William H. Buckley in Broward County, Florida, in 1971. His obituary names Bette as his wife of 35 years and lists Don and Gary Gasgarth among his sons.",
-    "She was probably the Betty Gasgarth who divorced Donald Gasgarth in the same county in 1958. Her birth surname is still unknown."
+    "She was probably the Betty Gasgarth who divorced Donald Gasgarth in the same county in 1958. The family remembers a great-grandfather called “Link.” An English birth entry puts a Betty Link in the right part of 1920, in Hunslet, south of Leeds. Her identity is still an open question."
   ],
   events: [
-    ["1920","Born August 23."],
+    ["1920","Born August 23 in the United Kingdom."],
+    ["1953","Entered the United States through Chicago on November 29."],
     ["1958","A divorce index names Betty Gasgarth, probably Bette, and Donald Gasgarth."],
     ["1971","Married William H. Buckley in Broward County on May 29."],
     ["2006","William died."],
     ["2010","Died in Punta Gorda, Florida, on March 25."]
   ],
-  next: "Don’s birth registration may give her birth surname. The Archives of Ontario also holds marriage registrations for 1944 and 1945, beyond the online index.",
+  next: "Compare the original immigration file in Kansas City with the Hunslet birth entry. Look for a birth surname, parents, an exact town and the children’s names.",
   photos: [
+    ["A8-link45","Toronto, 1945. Donald Gasgarth and John Link, a painter, both give apartment 34 at 414 Jarvis. Betty Gasgarth appears there in 1952.","doc"],
     ["A8-jarvis","Windsor Apartments, Toronto. The 1951 street guide lists Donald in unit 34 on the left. The 1952 guide lists Betty in the same unit on the right.","doc"],
     ["A8-1952","Toronto directory, 1952. Betty worked at Dunlop Tires and Donald sold flowers. The entries give different addresses.","doc"]
   ],
   leads: [
-    {"conf":"medium","chain":["Betty Gasgarth of Toronto","Bette L. Gasgarth Buckley"],"note":"The Toronto street guides list Betty in Donald’s former apartment from 1952 to 1954. No tenant is named for that unit in 1955. The Florida records fit the move, but the directories give no birth name or family relationships.","src":[["Toronto street guide, 1952","https://archive.org/details/torontocitydirectory1952/page/n2106"],["Toronto street guide, 1953","https://archive.org/details/torontocitydirectory1953/page/n2030"],["Toronto directory, 1954","https://archive.org/details/torontocitydirectory1954/page/n587"],["Toronto street guide, 1955","https://archive.org/details/torontocitydirectory1955/page/n1945"]]}
+    {"conf":"low","chain":["John N. Link and Mary E. Nelson","Betty Link of Hunslet","Bette L. Buckley"],"note":"Yorkshire records pair John and Mary at St Peter with St Cuthbert, Hunslet Moor, in 1915. A Betty Link whose mother’s surname was Nelson was registered in Hunslet in the quarter covering August 1920. In Toronto, a painter named John Link shared a directory address with Donald. The British index gives no day of birth, and the Toronto entries give no relationship. We still need a record linking the two families.","src":[["Betty Link, Hunslet, Sept. 1920, 9b 910","https://www.freebmd.org.uk/cgi/information.pl?r=144509055:5957&d=bmd_1795848739"],["Leeds marriage index, 1915, CE25/H/375","https://www.yorkshirebmd.org.uk/marriagesearch.php"],["John N. Link, painter, Toronto, 1942","https://archive.org/details/torontocitydirectory1942/page/n1070"],["John Link, Toronto, 1945","https://archive.org/details/torontocitydirectory1945/page/n1027"],["Donald Gasgarth, Toronto, 1945","https://archive.org/details/torontocitydirectory1945/page/n698"]]},
+    {"conf":"medium","chain":["Betty Gasgarth of Toronto","Bette L. Gasgarth Buckley"],"note":"The Toronto street guides list Betty in Donald’s former apartment from 1952 to 1954. No tenant is named for that unit in 1955. The U.S. file confirms Bette used the name Betty Gasgarth. It gives no Toronto address in the catalog, and the directory could have carried an old address forward.","src":[["Toronto street guide, 1952","https://archive.org/details/torontocitydirectory1952/page/n2106"],["Toronto street guide, 1953","https://archive.org/details/torontocitydirectory1953/page/n2030"],["Toronto directory, 1954","https://archive.org/details/torontocitydirectory1954/page/n587"],["Toronto street guide, 1955","https://archive.org/details/torontocitydirectory1955/page/n1945"]]}
   ],
   src: [
+    ["Bette Buckley, National Archives file description","https://catalog.archives.gov/id/699954993"],
     ["Florida divorce index, 1958","https://www.ancestry.com/search/collections/8837/records/594782"],
     ["Florida marriage index, 1971","https://www.ancestry.com/search/collections/8784/records/6210048"],
     ["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],
