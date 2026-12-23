@@ -304,18 +304,35 @@ const PEOPLE = {
   years: "1910–1985",
   conf: "medium",
   story: [
-    "In the early 1960s the telephone book listed Vladimir in Greenpoint, a neighborhood in Brooklyn. His full name was Vladimir William Melko Datz. He was born in New York and died in Brooklyn.",
-    "He shares a gravestone with George and Julia Basalyga. How they were related is not known."
+    "Vladimir Datz’s name is carved beneath George’s on a stone headed Basalyga in Mount Olivet Cemetery. The link runs through Sophie. Manhattan’s marriage license index pairs Vladimir Datz with Sophie Basalyga on July 30, 1951. The clerk recorded the same number, 20157, under each name.",
+    "Eleven years earlier, a census taker found Sophie at 51 Box Street in Greenpoint, Brooklyn. She was 14 and lived with her parents George and Julia and her brothers Fred and John. George and Julia had both given that address when they married in 1913.",
+    "By 1954 Vladimir had a telephone at 709 Leonard Street in Greenpoint. The same number appears again in 1955, 1956 and 1962. His memorial calls him Vladimir William Melko Datz. Both the stone and the license index use the shorter name."
   ],
   events: [
-    ["1910","Born in New York on April 4."],
-    ["1962","Listed in the Brooklyn telephone book about this year."],
+    ["1910","Born April 4. His memorial gives New York County as his birthplace."],
+    ["1951","The Manhattan marriage license index pairs him with Sophie Basalyga on July 30, volume 29, number 20157."],
+    ["1954","Listed at 709 Leonard Street in the Brooklyn telephone book."],
+    ["1962","Still listed at the same address and telephone number."],
     ["1985","Died in Brooklyn on January 11 and was buried in Mount Olivet Cemetery, Maspeth."]
   ],
-  next: "His birth certificate or Social Security application should name his parents. Julia Basalyga may be his mother, but that is only a guess.",
+  next: "The full 1951 Manhattan marriage file for license 20157 may name Vladimir’s parents and describe an earlier marriage. The index gives no parents or ceremony date.",
+  photos: [
+    ["A12-1951","Manhattan, 1951. Each excerpt shows a page heading followed by three rows. Read the middle row for Vladimir above and Sophie below. Both entries give volume 29, number 20157, July 30.","doc"],
+    ["A12-stone","Mount Olivet Cemetery, Maspeth. Vladimir Datz is inscribed below George Basalyga, with Julia on the right. Photograph by Lisa F. on Find a Grave.","doc"],
+    ["A12-book","Brooklyn telephone directories. Each year’s excerpt ends with Vladimir’s listing at 709 Leonard Street. The number stays the same.","doc"],
+    ["A12-census","Brooklyn, 1940. The house number appears on line 21. George, Julia, Fred, Sophie and John Basalyga are on lines 28–32.","strip"]
+  ],
   src: [
-    ["Brooklyn telephone book, 1962","https://archive.org/details/brooklynnewyorkc1962newy"],
-    ["Find a Grave","https://www.findagrave.com/memorial/112479665"]
+    ["Vladimir’s license entry, 1951","https://archive.org/details/NYC_Marriage_Index_Manhattan_1951/page/n459"],
+    ["Sophie’s license entry, 1951","https://archive.org/details/NYC_Marriage_Index_Manhattan_1951/page/n210"],
+    ["Basalyga household, 1940","https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1570/m-t0627-02586-00895.jpg"],
+    ["George and Julia’s marriage, 1913","https://a860-historicalvitalrecords.nyc.gov/view/8922037"],
+    ["Brooklyn telephone book, 1954","https://archive.org/details/brooklynnewyorkc1954newy/page/n160"],
+    ["Brooklyn telephone book, 1955","https://archive.org/details/brooklynnewyorkc1955newy/page/n162"],
+    ["Brooklyn telephone book, 1956","https://archive.org/details/brooklynnewyorkc1956newy/page/n119"],
+    ["Brooklyn telephone book, 1962","https://archive.org/details/brooklynnewyorkc1962newy/page/n164"],
+    ["Memorial and marker","https://www.findagrave.com/memorial/112479665"],
+    ["NYC City Clerk record request","https://www.cityclerk.nyc.gov/assets/cityclerk/downloads/pdf/mail_in_request_form%20final.pdf"]
   ]
 },
 13: {
@@ -336,10 +353,12 @@ const PEOPLE = {
   ],
   next: "Her 1916 Rhode Island birth record.",
   photos: [
+    ["A13-giglio","Vincent Giglio and Mary Babul at Notre Dame Cemetery, Pawtucket. Photograph by Bill Roberge on Find a Grave.","doc"],
     ["A26-1920","1920 census, Central Falls: Felix and Caroline Babul with their children","strip"]
   ],
   src: [
     ["1920 census, Babul household","https://archive.org/details/14thcensusofpopu1673unit/page/n591"],
+    ["Giglio family marker","https://www.findagrave.com/memorial/230818843/mary-josephine-datz_giglio"],
     ["Ancestry index","https://www.ancestry.com/genealogy/records/mary-babul-24-3v7z5n"]
   ]
 },
@@ -2155,6 +2174,46 @@ const RELATIVES = {
     src: [
       ["Florida marriage index","https://www.ancestry.com/search/collections/8784/records/6210048"],
       ["William’s obituary","https://robersonfh.com/obituary/william-buckley/"]
+    ]
+  },
+  "sophie-basalyga": {
+    given: "Sophie",
+    last: "Basalyga",
+    role: "Likely later wife",
+    partner: 12,
+    conf: "medium",
+    story: [
+      "Sophie grew up on Box Street in Greenpoint. In the 1940 census she was 14, born in New York and living in the same house as in 1935. Her parents had given that address on their 1913 marriage certificate. Her mother Julia’s death certificate still gives 51 Box Street in 1942.",
+      "Sophie and Vladimir Datz appear under the same Manhattan marriage license number in 1951. Vladimir’s inscription on her parents’ stone helps identify the bride. The marriage return would confirm the ceremony."
+    ],
+    photos: [
+      ["A12-census","On line 31 Sophie appears as George Basalyga’s daughter, between Fred and John. Brooklyn, April 5, 1940.","strip"],
+      ["A12-1951","Vladimir and Sophie in the separate groom and bride indexes. Both entries give number 20157 on July 30, 1951.","doc"],
+      ["A12-marriage","George Basalyga and Julia, Brooklyn, May 25, 1913. Both gave 51 Box Street as their residence and both reported a first marriage.","doc"],
+      ["A12-box","Residence and family details from Julia’s 1942 death record. The address is still 51 Box Street.","doc"],
+      ["A12-stone","George, Julia and Vladimir on the Basalyga marker. Photograph by Lisa F. on Find a Grave.","doc"]
+    ],
+    src: [
+      ["Marriage license index, bride","https://archive.org/details/NYC_Marriage_Index_Manhattan_1951/page/n210"],
+      ["Marriage license index, groom","https://archive.org/details/NYC_Marriage_Index_Manhattan_1951/page/n459"],
+      ["Brooklyn census, 1940","https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1570/m-t0627-02586-00895.jpg"],
+      ["Brooklyn marriage certificate 4782","https://a860-historicalvitalrecords.nyc.gov/view/8922037"],
+      ["Julia’s death certificate 9190","https://a860-historicalvitalrecords.nyc.gov/view/7011769"],
+      ["Basalyga marker","https://www.findagrave.com/memorial/112479665"]
+    ]
+  },
+  "vincent-giglio": {
+    given: "Vincent",
+    last: "Giglio",
+    years: "1917–1976",
+    role: "Later husband",
+    partner: 13,
+    conf: "high",
+    story: ["Vincent and Mary share a marker at Notre Dame Cemetery in Pawtucket, Rhode Island. The inscription names his wife as Mary Babul and gives both their birth and death years."],
+    photos: [["A13-giglio","Giglio marker, Notre Dame Cemetery. Photograph by Bill Roberge on Find a Grave.","doc"]],
+    src: [
+      ["Mary’s memorial and marker","https://www.findagrave.com/memorial/230818843/mary-josephine-datz_giglio"],
+      ["Vincent’s memorial","https://www.findagrave.com/memorial/230818842/vincent-giglio"]
     ]
   },
   "jimmie-crain": {

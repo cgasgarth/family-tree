@@ -18,6 +18,14 @@ test('Jane’s three marriages leave William’s parents unchanged', () => {
   assert.deepEqual(anchorOf('peter-gasgarth'), 33);
 });
 
+test('Richard’s parents stay Vladimir and Mary after both later relationships', () => {
+  assert.deepEqual(partnersOf(12), [13, 'sophie-basalyga']);
+  assert.deepEqual(partnersOf(13), [12, 'vincent-giglio']);
+  assert.deepEqual(parentsOf(6), [12, 13]);
+  assert.deepEqual(childrenOf('sophie-basalyga'), []);
+  assert.deepEqual(childrenOf('vincent-giglio'), []);
+});
+
 test('family links work in both directions and only ancestors have numbers', () => {
   for (const id of [...ancestorIds, ...relativeIds]) {
     assert.ok(ancestorIds.includes(anchorOf(id)));
