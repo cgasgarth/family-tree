@@ -2221,6 +2221,48 @@ const RELATIVES = {
     ],
     next: "The 1941 Richmond marriage application may give the couple’s parents and birthplaces."
   },
+  "august-kachelriess": {
+    given: "August Godfrey",
+    last: "Kachelriess",
+    role: "Father",
+    branch: "kathleen-cronin",
+    conf: "medium",
+    story: [
+      "August worked as a toolmaker on Staten Island in 1950. The census lists three grown sons at home. Two of them, Lawrence and Theodore, worked as a truck driver and a machinist. The page gives New York as August’s birthplace.",
+      "The family history lists Kathleen Vivian among the children. The county birth index matches Kay’s mother by first name, county and exact birth date. The parent link is probable until her birth or marriage record confirms it."
+    ],
+    photos: [
+      ["Kachelriess-1950","Staten Island, 1950. A correction above August’s name gives the longer surname. The next four lines show Katherine and sons John, Lawrence and Theodore.","strip"],
+      ["Cronin-1915","Union County, New Jersey. Kathleen Kachelriess appears under January 1915 and Augusta E. Kachelreiss under October 1917. Excerpts from pages 275 and 277.","doc"]
+    ],
+    src: [
+      ["Staten Island, 1950, sheet 2, lines 1–5","https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009538%2F43290879-New_York-009538-0003.jpg/full/2420,/0/default.jpg"],
+      ["John Dewar Kachelriess, family tree and sources","https://ancestors.familysearch.org/en/GVD2-GL4/john-dewar-kachelriess-1920-1970"],
+      ["Kathleen’s birth index, Union County, p. 275","https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n281"],
+      ["Augusta’s birth index, Union County, p. 277","https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n285"]
+    ]
+  },
+  "catherine-murray": {
+    given: "Catherine",
+    last: "Murray",
+    role: "Mother",
+    branch: "kathleen-cronin",
+    conf: "medium",
+    story: [
+      "The 1950 census calls her Katherine and gives Canada as her birthplace. She was living on Staten Island with August and three sons. Their son John’s family history gives her name as Catherine Murray. Her Canadian hometown and birth surname still need confirmation from an original record.",
+      "The family history lists Kathleen Vivian among the children. The county birth index matches Kay’s mother by first name, county and exact birth date. The parent link is probable until her birth or marriage record confirms it."
+    ],
+    photos: [
+      ["Kachelriess-1950","Staten Island, 1950. A correction above August’s name gives the longer surname. The next four lines show Katherine and sons John, Lawrence and Theodore.","strip"],
+      ["Cronin-1915","Union County, New Jersey. Kathleen Kachelriess appears under January 1915 and Augusta E. Kachelreiss under October 1917. Excerpts from pages 275 and 277.","doc"]
+    ],
+    src: [
+      ["Staten Island, 1950, sheet 2, lines 1–5","https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009538%2F43290879-New_York-009538-0003.jpg/full/2420,/0/default.jpg"],
+      ["John Dewar Kachelriess, family tree and sources","https://ancestors.familysearch.org/en/GVD2-GL4/john-dewar-kachelriess-1920-1970"],
+      ["Kathleen’s birth index, Union County, p. 275","https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n281"],
+      ["Augusta’s birth index, Union County, p. 277","https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n285"]
+    ]
+  },
   "vivian-cronin": {
     given: "Vivian K.",
     last: "Cronin",
@@ -2229,9 +2271,15 @@ const RELATIVES = {
     conf: "high",
     story: [
       "Vivian was born in Roselle Park, New Jersey. On Staten Island, she led Girl Scouts, guided visitors along the nature trails at High Rock and served as president of the South Shore Garden Club. She also volunteered at Richmond Memorial Hospital.",
-      "The census lists her as Kathleen V. Her obituary uses Vivian K. and names all three children in the same order as the census. The cemetery register links her to William. She later lived in St. Petersburg and Port Charlotte, Florida."
+      "The census lists her as Kathleen V. Her obituary uses Vivian K. and names all three children in the same order as the census. The cemetery register links her to William. She later lived in St. Petersburg and Port Charlotte, Florida.",
+      "Her likely birth name was Kathleen Vivian Kachelriess. The Union County index gives Kathleen’s birth as January 22, 1915, the date recorded for Vivian at Florida National Cemetery. A family tree names Kathleen Vivian and Augusta Edna as sisters. Augusta E. also appears in the county index.",
+      "The strongest candidates for their parents are August and Catherine. On Staten Island in 1950, someone crossed out a shorter spelling of August’s surname and wrote Kachelriess above it. That may explain the shorter name beside Kathleen in the marriage index. Her own birth certificate would settle the question."
     ],
     src: [
+      ["Kathleen’s birth index, Union County, p. 275","https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n281"],
+      ["Augusta’s birth index, Union County, p. 277","https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n285"],
+      ["Staten Island, 1950, sheet 2, lines 1–5","https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009538%2F43290879-New_York-009538-0003.jpg/full/2420,/0/default.jpg"],
+      ["John Dewar Kachelriess, family tree and sources","https://ancestors.familysearch.org/en/GVD2-GL4/john-dewar-kachelriess-1920-1970"],
       ["Staten Island census, 1950, sheet 18","https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009535%2F43290879-New_York-009535-0019.jpg/full/2420,/0/default.jpg"],
       ["Vivian Cronin’s obituary","https://www.legacy.com/us/obituaries/heraldtribune/name/vivian-cronin-obituary?id=50412064"],
       ["Florida National Cemetery, section 320, site 1871","https://www.interment.net/data/us/fl/sumter/flornat/surnames-cr-cs.htm"],
@@ -2239,11 +2287,14 @@ const RELATIVES = {
       ["Bride index, Richmond, 1941","https://archive.org/details/NYC_Marriage_Index_Staten_Island_1941-1942/page/n122"]
     ],
     years: "1915–2004",
+    parents: ["august-kachelriess","catherine-murray"],
     photos: [
+      ["Cronin-1915","Union County, New Jersey. Kathleen Kachelriess appears under January 1915 and Augusta E. Kachelreiss under October 1917. Excerpts from pages 275 and 277.","doc"],
+      ["Kachelriess-1950","Staten Island, 1950. A correction above August’s name gives the longer surname. The next four lines show Katherine and sons John, Lawrence and Theodore.","strip"],
       ["Cronin-1950","The Cronin family on Staten Island, April 29, 1950. Kay appears on the last line, below William Jr. and Theodore.","strip"],
       ["Cronin-1941","Richmond County, 1941. William F. Cronin and Kathleen V. appear on separate pages under license 564, May 24. The handwriting leaves the bride’s surname uncertain.","doc"]
     ],
-    next: "Check the bride’s birth surname on the full Richmond County marriage file, license 564 of 1941."
+    next: "Compare New Jersey birth volume 27, page 374 with Richmond marriage license 564 of 1941 for both parents’ names."
   },
   "george-basalyga": {
     given: "George",
@@ -2430,16 +2481,24 @@ const RELATIVES = {
     conf: "high",
     story: [
       "Kay grew up on Staten Island with two older brothers, William and Theodore. In 1950 their father worked in the city parks and their mother worked in payroll at a shipbuilding business. The census taker put Kathleen E. on the very last line of the page.",
+      "Kay’s mother appears in records as both Kathleen and Vivian. A New Jersey birth entry and a family history point to the Kachelriess family. Kay’s maternal grandparents were probably August, a toolmaker, and Catherine, who was born in Canada.",
       "Kay and Don married in Broward County, Florida, in 1976. Her mother’s obituary names her as Kathleen C. Gasgarth. In the Buckley family’s notice, the couple are Don and Kay of Port Charlotte."
     ],
     src: [
+      ["Kathleen’s birth index, Union County, p. 275","https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_57_-_1915-1919/page/n281"],
+      ["Staten Island, 1950, sheet 2, lines 1–5","https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009538%2F43290879-New_York-009538-0003.jpg/full/2420,/0/default.jpg"],
+      ["John Dewar Kachelriess, family tree and sources","https://ancestors.familysearch.org/en/GVD2-GL4/john-dewar-kachelriess-1920-1970"],
       ["Staten Island census, 1950, sheet 18","https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009535%2F43290879-New_York-009535-0019.jpg/full/2420,/0/default.jpg"],
       ["Florida marriage index","https://www.ancestry.com/search/collections/8784/records/7885735"],
       ["Vivian Cronin’s obituary","https://www.legacy.com/us/obituaries/heraldtribune/name/vivian-cronin-obituary?id=50412064"],
       ["William Buckley’s obituary","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"]
     ],
     parents: ["william-cronin","vivian-cronin"],
-    photos: [["Cronin-1950","The Cronin family on Staten Island, April 29, 1950. Kay appears on the last line, below William Jr. and Theodore.","strip"]]
+    photos: [
+      ["Cronin-1950","The Cronin family on Staten Island, April 29, 1950. Kay appears on the last line, below William Jr. and Theodore.","strip"],
+      ["Cronin-1915","Union County, New Jersey. Kathleen Kachelriess appears under January 1915 and Augusta E. Kachelreiss under October 1917. Excerpts from pages 275 and 277.","doc"],
+      ["Kachelriess-1950","Staten Island, 1950. A correction above August’s name gives the longer surname. The next four lines show Katherine and sons John, Lawrence and Theodore.","strip"]
+    ]
   },
   "richard-diefenderfer": {
     given: "Richard S.",
