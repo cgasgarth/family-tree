@@ -1,9 +1,9 @@
 {
   "stats": {
-    "generatedAt": "2026-12-23T16:53:40.714Z",
+    "generatedAt": "2026-12-23T17:14:59.293Z",
     "totalNodes": 83,
     "relativeCount": 18,
-    "spouseAncestorCount": 0,
+    "spouseAncestorCount": 14,
     "maxGeneration": 9,
     "byStatus": {
       "living": 5,
@@ -143,9 +143,9 @@
         "A-10",
         "A-11"
       ],
-      "summary": "Berle’s parents were Earl Overman and Addellyce Austin. Sources: https://www.ocala.com/story/news/2004/07/26/obituaries/31313857007/",
+      "summary": "Berle is the daughter of Earl Overman and Addellyce Austin. She and Richard Diefenderfer Sr. made their home in Lady Lake, Florida. A family notice from 2001 names Berle as Richard Jr.’s stepmother and Don Gasgarth as his stepbrother. Sources: https://www.genealogybuff.com/ucd/webbbs_config.pl/noframes/read/4586 https://www.ocala.com/story/news/2004/07/26/obituaries/31313857007/",
       "warmingEvidenceNeeded": "",
-      "updatedAt": "2026-12-22T20:50:50.532Z"
+      "updatedAt": "2026-12-23T17:14:59.293Z"
     },
     {
       "id": "A-6",
@@ -1350,6 +1350,215 @@
   ],
   "relatives": [
     {
+      "id": "R-william-cronin",
+      "title": "William F. Cronin",
+      "relation": "Father of Kathleen Eleanor Cronin",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-kathleen-cronin",
+      "confidence": "high",
+      "years": "1912–1999",
+      "summary": "William served as a corporal in the U.S. Army during World War II. Back in New York, he worked as an assistant gardener for the city parks department. In 1950 he and his wife lived on Staten Island with their three children. William and Vivian share a plot at Florida National Cemetery in Bushnell. The cemetery register identifies Vivian as his wife.",
+      "sources": [
+        "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009535%2F43290879-New_York-009535-0019.jpg/full/2420,/0/default.jpg",
+        "https://www.legacy.com/us/obituaries/heraldtribune/name/vivian-cronin-obituary?id=50412064",
+        "https://www.interment.net/data/us/fl/sumter/flornat/surnames-cr-cs.htm",
+        "https://archive.org/details/NYC_Marriage_Index_Staten_Island_1941-1942/page/n50",
+        "https://archive.org/details/NYC_Marriage_Index_Staten_Island_1941-1942/page/n122"
+      ]
+    },
+    {
+      "id": "R-vivian-cronin",
+      "title": "Vivian K. Cronin",
+      "relation": "Mother of Kathleen Eleanor Cronin",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-kathleen-cronin",
+      "confidence": "high",
+      "years": "1915–2004",
+      "summary": "Vivian was born in Roselle Park, New Jersey. On Staten Island, she led Girl Scouts, guided visitors along the nature trails at High Rock and served as president of the South Shore Garden Club. She also volunteered at Richmond Memorial Hospital. The census lists her as Kathleen V. Her obituary uses Vivian K. and names all three children in the same order as the census. The cemetery register links her to William. She later lived in St. Petersburg and Port Charlotte, Florida.",
+      "sources": [
+        "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009535%2F43290879-New_York-009535-0019.jpg/full/2420,/0/default.jpg",
+        "https://www.legacy.com/us/obituaries/heraldtribune/name/vivian-cronin-obituary?id=50412064",
+        "https://www.interment.net/data/us/fl/sumter/flornat/surnames-cr-cs.htm",
+        "https://archive.org/details/NYC_Marriage_Index_Staten_Island_1941-1942/page/n50",
+        "https://archive.org/details/NYC_Marriage_Index_Staten_Island_1941-1942/page/n122"
+      ]
+    },
+    {
+      "id": "R-george-basalyga",
+      "title": "George Basalyga",
+      "relation": "Father of Sophie Basalyga",
+      "parentIds": [
+        "R-theodor-basalyga",
+        "R-thekla-basalyga"
+      ],
+      "partnerIds": [],
+      "spouseBranchId": "R-sophie-basalyga",
+      "confidence": "high",
+      "years": "1888–1961",
+      "summary": "George worked as a laborer when he married Julia in Brooklyn in 1913. The ceremony was performed by a Russian Orthodox priest. George gave his parents’ names as Theodor and Thekla. The marriage record gives Russia as his birthplace. In 1940 the census gives Poland, and lists Fred, Sophie and John in his household. The two country names alone cannot identify the village.",
+      "sources": [
+        "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1570/m-t0627-02586-00895.jpg",
+        "https://a860-historicalvitalrecords.nyc.gov/view/8922037",
+        "https://a860-historicalvitalrecords.nyc.gov/view/7011769",
+        "https://www.findagrave.com/memorial/112479665"
+      ]
+    },
+    {
+      "id": "R-julia-legeza",
+      "title": "Julia Legeza",
+      "relation": "Mother of Sophie Basalyga",
+      "parentIds": [
+        "R-zachary-legeza",
+        "R-helen-legeza"
+      ],
+      "partnerIds": [],
+      "spouseBranchId": "R-sophie-basalyga",
+      "confidence": "medium",
+      "summary": "Julia and George both gave 51 Box Street when they married. Nearly three decades later, Julia’s death certificate gives the same address. Their daughter Sophie was a teenager when Julia died in 1942. The surname looks like Legezy on the marriage record. Her death certificate gives her father’s name as Zachary Legeza. The records disagree about Julia’s birth year.",
+      "sources": [
+        "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1570/m-t0627-02586-00895.jpg",
+        "https://a860-historicalvitalrecords.nyc.gov/view/8922037",
+        "https://a860-historicalvitalrecords.nyc.gov/view/7011769",
+        "https://www.findagrave.com/memorial/112479665"
+      ]
+    },
+    {
+      "id": "R-theodor-basalyga",
+      "title": "Theodor Basalyga",
+      "relation": "Father of George Basalyga",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-sophie-basalyga",
+      "confidence": "medium",
+      "summary": "George named Theodor as his father when he married Julia in Brooklyn in 1913. The clerk wrote only the father’s given name. The surname here follows George’s.",
+      "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/8922037"
+      ]
+    },
+    {
+      "id": "R-thekla-basalyga",
+      "title": "Thekla Basalyga",
+      "relation": "Mother of George Basalyga",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-sophie-basalyga",
+      "confidence": "medium",
+      "summary": "George’s marriage certificate records his mother as Thekla. Her birth surname is missing. Basalyga is the family name used here to place her with her son.",
+      "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/8922037"
+      ]
+    },
+    {
+      "id": "R-zachary-legeza",
+      "title": "Zachary Legeza",
+      "relation": "Father of Julia Legeza",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-sophie-basalyga",
+      "confidence": "high",
+      "summary": "Julia named Zachary as her father on her marriage record. Her death record supplies his surname, Legeza.",
+      "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/8922037",
+        "https://a860-historicalvitalrecords.nyc.gov/view/7011769"
+      ]
+    },
+    {
+      "id": "R-helen-legeza",
+      "title": "Helen Legeza",
+      "relation": "Mother of Julia Legeza",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-sophie-basalyga",
+      "confidence": "medium",
+      "summary": "Julia’s marriage record gives her mother’s name as Hellen. The surname on Julia’s death certificate may read Pahovich. Until that reading can be checked, she appears here under the family surname.",
+      "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/8922037",
+        "https://a860-historicalvitalrecords.nyc.gov/view/7011769"
+      ]
+    },
+    {
+      "id": "R-james-telford",
+      "title": "James Telford",
+      "relation": "Father of Bertha Telford",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-bertha-telford",
+      "confidence": "high",
+      "summary": "James died before Margaret. Her 1930 notice identifies her as James’s widow and names their daughter by her married name, Mrs. E. M. Austin.",
+      "sources": [
+        "https://archive.org/details/peterboroughexaminer1935110719351219"
+      ]
+    },
+    {
+      "id": "R-margaret-telford",
+      "title": "Margaret Telford",
+      "relation": "Mother of Bertha Telford",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-bertha-telford",
+      "confidence": "high",
+      "summary": "Margaret died at St. Joseph’s Hospital in Peterborough on October 8, 1930. Her family arranged a funeral at Comstock’s and burial in Little Lake Cemetery. Her birth surname remains open.",
+      "sources": [
+        "https://archive.org/details/peterboroughexaminer1935110719351219"
+      ]
+    },
+    {
+      "id": "R-francis-rose",
+      "title": "Francis Rose",
+      "relation": "Father of Elizabeth Rose",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-elizabeth-applegate",
+      "confidence": "low",
+      "summary": "The Applegate Project names Francis as the father of Elizabeth Rose, Thomas Applegate’s second wife. An estate or church record naming the children would help verify the link.",
+      "sources": [
+        "https://applegate-project.org/core/pafg22.htm"
+      ]
+    },
+    {
+      "id": "R-mary-hale",
+      "title": "Mary Hale",
+      "relation": "Mother of Elizabeth Rose",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-elizabeth-applegate",
+      "confidence": "low",
+      "summary": "Mary Hale appears as Elizabeth’s mother in the Applegate family history. The census entry for Elizabeth’s own household gives no parents.",
+      "sources": [
+        "https://applegate-project.org/core/pafg22.htm"
+      ]
+    },
+    {
+      "id": "R-thomas-grace",
+      "title": "Thomas Grace Sr.",
+      "relation": "Father of Comfort Maddox Grace",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-comfort-grace",
+      "confidence": "medium",
+      "summary": "A family history traces Thomas from the Broad Creek Baptist community in Sussex County, Delaware, to Georgia. It reports that his 1806 will named his wife Sally and their daughter Comfort.",
+      "sources": [
+        "https://www.wikitree.com/wiki/Grace-987",
+        "https://www.wikitree.com/wiki/Maddux-672"
+      ]
+    },
+    {
+      "id": "R-sarah-grace",
+      "title": "Sarah Grace",
+      "relation": "Mother of Comfort Maddox Grace",
+      "parentIds": [],
+      "partnerIds": [],
+      "spouseBranchId": "R-comfort-grace",
+      "confidence": "medium",
+      "summary": "Called Sally in the account of Thomas’s will, Sarah appears with him in a family history of the Grace and Maddox families. Her proposed birth surname, Maddox, is still uncertain.",
+      "sources": [
+        "https://www.wikitree.com/wiki/Grace-987",
+        "https://www.wikitree.com/wiki/Maddux-672"
+      ]
+    },
+    {
       "id": "R-trevor",
       "title": "Trevor Gasgarth",
       "relation": "Brother",
@@ -1365,15 +1574,19 @@
     },
     {
       "id": "R-kathleen-cronin",
-      "title": "Kathleen Eleanor Cronin Gasgarth",
+      "title": "Kathleen Eleanor “Kay” Cronin Gasgarth",
       "relation": "Later wife of Donald Gasgarth Sr.",
-      "parentIds": [],
+      "parentIds": [
+        "R-william-cronin",
+        "R-vivian-cronin"
+      ],
       "partnerIds": [
         "A-4"
       ],
       "confidence": "high",
-      "summary": "Kathleen Eleanor Cronin married Donald John Gasgarth in Broward County in 1976. Her mother’s obituary names her as Kathleen C. Gasgarth, and William Buckley’s lists Don and Kay Gasgarth together in Port Charlotte.",
+      "summary": "Kay grew up on Staten Island with two older brothers, William and Theodore. In 1950 their father worked in the city parks and their mother worked in payroll at a shipbuilding business. The census taker put Kathleen E. on the very last line of the page. Kay and Don married in Broward County, Florida, in 1976. Her mother’s obituary names her as Kathleen C. Gasgarth. In the Buckley family’s notice, the couple are Don and Kay of Port Charlotte.",
       "sources": [
+        "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-009535%2F43290879-New_York-009535-0019.jpg/full/2420,/0/default.jpg",
         "https://www.ancestry.com/search/collections/8784/records/7885735",
         "https://www.legacy.com/us/obituaries/heraldtribune/name/vivian-cronin-obituary?id=50412064",
         "https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"
@@ -1388,7 +1601,7 @@
         "A-5"
       ],
       "confidence": "high",
-      "summary": "The obituary for Richard Jr. names Richard Sr. as his father, Berle as his stepmother and Donald Gasgarth as his stepbrother.",
+      "summary": "Richard and Berle brought two families together in Florida. Richard’s children included Richard Jr., Michael and Michelle. Berle’s son Donald and daughter Tammy became their stepbrother and stepsister. In 2001 Richard and Berle were living in Lady Lake. That summer the family lost Richard Jr. His obituary remembers a mechanic who loved tending bonsai trees and taking his boat out on the rivers near Fort White.",
       "sources": [
         "https://www.genealogybuff.com/ucd/webbbs_config.pl/noframes/read/4586",
         "https://www.ocala.com/story/news/2004/07/26/obituaries/31313857007/"
@@ -1403,7 +1616,7 @@
         "A-6"
       ],
       "confidence": "high",
-      "summary": "Richard’s obituary names Felicidad as his surviving spouse. Joyce Houston, who shared a grave site with Richard, died in 2012.",
+      "summary": "Felicidad lived in Marietta, Georgia. When Richard died in 2017 his family named her as his surviving spouse. The same notice remembers his first wife Joyce, who died in 2012.",
       "sources": [
         "https://www.collinsfuneralhome.org/obituaries/richard-datz-sr"
       ]
@@ -1428,7 +1641,10 @@
       "id": "R-sophie-basalyga",
       "title": "Sophie Basalyga",
       "relation": "Likely later wife of Vladimir Datz",
-      "parentIds": [],
+      "parentIds": [
+        "R-george-basalyga",
+        "R-julia-legeza"
+      ],
       "partnerIds": [
         "A-12"
       ],
@@ -1510,15 +1726,19 @@
       "id": "R-bertha-telford",
       "title": "Bertha Telford",
       "relation": "Later wife of Edward M. Austin",
-      "parentIds": [],
+      "parentIds": [
+        "R-james-telford",
+        "R-margaret-telford"
+      ],
       "partnerIds": [
         "A-22"
       ],
       "confidence": "high",
-      "summary": "Bertha worked as a nurse in New York and served in France during the First World War. In 1928 the Peterborough Examiner reported a visit from nurses who had served with her. The city directory lists Edward and Bertha together.",
+      "summary": "Bertha worked as a nurse in New York and Brooklyn before her marriage. In 1928 friends from her wartime nursing unit in France visited her in Peterborough, Ontario. The local paper named Bertha as James and Margaret Telford’s daughter when Margaret died in 1930. By the 1940s Bertha was working at Lyda Telford’s clothing shop on Charlotte Street.",
       "sources": [
         "https://archive.org/details/peterboroughexaminer1935110719351219",
-        "https://archive.org/details/vernonscityofpet1929vern"
+        "https://archive.org/details/vernonscityofpet1929vern",
+        "https://archive.org/details/vernonscityofpet1944vern"
       ]
     },
     {
@@ -1560,7 +1780,7 @@
         "A-80"
       ],
       "confidence": "medium",
-      "summary": "In 1850 Hannah was 23 and living with Samuel and five children in Clark County, Indiana. One family tree gives her birth surname as Harris.",
+      "summary": "Hannah was 23 when the census taker reached the Overman home near Charlestown, Indiana, in September 1850. Five children were living there. A family history dates her wedding to August 15 that year and gives her birth surname as Harris.",
       "sources": [
         "https://archive.org/details/7thcensus0138unit/page/n243"
       ]
@@ -1574,7 +1794,7 @@
         "A-82"
       ],
       "confidence": "medium",
-      "summary": "The 1880 census lists Isaac’s wife as 43 years old. Her given name appears to read Eunice. Two of Isaac’s stepchildren lived with them in Vienna Township, Indiana.",
+      "summary": "In 1880 Eunice was 43 and lived with Isaac in Vienna Township, Indiana. Two daughters of Isaac’s taught school and music. His stepson and stepdaughter lived there too. The handwriting makes Eunice’s given name uncertain.",
       "sources": [
         "https://archive.org/details/10thcensus0309unit/page/n688"
       ]
@@ -1595,30 +1815,40 @@
     },
     {
       "id": "R-elizabeth-applegate",
-      "title": "Elizabeth Applegate",
+      "title": "Elizabeth Rose Applegate",
       "relation": "Second wife of Thomas J. Applegate",
-      "parentIds": [],
+      "parentIds": [
+        "R-francis-rose",
+        "R-mary-hale"
+      ],
       "partnerIds": [
         "A-170"
       ],
       "confidence": "medium",
-      "summary": "Elizabeth was 30 in 1850. The Scott County census lists her with Thomas and four children. It does not give her birth surname.",
+      "summary": "In 1850 Elizabeth lived with Thomas and four children in Scott County, Indiana. The Applegate Project identifies her as Elizabeth Rose, daughter of Francis Rose and Mary Hale, and dates her marriage to November 28, 1840. The census gives her age as 30. The family history gives a birth year of 1818, about two years earlier than that age suggests. The proposed parents come from that family history.",
       "sources": [
-        "https://us-census.org/pub/usgenweb/census/in/scott/1850/pg0142a.txt"
+        "https://us-census.org/pub/usgenweb/census/in/scott/1850/pg0142a.txt",
+        "https://applegate-project.org/core/pafg22.htm"
       ]
     },
     {
       "id": "R-comfort-grace",
-      "title": "Comfort Grace",
+      "title": "Comfort Maddox Grace",
       "relation": "Wife of John Simms",
-      "parentIds": [],
+      "parentIds": [
+        "R-thomas-grace",
+        "R-sarah-grace"
+      ],
       "partnerIds": [
         "A-230"
       ],
       "confidence": "medium",
-      "summary": "John married Comfort in 1816, after Penelope was born. The identity of Penelope’s mother is still in question.",
+      "years": "1798–1880",
+      "summary": "Comfort grew up in Hancock County, Georgia. A family history reports that her father Thomas named her in his 1806 will. In 1816 she married John Simms. They later settled in Coweta County. John’s daughter Penelope was born before the wedding. The records here leave the identity of Penelope’s mother open.",
       "sources": [
-        "https://www.wikitree.com/wiki/Simms-725"
+        "https://www.wikitree.com/wiki/Simms-725",
+        "https://www.wikitree.com/wiki/Grace-987",
+        "https://www.wikitree.com/wiki/Maddux-672"
       ]
     }
   ]

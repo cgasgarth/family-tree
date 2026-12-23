@@ -114,7 +114,7 @@ function drawTree() {
   const padding = getComputedStyle(scroller);
   const room = drawnWidth - parseFloat(padding.paddingLeft) - parseFloat(padding.paddingRight) - olderWidth;
   let width = Math.min(220, Math.floor((room - (columns - 1) * 28) / columns));
-  if (width < 186) width = 190;
+  if (width < (columns === 2 && !continued.length ? 158 : 186)) width = 190;
   const gap = columns > 1 ? Math.max(28, Math.min(88, Math.floor((room - columns * width) / (columns - 1)))) : 0;
   const left = id => spots.get(id).col * (width + gap);
   const middle = id => spots.get(id).y + CARD_HEIGHT / 2;
@@ -145,7 +145,9 @@ function drawTree() {
   tree.style.height = Math.max(...shown.map(id => spots.get(id).y + blockHeight(id))) + 8 + 'px';
   tree.innerHTML = `<svg aria-hidden="true">${edges}</svg>${captions}${cards}${older}`;
   $('bar').hidden = focus === ROOT;
-  $('where').textContent = `Showing ${people[focus].name} and their ancestors.`;
+  $('where').textContent = parentsOf(focus).length
+    ? `Showing ${people[focus].name} and their ancestors.`
+    : `Showing ${people[focus].name} and their partner.`;
 }
 
 function markSelection() {
@@ -216,7 +218,7 @@ const leadHTML = ({ chain, note, src }) => `<div class="lead">
 
 function personHTML(id) {
   const p = people[id], photos = p.photos ?? [];
-  const canClimb = id !== focus && !siblings.includes(id) && parentsOf(id).length && (spots.get(id)?.col ?? 2) >= 2;
+  const canClimb = id !== focus && !siblings.includes(id) && parentsOf(id).length > 0 && (spots.get(id)?.col ?? 2) >= 2;
   const events = (p.events ?? []).map(([year, text]) => `<li><b>${esc(year)}</b><span>${esc(text)}</span></li>`).join('');
   return `<button class="btn back" data-up>Back to the chart</button>
     <h2 tabindex="-1">${esc(p.name)}</h2><p class="role">${esc(roleAndYears(id))}</p>${placeHTML(id)}
@@ -267,10 +269,12 @@ function reroot(id) {
 
 function showFromHistory() {
   const key = location.hash.slice(1);
+  const id = allIds.find(id => people[id].key === key) ?? ROOT;
   const saved = history.state?.focus;
-  focus = people[saved] ? saved : ROOT;
+  // A shared link should open on that person's family, even on a small screen.
+  focus = people[saved] ? saved : people[id].branch ?? (people[id].partner ? id : ROOT);
   drawTree();
-  show(allIds.find(id => people[id].key === key) ?? ROOT, false);
+  show(id, false);
 }
 
 /* Search: every word must appear somewhere in the person's record. */
