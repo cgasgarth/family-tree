@@ -1,0 +1,7 @@
+# A house on Mutual Street
+
+The [1931 census image](https://central.bac-lac.gc.ca/.item?id=e011682744&op=img&app=census1931) places May Gasgarth on line 46 at 115½ Mutual Street. See the [local scan](../evidence/r14/Toronto-1931-Gasgarth-e011682744.jpg). Library and Archives Canada, RG31, district 156 Toronto East Centre, ward 3, polling subdivision 42, census subdistrict 20, page 10. [Indexed as May Gazerath](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=81810605&ST=SCTB). I followed the address from the city directories.
+
+The widowed head, 38, owned the brick house valued at $7,000, ten rooms, radio. Her occupation is keeper of a rooming house. The 1920 immigration year is approximate given her [1921 Waltham listing](r13-vermont.md). Check the parents’ birthplace columns against the original before relying on the index. The [next sheet](https://central.bac-lac.gc.ca/.item?id=e011682745&op=img&app=census1931) completes the address. This does not locate Donald in 1931.
+
+The [Clement Lawler Douglas entry](https://aad.archives.gov/aad/record-detail.jsp?dt=3447&rid=8000877) gives August 9, 1912 at Brattleboro and parents Clement R. Douglas and Mary Lawler. [Donald John Gasgarth](https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=4565481) gives March 3, 1917 at Boston and parents William R. Gasgarth and Mary Lawler. These are federal electronic extracts, not scans of the signed forms. They identify Donald’s own parents. They do not establish who his children were.

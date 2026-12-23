@@ -146,7 +146,7 @@ const PEOPLE = {
   open: true,
   conf: "medium",
   story: [
-    "Donald John Gasgarth is the strongest candidate for Don’s father. His family lived in Ontario for years. Donald himself was born in Boston. In 1920 the census taker found him in Waltham, Massachusetts, with his parents William and Mae and his two older half-brothers.",
+    "Donald John Gasgarth is the strongest candidate for Don’s father. His family lived in Ontario for years. Donald himself was born in Boston. In 1920 the census taker found him in Waltham, Massachusetts, with his parents William and Mae and his two older half-brothers. Donald’s own Social Security application names his parents as William R. Gasgarth and Mary Lawler.",
     "His father grew up on Guernsey and his mother came from Ireland. His father’s birth was registered in Southampton as William Rood Blackler. The Gasgarth name came from William’s mother Jane, who had used it during an earlier marriage.",
     "By 1938 Donald was a clerk at Concord Floral in Toronto. He and his widowed mother Mary shared a home on Mutual Street. Five years later he was the company’s secretary-treasurer and lived at the Riviera Apartments on Maitland Street.",
     "Toronto’s 1951 directory gives two addresses for Donald. The street guide lists him in apartment 34 at the Windsor Apartments on Jarvis Street. The alphabetical section lists him as a roomer on Petman Avenue. In 1952 the two Gasgarth entries appear together. Donald was still on Petman and Betty, who worked at Dunlop Tires, was in apartment 34.",
@@ -174,21 +174,56 @@ const PEOPLE = {
   next: "Don’s Ontario birth registration would be the most direct check. The 1958 divorce petition may also name children.",
   photos: [
     ["A16-holiday","Green River news, July 17 and August 2, 1919. The first item mentions three sons and the second names William.","doc"],
-    ["A8-link45","Toronto directory, 1945, pages 519 and 852. Donald and the painter John Link both give apartment 34 at 414 Jarvis. The next John worked at CGE and lived on Birchview Crescent.","doc"],
-    ["A8-link","Toronto directory, 1946. Donald’s entry is above the Link entries from page 842. The last line places John, a painter, in apartment 34 at 414 Jarvis.","doc"],
+    [
+      "A8-link45",
+      "Toronto directory, 1945, pages 519 and 852. Donald and the painter John Link both give apartment 34 at 414 Jarvis. The next John worked at CGE and lived on Birchview Crescent.",
+      "doc"
+    ],
+    [
+      "A8-link",
+      "Toronto directory, 1946. Donald’s entry is above the Link entries from page 842. The last line places John, a painter, in apartment 34 at 414 Jarvis.",
+      "doc"
+    ],
     ["A16-1920","Waltham census, 1920. Donald is the youngest boy in William and Mae’s household.","strip"],
     ["A8-1938","Toronto directory, 1938. Donald and Mary, widow of William, share a home and telephone.","doc"],
     ["A8-riviera","Toronto, 1943. The alphabetical entry and the Riviera Apartments tenant list agree on C10. Mary Quinlan occupied C11.","doc"],
     ["A8-1944","Toronto directory, 1944. Donald at Concord Floral and in apartment 34 on Jarvis Street.","doc"],
-    ["A8-jarvis","Windsor Apartments, Toronto. The 1951 street guide lists Donald in unit 34 on the left. The 1952 guide lists Betty in the same unit on the right.","doc"],
+    [
+      "A8-jarvis",
+      "Windsor Apartments, Toronto. The 1951 street guide lists Donald in unit 34 on the left. The 1952 guide lists Betty in the same unit on the right.",
+      "doc"
+    ],
     ["A8-1952","Toronto directory, 1952. Betty worked at Dunlop Tires and Donald sold flowers. The entries give different addresses.","doc"],
     ["A8-1960","Boston residents, 1960. The column headings and Donald’s row show his birth year, hotel work and previous residence in Illinois.","doc"]
   ],
   leads: [
-    {"conf":"low","chain":["John Link, painter","Donald Gasgarth’s Toronto household"],"note":"The family remembers a great-grandfather called “Link.” In both 1945 and 1946 Toronto directories list John Link, a painter, at Donald’s exact apartment. Donald was marked on active service in 1945. Bette’s U.S. immigration entry and a possible Yorkshire birth now give us a place to look. The directories alone cannot identify Betty’s parents.","src":[["Bette Buckley, National Archives file description","https://catalog.archives.gov/id/699954993"],["Donald, 1946, p. 515","https://archive.org/details/torontocitydirectory1946/page/n684"],["John Link, 1946, p. 842","https://archive.org/details/torontocitydirectory1946/page/n1009"],["Donald, 1945, p. 519","https://archive.org/details/torontocitydirectory1945/page/n698"],["John Link, 1945, p. 852","https://archive.org/details/torontocitydirectory1945/page/n1027"]]},
-    {"conf":"medium","chain":["Donald John Gasgarth (1917–1994)","Donald Gasgarth Sr."],"note":"The Toronto listings connect Donald and Betty to the same apartment in successive years. The Florida index connects a couple of those names, and the Buckley obituary connects Bette’s household with Don. None of these records names the Toronto salesman as Don’s father.","src":[["Toronto directory, 1952","https://archive.org/details/torontocitydirectory1952/page/n744"],["Florida divorce index, 1958","https://www.ancestry.com/search/collections/8837/records/594782"],["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],["Ontario birth records","https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate"],["Broward County court records","https://www.browardclerk.org/GeneralInformation/RecordsRequest"]]}
+    {
+      conf: "low",
+      chain: ["John Link, painter","Donald Gasgarth’s Toronto household"],
+      note: "The family remembers a great-grandfather called “Link.” In both 1945 and 1946 Toronto directories list John Link, a painter, at Donald’s exact apartment. Donald was marked on active service in 1945. Bette’s U.S. immigration entry and a possible Yorkshire birth now give us a place to look. The directories alone cannot identify Betty’s parents.",
+      src: [
+        ["Bette Buckley, National Archives file description","https://catalog.archives.gov/id/699954993"],
+        ["Donald, 1946, p. 515","https://archive.org/details/torontocitydirectory1946/page/n684"],
+        ["John Link, 1946, p. 842","https://archive.org/details/torontocitydirectory1946/page/n1009"],
+        ["Donald, 1945, p. 519","https://archive.org/details/torontocitydirectory1945/page/n698"],
+        ["John Link, 1945, p. 852","https://archive.org/details/torontocitydirectory1945/page/n1027"]
+      ]
+    },
+    {
+      conf: "medium",
+      chain: ["Donald John Gasgarth (1917–1994)","Donald Gasgarth Sr."],
+      note: "The Toronto listings connect Donald and Betty to the same apartment in successive years. The Florida index connects a couple of those names, and the Buckley obituary connects Bette’s household with Don. None of these records names the Toronto salesman as Don’s father.",
+      src: [
+        ["Toronto directory, 1952","https://archive.org/details/torontocitydirectory1952/page/n744"],
+        ["Florida divorce index, 1958","https://www.ancestry.com/search/collections/8837/records/594782"],
+        ["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],
+        ["Ontario birth records","https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate"],
+        ["Broward County court records","https://www.browardclerk.org/GeneralInformation/RecordsRequest"]
+      ]
+    }
   ],
   src: [
+    ["Donald John Gasgarth’s Social Security application index","https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=4565481"],
     ["Green River, July 17, 1919","https://www.loc.gov/resource/sn86071593/1919-07-17/ed-1/?sp=7"],
     ["Green River, August 2, 1919","https://www.loc.gov/resource/sn86071593/1919-08-02/ed-1/?sp=6"],
     ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
@@ -485,7 +520,7 @@ const PEOPLE = {
     "William was registered at birth as William Rood Blackler. He lived most of his life as William Gasgarth. Gasgarth was the name of his mother’s second husband, who had died three years before William was born.",
     "He was born at Southampton in 1876 and grew up in hotels his mother kept in Guernsey. He appears to have served in the Royal Navy under his birth name. The Navy entry gives Liverpool and 1877, not Southampton and 1876, but the names, day and month match.",
     "He went to the United States in 1910 and was Gasgarth again. In November 1912 the Brattleboro paper reported that W. R. Gasgarth had bought the Ideal Hand Laundry. Two weeks later Mae placed an advertisement for the business under both her married names.",
-    "He sold goods as a traveller, then worked as a fireman in Boston and in the Waltham fire department. In 1920 he lived in Waltham with his wife Mae, two stepsons and his son Donald.",
+    "He sold goods as a traveller, then worked as a fireman in Boston and in the Waltham fire department. In 1920 he lived in Waltham with his wife Mae, two stepsons and his son Donald. Donald later gave William R. Gasgarth and Mary Lawler as his parents.",
     "By 1925 he was in Toronto, working as an engineer for Canada Life. He seems to have died there in 1927, aged about 51. An index lists a “William Read Gargarth”, which looks like a misreading of Rood Gasgarth. The death record itself has not been seen."
   ],
   events: [
@@ -508,6 +543,7 @@ const PEOPLE = {
     ["A16-1920","1920 census, Waltham: William, Mae, the two Douglas stepsons and Donald","strip"]
   ],
   src: [
+    ["Donald John Gasgarth’s Social Security application index","https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=4565481"],
     ["Sale of the laundry, November 29, 1912","https://www.loc.gov/resource/sn98060050/1912-11-29/ed-1/?sp=7"],
     ["Mae’s advertisement, December 13, 1912","https://www.loc.gov/resource/sn98060050/1912-12-13/ed-1/?sp=6"],
     ["Green River, July 17, 1919","https://www.loc.gov/resource/sn86071593/1919-07-17/ed-1/?sp=7"],
@@ -529,7 +565,8 @@ const PEOPLE = {
     "By December 1912 she was inviting customers to try the Ideal Hand Laundry. She signed the advertisement “Mrs. May Douglas Gasgarth.” The paper had reported the sale to W. R. Gasgarth two weeks earlier. The following summer she advertised special care for fancy goods.",
     "In July 1919 the Green River news column reported that Mrs. Gasgarth of Waltham and three sons had rented Mr. Churchill’s house for a few weeks. In August the paper reported William’s arrival and the family’s trip home.",
     "By 1920 Mae and William were living at 85 Pond Street in Waltham, Massachusetts. With them were her sons William and Clement Douglas, aged 8 and 7 and born in Vermont, and young Donald Gasgarth, born in Massachusetts. A Waltham list from 1921 calls her Mary and gives her age as 29. That year she also ran a bakery at 89 Moody Street.",
-    "She appears in Toronto after that. From 1928 the city directories call her William’s widow. The 1934 directory puts two clerks named Clement and William Douglas at her address on Mutual Street. The following year the directory lists Mary Gasgarth under boarding houses. Her telephone number, EL 3620, appears again beside both Mary and Donald in 1938.",
+    "In Toronto the directories call her William’s widow from 1928. The census taker found her in 1931 at 115½ Mutual Street. She owned a ten-room brick house, valued at $7,000, where she took in roomers. She also had a radio. The handwriting reads May Gasgarth, though the index calls her May Gazerath.",
+    "In 1934 two clerks, Clement and William Douglas, appear at her address. In 1938 she and Donald shared a telephone number, EL 3620. Clement Lawler Douglas and Donald John Gasgarth both gave Mary Lawler as their mother on their Social Security applications.",
     "She died in 1939 in York, Ontario. An index lists her both as Molly Gasgarth and as Molly Lawlor. The marriage and death records themselves have not been seen."
   ],
   events: [
@@ -543,6 +580,7 @@ const PEOPLE = {
     ["1920","Aged 28, living at 85 Pond Street, Waltham, with her husband and three boys."],
     ["1921","Listed in Waltham as Mary, aged 29, and as manager of a bakery on Moody Street."],
     ["1928","Named in Toronto as William’s widow, living on Mutual Street."],
+    ["1931","Keeping a rooming house at 115½ Mutual Street, Toronto."],
     ["1935","Listed in the boarding house section at 115–115½ Mutual Street, Toronto."],
     ["1939","Died in York, Ontario, according to an index."]
   ],
@@ -550,10 +588,19 @@ const PEOPLE = {
   photos: [
     ["A17-laundry","The Vermont Phoenix named W. R. Gasgarth as the new owner on November 29, 1912. Two weeks later Mae signed an ad for the same laundry.","doc"],
     ["A17-high-st","Brattleboro Daily Reformer, June 26, 1913. Customers could call 97-M for Mrs. Douglas-Gasgarth’s laundry on High Street.","doc"],
-    ["A17-wedding","The Vermont Phoenix, July 8 and 22, 1910. The first notice names the church and the second gives a date that falls on a different day of the week.","doc"],
+    [
+      "A17-wedding",
+      "The Vermont Phoenix, July 8 and 22, 1910. The first notice names the church and the second gives a date that falls on a different day of the week.",
+      "doc"
+    ],
     ["Douglas-family","William’s birth notice in 1911 and his father Clement’s obituary in 1912, both in The Vermont Phoenix.","doc"],
     ["A16-holiday","Green River news, July 17 and August 2, 1919. The first item mentions three sons and the second names William.","doc"],
     ["A16-1920","1920 census, Waltham: Mae on the second line, born Ireland, arrived 1908","strip"],
+    [
+      "A17-1931",
+      "May Gasgarth on line 46 of Toronto’s 1931 census. The second half of the line shows her occupation as keeper of a rooming house. The index calls her May Gazerath.",
+      "doc"
+    ],
     ["A17-clem","Toronto, 1931. Under Douglas, Clement L. worked for Dominion Rubber and lived at 115½ Mutual.","doc"],
     ["A17-douglas","Toronto, 1934. Excerpts from the Douglas entries on successive pages show Clement and William at 115–115½ Mutual.","doc"],
     ["A17-board","Toronto, 1935. The heading and Mary’s listing come from two columns on the same page.","doc"],
@@ -570,6 +617,9 @@ const PEOPLE = {
     ["Green River, July 17, 1919","https://www.loc.gov/resource/sn86071593/1919-07-17/ed-1/?sp=7"],
     ["Green River, August 2, 1919","https://www.loc.gov/resource/sn86071593/1919-08-02/ed-1/?sp=6"],
     ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
+    ["Toronto, 1931 census, page 10, line 46","https://central.bac-lac.gc.ca/.item?id=e011682744&op=img&app=census1931"],
+    ["Clement Lawler Douglas’s Social Security application index","https://aad.archives.gov/aad/record-detail.jsp?dt=3447&rid=8000877"],
+    ["Donald John Gasgarth’s Social Security application index","https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=4565481"],
     ["Clement Douglas, 1931","https://archive.org/details/torontocitydirectory1931/page/n449"],
     ["Clement Douglas, 1934","https://archive.org/details/torontocitydirectory1934/page/n432"],
     ["William Douglas, 1934","https://archive.org/details/torontocitydirectory1934/page/n433"],
@@ -2923,19 +2973,27 @@ const RELATIVES = {
     conf: "high",
     story: [
       "Richard and Berle brought two families together in Florida. Richard’s children included Richard Jr., Michael and Michelle. Berle’s son Donald and daughter Tammy became their stepbrother and stepsister.",
+      "Richard Spencer Diefenderfer Jr. was born on New Year’s Day in 1964 in Miami. His federal application record names Richard S. Diefenderfer and Andrea as his parents.",
       "In 2001 Richard and Berle were living in Lady Lake. That summer the family lost Richard Jr. His obituary remembers a mechanic who loved tending bonsai trees and taking his boat out on the rivers near Fort White."
     ],
     src: [
+      ["Richard Spencer Diefenderfer Jr.’s federal application index","https://aad.archives.gov/aad/record-detail.jsp?dt=3447&rid=7285791"],
       ["Richard S. Diefenderfer Jr.’s obituary, 2001","https://www.genealogybuff.com/ucd/webbbs_config.pl/noframes/read/4586"],
       ["Addellyce Overman’s obituary, 2004","https://www.ocala.com/story/news/2004/07/26/obituaries/31313857007/"]
     ],
-    next: "A marriage application or an obituary naming Richard’s parents would help identify his childhood home. The Miami records below give only a first and last name.",
+    next: "A marriage application naming Richard’s parents would help establish where he grew up. His son’s federal record confirms the family’s Miami connection. The school and telephone listings give only a first and last name.",
     leads: [
       {
         conf: "low",
         chain: ["Richard Diefenderfer of Hialeah High","Richard S. Diefenderfer Sr."],
         note: "In 1956 the Hialeah High band elected a Richard Diefenderfer as a sergeant. Two years later a student of that name made the dean’s list in grade 12. The Miami telephone books for 1962 and 1964 list a Richard Diefenderfer at the same address both years. Richard Jr.’s North Miami roots make the area worth checking, but no record yet connects the student or the subscriber to Berle’s husband.",
-        photos: [["Diefenderfer-leads","Possible matches only. School band officers in 1956, dean’s list in 1958 and Miami listings in 1962 and 1964. The four excerpts show the name without a middle initial.","doc"]],
+        photos: [
+          [
+            "Diefenderfer-leads",
+            "Possible matches only. School band officers in 1956, dean’s list in 1958 and Miami listings in 1962 and 1964. The four excerpts show the name without a middle initial.",
+            "doc"
+          ]
+        ],
         src: [
           ["Hialeah High Record, January 16, 1956, p. 4","https://www.longwebs.org/hhs/Record/HialeahHighSchoolRecord560116.pdf#page=4"],
           ["Hialeah High Record, March 31, 1958, p. 7","https://longwebs.org/hhs/Record/HialeahHighSchoolRecord580331.pdf#page=7"],
@@ -3067,12 +3125,17 @@ const RELATIVES = {
     conf: "high",
     parents: ["albert-douglas","anna-rourke"],
     photos: [
-      ["A17-wedding","The Vermont Phoenix, July 8 and 22, 1910. The first notice names the church and the second gives a date that falls on a different day of the week.","doc"],
+      [
+        "A17-wedding",
+        "The Vermont Phoenix, July 8 and 22, 1910. The first notice names the church and the second gives a date that falls on a different day of the week.",
+        "doc"
+      ],
       ["Douglas-family","William’s birth notice in 1911 and his father Clement’s obituary in 1912, both in The Vermont Phoenix.","doc"]
     ],
     story: [
       "Clement was born in Providence, Rhode Island, on June 20, 1887. His parents moved first to Winchester, New Hampshire, then to Vernon, Vermont. In Brattleboro he worked as a carpenter and served in Company I of the First Vermont Regiment.",
-      "He married Mae Lawler at St. Michael’s in 1910. When he died in April 1912, soldiers from his company escorted him from Birge Street to the same church. His obituary names his wife, their one-year-old son William Wendell and his mother, then Mrs. Oscar Thayer."
+      "He married Mae Lawler at St. Michael’s in 1910. When he died in April 1912, soldiers from his company escorted him from Birge Street to the same church. His obituary names his wife, their one-year-old son William Wendell and his mother, then Mrs. Oscar Thayer.",
+      "Their younger boy was born in Brattleboro on August 9, four months after his father died. His full name was Clement Lawler Douglas. He named Clement R. Douglas and Mary Lawler as his parents."
     ],
     src: [
       ["St. Michael’s wedding, July 8, 1910","https://www.loc.gov/resource/sn98060050/1910-07-08/ed-1/?sp=4"],
@@ -3081,7 +3144,8 @@ const RELATIVES = {
       ["Clement’s obituary, April 19, 1912","https://www.loc.gov/resource/sn98060050/1912-04-19/ed-1/?sp=6"],
       ["Vermont marriage index","https://www.ancestry.com/search/collections/1606/records/296941"],
       ["Newspaper marriage index","https://www.ancestry.com/search/collections/62116/records/62366058"],
-      ["1920 census","https://archive.org/details/14thcensusofpopu719unit/page/n583"]
+      ["1920 census","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
+      ["Clement Lawler Douglas’s Social Security application index","https://aad.archives.gov/aad/record-detail.jsp?dt=3447&rid=8000877"]
     ]
   },
   "bertha-telford": {
