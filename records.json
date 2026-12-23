@@ -57,6 +57,10 @@
  ],
  "A-8": [
   {
+   "src": "records/A16-holiday.jpg",
+   "caption": "Green River news, July 17 and August 2, 1919. The first item mentions three sons and the second names William."
+  },
+  {
    "src": "records/A8-link45.jpg",
    "caption": "Toronto directory, 1945, pages 519 and 852. Donald and the painter John Link both give apartment 34 at 414 Jarvis. The next John worked at CGE and lived on Birchview Crescent."
   },
@@ -209,11 +213,39 @@
  ],
  "A-16": [
   {
+   "src": "records/A17-laundry.jpg",
+   "caption": "The Vermont Phoenix named W. R. Gasgarth as the new owner on November 29, 1912. Two weeks later Mae signed an ad for the same laundry."
+  },
+  {
+   "src": "records/A16-holiday.jpg",
+   "caption": "Green River news, July 17 and August 2, 1919. The first item mentions three sons and the second names William."
+  },
+  {
    "src": "records/A16-1920.jpg",
    "caption": "1920 census, Waltham: William, Mae, the two Douglas stepsons and Donald"
   }
  ],
  "A-17": [
+  {
+   "src": "records/A17-laundry.jpg",
+   "caption": "The Vermont Phoenix named W. R. Gasgarth as the new owner on November 29, 1912. Two weeks later Mae signed an ad for the same laundry."
+  },
+  {
+   "src": "records/A17-high-st.jpg",
+   "caption": "Brattleboro Daily Reformer, June 26, 1913. Customers could call 97-M for Mrs. Douglas-Gasgarth’s laundry on High Street."
+  },
+  {
+   "src": "records/A17-wedding.jpg",
+   "caption": "The Vermont Phoenix, July 8 and 22, 1910. The first notice names the church and the second gives a date that falls on a different day of the week."
+  },
+  {
+   "src": "records/Douglas-family.jpg",
+   "caption": "William’s birth notice in 1911 and his father Clement’s obituary in 1912, both in The Vermont Phoenix."
+  },
+  {
+   "src": "records/A16-holiday.jpg",
+   "caption": "Green River news, July 17 and August 2, 1919. The first item mentions three sons and the second names William."
+  },
   {
    "src": "records/A16-1920.jpg",
    "caption": "1920 census, Waltham: Mae on the second line, born Ireland, arrived 1908"
@@ -685,6 +717,28 @@
   {
    "src": "records/A15-1930-marriage.jpg",
    "caption": "Harvey Davis and Mary Rich, Cobb County marriage license 1831, July 26, 1930"
+  }
+ ],
+ "R-albert-douglas": [
+  {
+   "src": "records/Douglas-family.jpg",
+   "caption": "William’s birth notice in 1911 and his father Clement’s obituary in 1912, both in The Vermont Phoenix."
+  }
+ ],
+ "R-anna-rourke": [
+  {
+   "src": "records/Douglas-family.jpg",
+   "caption": "William’s birth notice in 1911 and his father Clement’s obituary in 1912, both in The Vermont Phoenix."
+  }
+ ],
+ "R-clement-douglas": [
+  {
+   "src": "records/A17-wedding.jpg",
+   "caption": "The Vermont Phoenix, July 8 and 22, 1910. The first notice names the church and the second gives a date that falls on a different day of the week."
+  },
+  {
+   "src": "records/Douglas-family.jpg",
+   "caption": "William’s birth notice in 1911 and his father Clement’s obituary in 1912, both in The Vermont Phoenix."
   }
  ],
  "R-bertha-telford": [

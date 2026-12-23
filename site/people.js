@@ -154,6 +154,7 @@ const PEOPLE = {
   ],
   events: [
     ["1917","Born March 3 in Boston."],
+    ["1919","A Vermont paper reports a visit by Mrs. Gasgarth of Waltham and three sons. Donald would have been two."],
     ["1920","Aged 2, living in Waltham, Massachusetts, with his parents and two half-brothers."],
     ["1938","A clerk at Concord Floral in Toronto, living at his mother’s house on Mutual Street."],
     ["1943","Secretary-treasurer of Concord Floral, living in C10 at 56 Maitland Street."],
@@ -172,6 +173,7 @@ const PEOPLE = {
   ],
   next: "Don’s Ontario birth registration would be the most direct check. The 1958 divorce petition may also name children.",
   photos: [
+    ["A16-holiday","Green River news, July 17 and August 2, 1919. The first item mentions three sons and the second names William.","doc"],
     ["A8-link45","Toronto directory, 1945, pages 519 and 852. Donald and the painter John Link both give apartment 34 at 414 Jarvis. The next John worked at CGE and lived on Birchview Crescent.","doc"],
     ["A8-link","Toronto directory, 1946. Donald’s entry is above the Link entries from page 842. The last line places John, a painter, in apartment 34 at 414 Jarvis.","doc"],
     ["A16-1920","Waltham census, 1920. Donald is the youngest boy in William and Mae’s household.","strip"],
@@ -187,6 +189,8 @@ const PEOPLE = {
     {"conf":"medium","chain":["Donald John Gasgarth (1917–1994)","Donald Gasgarth Sr."],"note":"The Toronto listings connect Donald and Betty to the same apartment in successive years. The Florida index connects a couple of those names, and the Buckley obituary connects Bette’s household with Don. None of these records names the Toronto salesman as Don’s father.","src":[["Toronto directory, 1952","https://archive.org/details/torontocitydirectory1952/page/n744"],["Florida divorce index, 1958","https://www.ancestry.com/search/collections/8837/records/594782"],["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],["Ontario birth records","https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate"],["Broward County court records","https://www.browardclerk.org/GeneralInformation/RecordsRequest"]]}
   ],
   src: [
+    ["Green River, July 17, 1919","https://www.loc.gov/resource/sn86071593/1919-07-17/ed-1/?sp=7"],
+    ["Green River, August 2, 1919","https://www.loc.gov/resource/sn86071593/1919-08-02/ed-1/?sp=6"],
     ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
     ["Toronto directory, 1938","https://archive.org/details/torontocitydirectory1938/page/n764"],
     ["Riviera Apartments, 1943","https://archive.org/details/torontocitydirectory1943/page/n2032"],
@@ -464,7 +468,8 @@ const PEOPLE = {
   story: [
     "William was registered at birth as William Rood Blackler. He lived most of his life as William Gasgarth. Gasgarth was the name of his mother’s second husband, who had died three years before William was born.",
     "He was born at Southampton in 1876 and grew up in hotels his mother kept in Guernsey. He appears to have served in the Royal Navy under his birth name. The Navy entry gives Liverpool and 1877, not Southampton and 1876, but the names, day and month match.",
-    "He went to the United States in 1910 and was Gasgarth again. He sold goods as a traveller, then worked as a fireman in Boston and in the Waltham fire department. In 1920 he lived in Waltham with his wife Mae, two stepsons and his son Donald.",
+    "He went to the United States in 1910 and was Gasgarth again. In November 1912 the Brattleboro paper reported that W. R. Gasgarth had bought the Ideal Hand Laundry. Two weeks later Mae placed an advertisement for the business under both her married names.",
+    "He sold goods as a traveller, then worked as a fireman in Boston and in the Waltham fire department. In 1920 he lived in Waltham with his wife Mae, two stepsons and his son Donald.",
     "By 1925 he was in Toronto, working as an engineer for Canada Life. He seems to have died there in 1927, aged about 51. An index lists a “William Read Gargarth”, which looks like a misreading of Rood Gasgarth. The death record itself has not been seen."
   ],
   events: [
@@ -473,6 +478,7 @@ const PEOPLE = {
     ["1891","At 15, a scholar living at the Albion Hotel in Guernsey."],
     ["1904","Apparently joined the Royal Navy as William Rood Blackler."],
     ["1910","Immigrated to the United States."],
+    ["1912","Took over the Ideal Hand Laundry on High Street in Brattleboro, Vermont."],
     ["1915","A commercial traveller in Springfield, Massachusetts, who later moved to Boston."],
     ["1916","By now a fireman in Boston."],
     ["1920","A fireman in the Waltham fire department, living with Mae and three boys."],
@@ -481,9 +487,15 @@ const PEOPLE = {
   ],
   next: "The 1927 Ontario death registration, and the 1876 birth certificate that should name his father.",
   photos: [
+    ["A17-laundry","The Vermont Phoenix named W. R. Gasgarth as the new owner on November 29, 1912. Two weeks later Mae signed an ad for the same laundry.","doc"],
+    ["A16-holiday","Green River news, July 17 and August 2, 1919. The first item mentions three sons and the second names William.","doc"],
     ["A16-1920","1920 census, Waltham: William, Mae, the two Douglas stepsons and Donald","strip"]
   ],
   src: [
+    ["Sale of the laundry, November 29, 1912","https://www.loc.gov/resource/sn98060050/1912-11-29/ed-1/?sp=7"],
+    ["Mae’s advertisement, December 13, 1912","https://www.loc.gov/resource/sn98060050/1912-12-13/ed-1/?sp=6"],
+    ["Green River, July 17, 1919","https://www.loc.gov/resource/sn86071593/1919-07-17/ed-1/?sp=7"],
+    ["Green River, August 2, 1919","https://www.loc.gov/resource/sn86071593/1919-08-02/ed-1/?sp=6"],
     ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
     ["Waltham listing, 1921","https://archive.org/details/walthamannuallis1921walt/page/n36"],
     ["Royal Navy record","https://discovery.nationalarchives.gov.uk/details/r/D7086557"]
@@ -497,14 +509,20 @@ const PEOPLE = {
   years: "about 1891–1939",
   conf: "high",
   story: [
-    "Mae was born in Ireland and came to America in 1908. An index shows that she married Clement R. Douglas in Windham County, Vermont. Her son Clement was born in Brattleboro in 1912. She later married William Gasgarth.",
+    "Mae was born in Ireland and came to America in 1908. She waited tables at Hall’s restaurant and the Brattleboro House in Vermont. In 1910 she married a carpenter, Clement Robert Douglas, at St. Michael’s in Brattleboro. They named their first boy William. Just after his first birthday his father died. Mae gave birth to a second son, Clement, that August.",
+    "By December 1912 she was inviting customers to try the Ideal Hand Laundry. She signed the advertisement “Mrs. May Douglas Gasgarth.” The paper had reported the sale to W. R. Gasgarth two weeks earlier. The following summer she advertised special care for fancy goods.",
+    "In July 1919 the Green River news column reported that Mrs. Gasgarth of Waltham and three sons had rented Mr. Churchill’s house for a few weeks. In August the paper reported William’s arrival and the family’s trip home.",
     "By 1920 Mae and William were living at 85 Pond Street in Waltham, Massachusetts. With them were her sons William and Clement Douglas, aged 8 and 7 and born in Vermont, and young Donald Gasgarth, born in Massachusetts. A Waltham list from 1921 calls her Mary and gives her age as 29. That year she also ran a bakery at 89 Moody Street.",
     "She appears in Toronto after that. From 1928 the city directories call her William’s widow. The 1934 directory puts two clerks named Clement and William Douglas at her address on Mutual Street. The following year the directory lists Mary Gasgarth under boarding houses. Her telephone number, EL 3620, appears again beside both Mary and Donald in 1938.",
     "She died in 1939 in York, Ontario. An index lists her both as Molly Gasgarth and as Molly Lawlor. The marriage and death records themselves have not been seen."
   ],
   events: [
     ["1908","Arrived in the United States from Ireland."],
+    ["1910","Married Clement Douglas. The newspaper accounts disagree on the date."],
+    ["1911","William Douglas was born on April 11."],
+    ["1912","Clement died in April, aged 24."],
     ["1912","Her son Clement Douglas born August 9 in Brattleboro, Vermont."],
+    ["1912","Advertised the laundry under the Gasgarth name in December."],
     ["1917","Her son Donald born in Massachusetts."],
     ["1920","Aged 28, living at 85 Pond Street, Waltham, with her husband and three boys."],
     ["1921","Listed in Waltham as Mary, aged 29, and as manager of a bakery on Moody Street."],
@@ -512,8 +530,13 @@ const PEOPLE = {
     ["1935","Listed in the boarding house section at 115–115½ Mutual Street, Toronto."],
     ["1939","Died in York, Ontario, according to an index."]
   ],
-  next: "Her Vermont marriage record and her Irish birthplace.",
+  next: "Check the St. Michael’s marriage register for Mae’s parents, her Irish birthplace and the wedding date. The newspaper gives both a Monday and June 4, a Saturday.",
   photos: [
+    ["A17-laundry","The Vermont Phoenix named W. R. Gasgarth as the new owner on November 29, 1912. Two weeks later Mae signed an ad for the same laundry.","doc"],
+    ["A17-high-st","Brattleboro Daily Reformer, June 26, 1913. Customers could call 97-M for Mrs. Douglas-Gasgarth’s laundry on High Street.","doc"],
+    ["A17-wedding","The Vermont Phoenix, July 8 and 22, 1910. The first notice names the church and the second gives a date that falls on a different day of the week.","doc"],
+    ["Douglas-family","William’s birth notice in 1911 and his father Clement’s obituary in 1912, both in The Vermont Phoenix.","doc"],
+    ["A16-holiday","Green River news, July 17 and August 2, 1919. The first item mentions three sons and the second names William.","doc"],
     ["A16-1920","1920 census, Waltham: Mae on the second line, born Ireland, arrived 1908","strip"],
     ["A17-clem","Toronto, 1931. Under Douglas, Clement L. worked for Dominion Rubber and lived at 115½ Mutual.","doc"],
     ["A17-douglas","Toronto, 1934. Excerpts from the Douglas entries on successive pages show Clement and William at 115–115½ Mutual.","doc"],
@@ -521,6 +544,15 @@ const PEOPLE = {
     ["A8-1938","Toronto directory, 1938: “Mary (wid Wm)” at 115½ Mutual Street, with her son Donald","doc"]
   ],
   src: [
+    ["St. Michael’s wedding, July 8, 1910","https://www.loc.gov/resource/sn98060050/1910-07-08/ed-1/?sp=4"],
+    ["Marriage column, July 22, 1910","https://www.loc.gov/resource/sn98060050/1910-07-22/ed-1/?sp=1"],
+    ["William’s birth, April 14, 1911","https://www.loc.gov/resource/sn98060050/1911-04-14/ed-1/?sp=7"],
+    ["Clement’s obituary, April 19, 1912","https://www.loc.gov/resource/sn98060050/1912-04-19/ed-1/?sp=6"],
+    ["Sale of the laundry, November 29, 1912","https://www.loc.gov/resource/sn98060050/1912-11-29/ed-1/?sp=7"],
+    ["Mae’s advertisement, December 13, 1912","https://www.loc.gov/resource/sn98060050/1912-12-13/ed-1/?sp=6"],
+    ["High Street advertisement, June 26, 1913","https://www.loc.gov/resource/sn86071593/1913-06-26/ed-1/?sp=5"],
+    ["Green River, July 17, 1919","https://www.loc.gov/resource/sn86071593/1919-07-17/ed-1/?sp=7"],
+    ["Green River, August 2, 1919","https://www.loc.gov/resource/sn86071593/1919-08-02/ed-1/?sp=6"],
     ["1920 census, Waltham","https://archive.org/details/14thcensusofpopu719unit/page/n583"],
     ["Clement Douglas, 1931","https://archive.org/details/torontocitydirectory1931/page/n449"],
     ["Clement Douglas, 1934","https://archive.org/details/torontocitydirectory1934/page/n432"],
@@ -2516,14 +2548,47 @@ const RELATIVES = {
       ["1935 marriage index","https://vault.georgiaarchives.org/digital/collection/countyfilm/id/313911"]
     ]
   },
+  "albert-douglas": {
+    given: "Albert",
+    last: "Douglas",
+    role: "Father",
+    branch: "clement-douglas",
+    conf: "high",
+    story: ["Clement’s obituary names Albert Douglas and Anna Rourke as his parents. Their son was born in Providence. The family later moved to Winchester, New Hampshire, and then to Vernon, Vermont."],
+    photos: [["Douglas-family","William’s birth notice in 1911 and his father Clement’s obituary in 1912, both in The Vermont Phoenix.","doc"]],
+    src: [["Clement’s obituary, April 19, 1912","https://www.loc.gov/resource/sn98060050/1912-04-19/ed-1/?sp=6"]]
+  },
+  "anna-rourke": {
+    given: "Anna",
+    last: "Rourke",
+    role: "Mother",
+    branch: "clement-douglas",
+    conf: "high",
+    story: ["Clement’s obituary gives his mother’s name as Anna Rourke Douglas. It also identifies her as Mrs. Oscar Thayer of Vernon, Vermont, when he died in 1912."],
+    photos: [["Douglas-family","William’s birth notice in 1911 and his father Clement’s obituary in 1912, both in The Vermont Phoenix.","doc"]],
+    src: [["Clement’s obituary, April 19, 1912","https://www.loc.gov/resource/sn98060050/1912-04-19/ed-1/?sp=6"]]
+  },
   "clement-douglas": {
-    given: "Clement R.",
+    given: "Clement Robert",
     last: "Douglas",
     role: "First husband",
     partner: 17,
-    conf: "medium",
-    story: ["Vermont indexes give the groom’s name as Clemie R. Douglas and Clement R. Douglass. Mae’s sons William and Clement appear as William Gasgarth’s stepsons in Waltham in 1920."],
+    years: "1887–1912",
+    conf: "high",
+    parents: ["albert-douglas","anna-rourke"],
+    photos: [
+      ["A17-wedding","The Vermont Phoenix, July 8 and 22, 1910. The first notice names the church and the second gives a date that falls on a different day of the week.","doc"],
+      ["Douglas-family","William’s birth notice in 1911 and his father Clement’s obituary in 1912, both in The Vermont Phoenix.","doc"]
+    ],
+    story: [
+      "Clement was born in Providence, Rhode Island, on June 20, 1887. His parents moved first to Winchester, New Hampshire, then to Vernon, Vermont. In Brattleboro he worked as a carpenter and served in Company I of the First Vermont Regiment.",
+      "He married Mae Lawler at St. Michael’s in 1910. When he died in April 1912, soldiers from his company escorted him from Birge Street to the same church. His obituary names his wife, their one-year-old son William Wendell and his mother, then Mrs. Oscar Thayer."
+    ],
     src: [
+      ["St. Michael’s wedding, July 8, 1910","https://www.loc.gov/resource/sn98060050/1910-07-08/ed-1/?sp=4"],
+      ["Marriage column, July 22, 1910","https://www.loc.gov/resource/sn98060050/1910-07-22/ed-1/?sp=1"],
+      ["William’s birth, April 14, 1911","https://www.loc.gov/resource/sn98060050/1911-04-14/ed-1/?sp=7"],
+      ["Clement’s obituary, April 19, 1912","https://www.loc.gov/resource/sn98060050/1912-04-19/ed-1/?sp=6"],
       ["Vermont marriage index","https://www.ancestry.com/search/collections/1606/records/296941"],
       ["Newspaper marriage index","https://www.ancestry.com/search/collections/62116/records/62366058"],
       ["1920 census","https://archive.org/details/14thcensusofpopu719unit/page/n583"]
