@@ -14,6 +14,10 @@ test('Connor and Trevor share two parents and appear once in each family', () =>
 test('Jane’s three marriages leave William’s parents unchanged', () => {
   assert.deepEqual(partnersOf(33), [32, 'thomas-belcher', 'peter-gasgarth']);
   assert.deepEqual(parentsOf(16), [32, 33]);
+  assert.deepEqual(parentsOf('thomas-belcher'), ['charles-belcher']);
+  assert.deepEqual(childrenOf('charles-belcher'), ['thomas-belcher']);
+  assert.equal(anchorOf('charles-belcher'), 33);
+  assert.deepEqual(childrenOf('thomas-belcher'), []);
   assert.deepEqual(childrenOf('peter-gasgarth'), []);
   assert.deepEqual(anchorOf('peter-gasgarth'), 33);
 });

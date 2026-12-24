@@ -1157,17 +1157,18 @@ const PEOPLE = {
   years: "about 1835–1901",
   conf: "high",
   story: [
-    "Jane married three times and then ran hotels in Guernsey. She was a sea captain’s daughter from Liverpool. Her first husband, a Belcher, died and left her with three children. A family history calls him Thomas, but a later wedding notice names him as Charles.",
+    "Jane grew up in Liverpool, the daughter of a sea captain. Her first husband was Thomas Belcher, son of a grocer named Charles. Their three children were Charlotte Pye, Matilda Rood and Charles Frederick. Jane was widowed by 1861.",
     "In 1869 she married Peter Gasgarth and had three more. Peter died in 1873. In 1875 she married John Blackler, and her son William was born the next year.",
     "By 1881 she was keeping the York Hotel in St Peter Port, and calling herself a widow named Gasgarth. Ten years later she was at the Albion Hotel. She died in Guernsey in 1901 and was buried at Foulon Cemetery.",
-    "Much of this comes from one family tree that types out the old records. The original records have not been seen."
+    "In February 1875 Jane witnessed Matilda’s wedding at St Paul’s, Liverpool. The register names Matilda’s late father as Thomas Belcher. That agrees with Jane’s own first marriage and clears up a later notice that called her the widow of Charles."
   ],
   events: [
     ["1835","Born about this year in West Derby, Liverpool."],
-    ["1851","Married Thomas Belcher at Walton."],
+    ["1851","Married Thomas Belcher by licence at St Mary’s, Walton on the Hill, on December 18."],
     ["1861","A widow living at her father’s house in Liverpool."],
     ["1869","Married Peter Gasgarth at Birkenhead."],
     ["1873","Widowed when Peter died."],
+    ["1875","Witnessed her daughter Matilda’s marriage to William Brown on February 5."],
     ["1875","Married John Blackler."],
     ["1881","Kept the York Hotel in St Peter Port, Guernsey."],
     ["1891","Kept the Albion Hotel in St Peter Port."],
@@ -1175,8 +1176,13 @@ const PEOPLE = {
   ],
   next: "The Guernsey census images, to replace the typed copies used here.",
   src: [
-    ["Compiled family tree","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"],
-    ["Liverpool Mercury marriage notices, 1869","http://www.old-merseytimes.co.uk/marriages1869.html"]
+    ["Walton St Mary, marriage 358, December 18, 1851","https://www.lan-opc.org.uk/Liverpool/Walton/stmary/marriages_1846-1854.html#358"],
+    ["Charlotte Pye’s baptism, Walton St Mary, 1854","https://www.lan-opc.org.uk/Liverpool/Walton/stmary/baptisms_1851-1858.html#1757"],
+    ["Matilda Rood’s baptism, Liverpool St Peter, 1856","https://www.lan-opc.org.uk/Liverpool/Liverpool-Central/stpeter/baptisms_1856s.html#611"],
+    ["Matilda’s marriage, Liverpool St Paul, 1875","https://www.lan-opc.org.uk/Liverpool/Liverpool-Central/stpaul/marriages_1866-1878.html#376"],
+    ["Thomas and Jane, compiled family history","https://attagab.co.uk/fam16352.html"],
+    ["Liverpool Mercury, 1869 marriage notices","https://www.old-merseytimes.co.uk/marriages1869.html"],
+    ["Compiled family tree","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"]
   ]
 },
 40: {
@@ -3474,14 +3480,87 @@ const RELATIVES = {
     parents: ["james-telford","margaret-telford"],
     photos: [["Telford-1930","Peterborough Examiner, October 8, 1930, page 16. Margaret’s death notice names her late husband James and her daughter Mrs. E. M. Austin.","doc"]]
   },
+  "charles-belcher": {
+    given: "Charles",
+    last: "Belcher",
+    role: "Father",
+    branch: "thomas-belcher",
+    conf: "high",
+    story: [
+      "Thomas’s marriage entry names his father as Charles Belcher, a grocer. The best clue to the location of his shop comes from Thomas’s two daughters.",
+      "A family history places Charlotte and Matilda Belcher at 4 Wilmore Street in Much Wenlock in 1861. A grocer named Charles Belcher appears on that street in Lord Forester’s 1842 rent roll. His half-year’s rent was £10 and 14 shillings. Two trade directories still list him there in 1851 and 1859.",
+      "A Charles F. Belcher died aged 66 in the Madeley registration district in 1866. Much Wenlock was part of that district. The index alone cannot identify him as the grocer."
+    ],
+    photos: [
+      [
+        "Belcher-rent",
+        "A likely match for Thomas’s father. The Wenlock rent roll lists Charles Belcher, grocer, on Wilmore Street in 1842. These excerpts show the headings and his row in a modern transcription.",
+        "doc"
+      ]
+    ],
+    src: [
+      ["Walton St Mary, marriage 358, December 18, 1851","https://www.lan-opc.org.uk/Liverpool/Walton/stmary/marriages_1846-1854.html#358"],
+      ["Thomas and Jane, compiled family history","https://attagab.co.uk/fam16352.html"],
+      ["Lord Forester’s rent roll, 1842, Wenlock, p. 18","https://broseley.org.uk/miscfiles/1842%20rents.pdf#page=18"],
+      ["Bagshaw’s directory, 1851, Wilmore Street","https://parishmouse.co.uk/england/shropshire/much-wenlock-shropshire-family-history/"],
+      ["Slater’s directory, 1859, p. 61, grocers","https://www.gutenberg.org/files/60729/60729-h/60729-h.htm#page61"],
+      ["Charles F. Belcher, Madeley, 1866, 6a 363","https://www.freebmd.org.uk/cgi/information.pl?r=40731053:8113&d=bmd_1795848739"],
+      ["Much Wenlock in the Madeley registration district","https://ukbmd.org.uk/Reg/districts/madeley.html"]
+    ],
+    next: "Check 4 Wilmore Street in the 1861 census to see how the two girls were related to the head of the household. Look for Thomas in the grocer’s household in 1841 or 1851.",
+    leads: [
+      {
+        conf: "medium",
+        chain: ["Charles Frederick Belcher and Charlotte","Thomas Belcher of Liverpool"],
+        note: "In 1828 a Liverpool grocer named Charles Frederick Belcher and his wife Charlotte had a daughter baptised Charlotte Ann. Thomas and Jane later named two of their children Charlotte Pye and Charles Frederick. The names and occupation suggest this could be his family, but the baptism is for Charlotte Ann. Thomas’s mother and his father’s middle name still need verification.",
+        src: [
+          ["Charlotte Ann, Liverpool St Peter, 1828, entry 906","https://www.lan-opc.org.uk/Liverpool/Liverpool-Central/stpeter/baptisms_1828e.html#908"],
+          [
+            "FreeREG transcription of the same baptism",
+            "https://www.freereg.org.uk/search_records/5ef28868f493fd5c9387e876/charlotte-belcher-baptism-lancashire-liverpool-1828-01-10"
+          ],
+          ["Walton St Mary, marriage 358, December 18, 1851","https://www.lan-opc.org.uk/Liverpool/Walton/stmary/marriages_1846-1854.html#358"],
+          ["Charlotte Pye’s baptism, Walton St Mary, 1854","https://www.lan-opc.org.uk/Liverpool/Walton/stmary/baptisms_1851-1858.html#1757"],
+          ["Charles Frederick Belcher, West Derby, 1858, 8b 303","https://www.freebmd.org.uk/cgi/information.pl?r=27969065:5915&d=bmd_1795848739"],
+          ["Charles F. Belcher, Madeley, 1866, 6a 363","https://www.freebmd.org.uk/cgi/information.pl?r=40731053:8113&d=bmd_1795848739"]
+        ]
+      }
+    ]
+  },
   "thomas-belcher": {
     given: "Thomas",
     last: "Belcher",
     role: "First husband",
     partner: 33,
-    conf: "medium",
-    story: ["A family history names Thomas Belcher as Jane’s first husband and places their wedding at Walton in 1851. A transcription of Jane’s 1869 wedding notice calls her the widow of Charles Belcher. The first marriage register should settle the differing names."],
-    src: [["Jane Rood’s family history","https://www.attagab.co.uk/tng/getperson.php?personID=I366795601&tree=Tony"],["Liverpool Mercury marriage notices, 1869","https://www.old-merseytimes.co.uk/marriages1869.html"]]
+    conf: "high",
+    years: "died before 1861",
+    parents: ["charles-belcher"],
+    story: [
+      "Thomas Belcher married Jane Rood by licence on December 18, 1851, at St Mary’s, Walton on the Hill. The register calls Thomas a gentleman from Liverpool. His father Charles was a grocer. Jane’s father William was a mariner. Catherine Parry and George Evans witnessed the wedding.",
+      "The family lived in Kirkdale when their daughter Charlotte Pye was baptised in 1854. Two years later they gave Bootle as their home. This time the clerk who recorded the baptism of Matilda Rood called Thomas a mariner. Their son Charles Frederick was born in 1858.",
+      "A family history places Jane, by then a widow, and two-year-old Charles Frederick with her father in Liverpool in 1861. Charlotte, six, and Matilda, four, were together in Much Wenlock, Shropshire, on the same street as a grocer named Charles Belcher.",
+      "A notice of Jane’s second marriage calls her the widow of Charles. Her first marriage entry and both daughters’ baptisms name Thomas. So does Matilda’s 1875 marriage entry, which lists her father as deceased. The clerk listed Jane Gasgarth as a witness."
+    ],
+    events: [
+      ["1851","Married Jane Rood on December 18 at Walton on the Hill."],
+      ["1854","Charlotte Pye was baptised on August 3 at the same church."],
+      ["1856","Matilda Rood was born on May 12 and baptised on September 29 at St Peter’s, Liverpool."],
+      ["1858","Charles Frederick’s birth was registered in West Derby in the last quarter of the year."],
+      ["1861","The family history places Jane, now widowed, at 191 West Derby Road on April 7."]
+    ],
+    src: [
+      ["Walton St Mary, marriage 358, December 18, 1851","https://www.lan-opc.org.uk/Liverpool/Walton/stmary/marriages_1846-1854.html#358"],
+      ["Thomas Belcher, West Derby, 1851, vol. 20, p. 1022","https://www.freebmd.org.uk/cgi/information.pl?r=17956349:7162&d=bmd_1795848739"],
+      ["Jane Rood, same page","https://www.freebmd.org.uk/cgi/information.pl?r=18020923:5233&d=bmd_1795848739"],
+      ["Charlotte Pye’s baptism, Walton St Mary, 1854","https://www.lan-opc.org.uk/Liverpool/Walton/stmary/baptisms_1851-1858.html#1757"],
+      ["Matilda Rood’s baptism, Liverpool St Peter, 1856","https://www.lan-opc.org.uk/Liverpool/Liverpool-Central/stpeter/baptisms_1856s.html#611"],
+      ["Charles Frederick Belcher, West Derby, 1858, 8b 303","https://www.freebmd.org.uk/cgi/information.pl?r=27969065:5915&d=bmd_1795848739"],
+      ["Matilda’s marriage, Liverpool St Paul, 1875","https://www.lan-opc.org.uk/Liverpool/Liverpool-Central/stpaul/marriages_1866-1878.html#376"],
+      ["Thomas and Jane, compiled family history","https://attagab.co.uk/fam16352.html"],
+      ["Liverpool Mercury, 1869 marriage notices","https://www.old-merseytimes.co.uk/marriages1869.html"],
+      ["Slater’s directory, 1859, p. 61, grocers","https://www.gutenberg.org/files/60729/60729-h/60729-h.htm#page61"]
+    ],
+    next: "A baptism naming both parents would establish Thomas’s mother and birthplace. The parish entry gives no exact age. No death or burial has yet been matched to the mariner."
   },
   "peter-gasgarth": {
     given: "Peter",
