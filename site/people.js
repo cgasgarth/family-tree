@@ -23,7 +23,11 @@ const PEOPLE = {
   key: "donald-jr",
   line: "gasgarth",
   given: "Donald",
-  last: "Gasgarth Jr."
+  last: "Gasgarth Jr.",
+  story: ["Donald and Valarie Datz married in Palm Beach County, Florida, on October 9, 1999. They are the parents of Connor and Trevor."],
+  src: [
+    ["Florida marriage index, Palm Beach County, October 9, 1999","https://www.ancestry.com/search/collections/8784/records/5597762"]
+  ]
 },
 3: {
   living: true,
@@ -31,7 +35,53 @@ const PEOPLE = {
   line: "datz",
   given: "Valarie",
   last: "Datz",
-  full: "Valarie Datz Gasgarth"
+  full: "Valarie Richelle Datz Gasgarth",
+  face: "A3-1986",
+  conf: "high",
+  story: [
+    "Valarie Richelle Datz was in the class of 1986 at Sprayberry High School in Marietta, Georgia. She grew up in a family of five children. Her sisters were Iris “Tina” Burns and Sabrina “Pepper” Short, and her brothers were Richard Jr. and George “Steve” Datz.",
+    "Valarie spent her first two years at Sprayberry in student government and her last two in DECA. In her senior year the club helped run a haunted house at Cumberland Mall and adopted a family for the holidays.",
+    "Valarie was one of four seniors honored in the school’s Miss Echo pageant. For her entry in the 1986 yearbook she chose Proverbs 10:12, a verse about love overcoming conflict.",
+    "Valarie and Donald Gasgarth married in Palm Beach County, Florida, on October 9, 1999. They have two sons, Connor and Trevor. By 2012, Valarie was living in Roswell, Georgia."
+  ],
+  events: [
+    ["1983","Freshman at Sprayberry High School in Marietta."],
+    ["1986","Senior in the class of 1986. The senior directory gives her full name as Valarie Richelle Datz."],
+    ["1999","Married Donald Gasgarth on October 9 in Palm Beach County."],
+    ["2012","Her mother Joyce died in December."],
+    ["2017","Her father Richard died in August and her brother Steve in October."]
+  ],
+  photos: [
+    ["A3-1983","Freshman year, 1983. The Echo, page 172. The caption spells her name Valerie Datz."],
+    ["A3-1984","Sophomore year, 1984. The Echo, page 98."],
+    ["A3-1985","Junior year, 1985. The Echo, page 116."],
+    ["A3-1986","Valarie R. Datz, senior portrait. Sprayberry High School, The Echo, 1986, page 92."],
+    ["A3-senior-entry","Valarie’s activities, Miss Echo honor and choice of verse. The Echo, 1986, senior directory, page 101.","doc"]
+  ],
+  src: [
+    ["Freshmen, 1983 Echo, p. 172","http://www.sprayberry-echo-project.com/1983/1983echo172.html"],
+    ["Sophomores, 1984 Echo, p. 98","http://www.sprayberry-echo-project.com/1984/1984echo098.html"],
+    ["Juniors, 1985 Echo, p. 116","http://www.sprayberry-echo-project.com/1985/1985echo116.html"],
+    ["Seniors, 1986 Echo, p. 92","http://www.sprayberry-echo-project.com/1986/1986echo092.html"],
+    ["Senior directory, 1986 Echo, p. 101","http://www.sprayberry-echo-project.com/1986/1986echo101.html"],
+    ["Miss Echo, 1986 Echo, p. 20","http://www.sprayberry-echo-project.com/1986/1986echo020.html"],
+    ["DECA, 1986 Echo, p. 223","http://www.sprayberry-echo-project.com/1986/1986echo223.html"],
+    ["Student index, 1986 Echo, p. 231","http://www.sprayberry-echo-project.com/1986/1986echo231.html"],
+    ["Florida marriage index, Palm Beach County, October 9, 1999","https://www.ancestry.com/search/collections/8784/records/5597762"],
+    ["Joyce Datz’s obituary, 2012","https://www.mayeswarddobbins.com/obituaries/Joyce-Houston-Datz?obId=47928860"],
+    ["Richard Datz’s obituary, 2017","https://www.collinsfuneralhome.org/obituaries/richard-datz-sr"],
+    ["George “Steve” Datz’s obituary, 2017","https://www.hartsmort.com/obituaries/george-datz"]
+  ],
+  leads: [
+    {
+      conf: "low",
+      chain: ["Valarie Gasgarth at American Airlines","Valarie Datz Gasgarth"],
+      note: "A public professional profile lists American Airlines under the name Valarie Gasgarth. It gives no maiden name or school that would verify the match.",
+      src: [
+        ["Public professional profile","https://www.linkedin.com/in/valarie-gasgarth-84b160254"]
+      ]
+    }
+  ]
 },
 4: {
   living: true,
@@ -90,6 +140,7 @@ const PEOPLE = {
   story: [
     "When Richard was three, his family rented an apartment on Broome Street in Brooklyn. The census taker wrote his name just below his parents, Vladimir and Mary Datz.",
     "Richard, known as Dick, served in the Marine Corps. He was born in Brooklyn, New York, and later settled in Marietta, Georgia.",
+    "Richard and Joyce had five children, including Valarie. Richard volunteered at a hospice near Kennesaw Mountain and belonged to Kiwanis. He loved swapping stories with customers at The Wine Shop at Parkaire.",
     "Richard and Joyce share a grave site in Georgia National Cemetery. Richard’s obituary names Felicidad Torres-Gomez as his surviving spouse."
   ],
   events: [
@@ -104,7 +155,10 @@ const PEOPLE = {
     ["A6-1","Headstone, Georgia National Cemetery"]
   ],
   src: [
-    ["Datz family, 1940 census, lines 52–54","https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1429/m-t0627-02583-00619.jpg"],
+    [
+      "Datz family, 1940 census, lines 52–54",
+      "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/kings-county/ed/24-1429/m-t0627-02583-00619.jpg"
+    ],
     ["Obituary","https://www.collinsfuneralhome.org/obituaries/richard-datz-sr"],
     ["Find a Grave","https://www.findagrave.com/memorial/182074902"]
   ]
@@ -120,6 +174,7 @@ const PEOPLE = {
   conf: "high",
   story: [
     "Joyce grew up in Cobb County, one of five children. In 1950, when she was 10, her father worked as a car mechanic and her mother kept house. Joyce was the second oldest child at home.",
+    "Joyce worked as a floral designer in Cobb County for decades. She and Richard raised five children, including Valarie, and loved taking cruises together.",
     "She married Richard Datz, who had served in the Marine Corps. They share a grave site in Georgia National Cemetery."
   ],
   events: [
