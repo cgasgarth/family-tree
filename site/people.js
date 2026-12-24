@@ -42,7 +42,7 @@ const PEOPLE = {
   last: "Gasgarth Sr.",
   conf: "high",
   story: [
-    "Don came from Ontario, Canada. His parents were Donald John Gasgarth, a floral salesman in Toronto, and Betty Gasgarth, later known as Bette Buckley.",
+    "Don came from Ontario, Canada. His father, Donald John Gasgarth, sold flowers in Toronto. His mother was born Betty Link and later went by Betty Gasgarth and Bette Buckley.",
     "Don founded Gasgarth Ford in Port Charlotte, Florida. He and Kay Cronin married in Broward County in 1976. William Buckley’s obituary names Don and Kay among his surviving family."
   ],
   src: [
@@ -239,19 +239,19 @@ const PEOPLE = {
 9: {
   key: "bette",
   line: "link",
-  given: "Bette L.",
-  last: "Buckley",
+  given: "Betty",
+  last: "Link",
   years: "1920–2010",
   conf: "high",
   story: [
-    "Betty Gasgarth was the mother of Donald Gasgarth Sr. The National Archives lists Betty Gasgarth as another name for Bette Buckley. The file description gives her birthplace as the United Kingdom and records an entry into the United States through Chicago on November 29, 1953.",
-    "Bette L. Gasgarth married William H. Buckley in Broward County, Florida, in 1971. His obituary names Bette as his wife of 35 years and lists Don and Gary Gasgarth among his sons.",
-    "She was probably the Betty Gasgarth who divorced Donald Gasgarth in Broward County in 1958. An older family memory gives us a clue to her earlier life. It is the name Link.",
-    "A Betty Link whose mother’s surname was Nelson was registered in Hunslet, Leeds, in the quarter that includes Bette’s birthday. Three years old when she sailed to Canada in 1924, Betty was ten when the census taker found her in Toronto with her parents, John and Mary. Her father was a painter.",
-    "In 1945 and 1946 a painter named John Link appeared at Donald Gasgarth’s exact apartment on Jarvis Street. Betty Gasgarth appeared there herself in 1952. That makes the Yorkshire girl a likely match for Bette. We still need a record giving both surnames or confirming her parents."
+    "Betty Link was born in the United Kingdom on August 23, 1920. She and Donald John Gasgarth were the parents of Donald Gasgarth Sr. In later life she was known as Bette L. Buckley.",
+    "The strongest match for Betty’s childhood is a girl from Leeds whose birth was registered in Hunslet in the quarter that includes her birthday. Her mother’s maiden name was Nelson. In 1924, three-year-old Betty sailed for Canada with John Norton Link and Mary Emma Link. By 1931 the family lived on Ann Street in Toronto.",
+    "John was a painter. In 1945 and 1946 a painter named John Link appeared in the Toronto directory at Donald Gasgarth’s apartment on Jarvis Street. In 1952 the directory listed Betty Gasgarth there. It also recorded her job at Dunlop Tires.",
+    "The National Archives identifies Betty Gasgarth and Bette Buckley as the same person. Her file description records a U.S. entry through Chicago on November 29, 1953. She was probably the Betty Gasgarth who divorced Donald Gasgarth in Broward County, Florida, in 1958.",
+    "Bette L. Gasgarth married William H. Buckley in Broward County, Florida, in 1971. His obituary names Bette as his wife of 35 years and lists Don and Gary Gasgarth among his sons."
   ],
   events: [
-    ["1920","Born August 23 in the United Kingdom."],
+    ["1920","Born Betty Link on August 23 in the United Kingdom."],
     ["1924","Possible match. Betty Link sailed with John and Mary from England to Canada aboard the Montcalm."],
     ["1931","Possible match. Betty Link attended public school in Toronto and lived with her parents on Ann Street."],
     ["1952","A Betty Gasgarth worked for Dunlop Tires and lived at the Windsor Apartments in Toronto."],
@@ -261,7 +261,7 @@ const PEOPLE = {
     ["2006","William died."],
     ["2010","Died in Punta Gorda, Florida, on March 25."]
   ],
-  next: "Compare the original immigration file in Kansas City with the Hunslet birth entry. Look for a birth surname, parents, an exact town and the children’s names.",
+  next: "Compare the exact birth date on the Hunslet registration with August 23, 1920. The registration and Bette’s immigration file may also name her parents.",
   photos: [
     ["Link-b1924","Montcalm, April 25, 1924. Betty, age three, was travelling with her parents. Her uncle’s address matches the one on John’s form.","doc"],
     ["Link-1931","Toronto, 1931. On lines 21–23 John N. Link, painter, his wife Mary E. and their daughter Betty, age ten, live at 116 Ann Street.","doc"],
@@ -276,8 +276,8 @@ const PEOPLE = {
   leads: [
     {
       conf: "medium",
-      chain: ["John Norton Link and Mary Emma Nelson","Betty Link of Leeds and Toronto","Bette L. Buckley"],
-      note: "The two adults name one another on their passenger forms. John calls William Link his brother and Betty calls him her uncle at the same Leeds address. In 1931 the census identifies Betty as their daughter. The census arrival years disagree with the ship’s forms. Neither source gives the exact date of Betty’s birth.",
+      chain: ["John Norton Link and Mary Emma Nelson","Betty Link of Hunslet","Betty Link Gasgarth Buckley"],
+      note: "The family confirmed Betty’s maiden name. The English birth index includes a Betty Link in the right quarter. The passenger forms name the same Leeds relative as John’s brother and Betty’s uncle. The Toronto census calls Betty their daughter. None of these entries gives the girl’s exact birthday, so the identification of her parents remains likely.",
       src: [
         ["Betty Link, Hunslet, Sept. 1920, 9b 910","https://www.freebmd.org.uk/cgi/information.pl?r=144509055:5957&d=bmd_1795848739"],
         ["Leeds marriage index, 1915, CE25/H/375","https://www.yorkshirebmd.org.uk/marriagesearch.php"],
@@ -316,7 +316,8 @@ const PEOPLE = {
     ["Betty Link, Hunslet, Sept. 1920, 9b 910","https://www.freebmd.org.uk/cgi/information.pl?r=144509055:5957&d=bmd_1795848739"],
     ["Leeds marriage index, 1915, CE25/H/375","https://www.yorkshirebmd.org.uk/marriagesearch.php"]
   ],
-  familyConfirmation: "The family confirmed that Betty was Don’s mother. Her birth surname is still under investigation."
+  familyConfirmation: "The family confirmed that Betty was Don’s mother and that her maiden name was Link.",
+  full: "Betty Link Gasgarth Buckley"
 },
 10: {
   line: "overman",
@@ -673,7 +674,7 @@ const PEOPLE = {
   open: true,
   conf: "medium",
   story: [
-    "John was the father of Betty Link of Leeds and Toronto. If she grew up to be Bette Buckley, he would be the great-grandfather remembered in the family as “Link.”",
+    "John Norton Link was the father of Betty Link of Leeds and Toronto. He was probably Don’s maternal grandfather. The Hunslet registration could tell us whether his daughter was born on August 23, 1920.",
     "John was 36 when he left England with Mary and Betty. A painter by trade, he planned to do the same work in Canada. He listed $75 and gave his brother William’s address on Almond Street in Leeds. Three-year-old Betty’s form gives the same address for her uncle.",
     "In 1931 the family rented six rooms in a brick house on Ann Street for $30 a month. The census recorded $832 in earnings for John, 30 weeks out of work and a job painting at a dairy. The family had no radio.",
     "A painter and decorator named John N. Link lived on Gledhill Avenue in 1942. The John Link at Donald’s address three years later also painted for a living. The directory leaves out his middle initial, so we cannot be certain they were the same man."
@@ -731,7 +732,7 @@ const PEOPLE = {
   open: true,
   conf: "medium",
   story: [
-    "Mary Emma Link was the mother of Betty Link of Toronto. Her place here depends on that girl being the future Bette Buckley. The marriage index and Betty’s birth index both point to Nelson as Mary’s birth name.",
+    "Mary Emma Nelson was probably Betty Link’s mother and Don’s maternal grandmother. The Hunslet marriage and birth indexes agree on Nelson as the mother’s maiden name. The Canadian census identifies Mary’s daughter as Betty, aged ten in 1931.",
     "Mary gave Leeds as her birthplace when she sailed for Canada in 1924. On the line for her nearest relative back home she wrote that she had a sister, Mrs. Lodge, near Leeds. John and Mary named one another as husband and wife on their forms.",
     "By 1931 Mary was 41 and keeping house on Ann Street in Toronto. Her daughter Betty had spent eight months in public school that year. The census gives earlier arrival years than the passenger forms, which say this was their first trip to Canada."
   ],

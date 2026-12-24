@@ -1,5 +1,9 @@
 # Betty Link of Leeds and Toronto
 
+## What the family confirmed
+
+On December 24, 2026, Connor confirmed that his great-grandmother Betty Gasgarth, later Bette Buckley, was born Betty Link. That resolves the surname question raised in the [earlier search](r13-link.md). The family has not independently identified her parents. The Leeds and Toronto family below is a strong match. Check Hunslet 9b 910 for the exact birthday of August 23, 1920 and compare the parents with the passenger declarations.
+
 ## One family on three cards
 
 The [earlier English and US indexes](r13-link.md) suggested a Yorkshire family. Three consecutive declarations on the same ship now establish a move from Leeds to Ontario. Library and Archives Canada, RG76, C1j, Ocean Arrivals, Form 30A, reel T-15100. The microfilm arranges the cards alphabetically. The numbers written on the forms put the family together.
@@ -16,7 +20,7 @@ All three give Leeds as birthplace, third class on the Montcalm, sailing April 2
 
 [John](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=81822394&ST=SCTB) and [Betty](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=81822396&ST=SCTB) appear with Mary in the [1931 census](https://central.bac-lac.gc.ca/.item?id=e011682994&op=img&app=census1931), RG31, Toronto East Centre 156, ward 3, polling subdivision 67, census subdistrict 34, page 4, lines 21–23, household 32. [Full page](../evidence/r14/Toronto-1931-Link-e011682994.jpg). The address is 116 Ann Street. John N. was a painter, 42, Mary E. was 41 and their daughter Betty was ten. All were born in England. The census gives 1922 for the adults and 1921 for Betty. For the crossing I prefer the three contemporary forms. Their ages differ slightly between sources.
 
-The [1931 Toronto directory](https://archive.org/details/torontocitydirectory1931/page/n931) puts John N. Link at the address. The employer in the directory and the industry in the census differ. Compare [the later Jarvis Street listings](r11-toronto.md). The evidence now places an English-born girl of the right name and age in Toronto, with a father whose name and trade fit the painter in Donald’s apartment. The 1945 and 1946 listings have no middle initial or relationships. The identification of the girl with [Bette Buckley, also Betty Gasgarth](https://catalog.archives.gov/id/699954993), remains **provisional**. There is no inference of paternity from this address.
+The [1931 Toronto directory](https://archive.org/details/torontocitydirectory1931/page/n931) puts John N. Link at the address. The employer in the directory and the industry in the census differ. Compare [the later Jarvis Street listings](r11-toronto.md). The evidence now places an English-born girl of the right name and age in Toronto, with a father whose name and trade fit the painter in Donald’s apartment. The 1945 and 1946 listings have no middle initial or relationships. The [US catalog entry for Bette Buckley](https://catalog.archives.gov/id/699954993) gives the alias Betty Gasgarth, her exact birth date and the United Kingdom as her birthplace. It does not name her parents or give a town.
 
 ## Testing the generations in Yorkshire
 

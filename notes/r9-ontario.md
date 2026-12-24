@@ -1,6 +1,6 @@
 # Donald John Gasgarth and Betty Gasgarth, parents of Donald Sr.
 
-On December 23, 2026, Connor confirmed that Donald John Gasgarth was Grandpa Don’s father and that Betty was his great-grandmother. The tree records both relationships as family-confirmed. The [federal catalog](https://catalog.archives.gov/id/699954993) connects Betty Gasgarth with Bette Buckley. Her identification with [Betty Link of Leeds and Toronto](r14-link.md) remains provisional.
+On December 23, 2026, Connor confirmed that Donald John Gasgarth was Grandpa Don’s father and that Betty was his great-grandmother. The tree records both relationships as family-confirmed. The [federal catalog](https://catalog.archives.gov/id/699954993) connects Betty Gasgarth with Bette Buckley. On December 24, 2026, Connor confirmed that Betty’s maiden name was Link. [The Leeds and Toronto records](r14-link.md) suggest that her parents were John Norton Link and Mary Emma Nelson.
 
 Earlier research notes describe the evidence available before this family confirmation. The directories give addresses and occupations. Donald John’s [federal application](r14-mutual.md) names his own parents. None of those records directly names Donald Sr. as his son.
 

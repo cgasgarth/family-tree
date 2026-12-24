@@ -1,6 +1,6 @@
 const LINES = {
   gasgarth: 'Gasgarth', overman: 'Overman', austin: 'Austin', datz: 'Datz',
-  babul: 'Babul', houston: 'Houston', rich: 'Rich', link: 'Link (provisional)',
+  babul: 'Babul', houston: 'Houston', rich: 'Rich', link: 'Link',
   spouse: 'Other spouses and their families',
 };
 const CONFIDENCE = {
