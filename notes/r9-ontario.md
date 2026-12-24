@@ -1,6 +1,8 @@
-# Don Gasgarth’s likely father
+# Donald John Gasgarth and Betty Gasgarth, parents of Donald Sr.
 
-**Finding.** Donald John Gasgarth (1917–1994) remains the strongest candidate for Don’s father. Connor confirms an Ontario connection. The elder Donald’s reported birthplace was Boston. His childhood and working life in Toronto fit the family account. No record reviewed names the two men as father and son.
+On December 23, 2026, Connor confirmed that Donald John Gasgarth was Grandpa Don’s father and that Betty was his great-grandmother. The tree records both relationships as family-confirmed. The [federal catalog](https://catalog.archives.gov/id/699954993) connects Betty Gasgarth with Bette Buckley. Her identification with [Betty Link of Leeds and Toronto](r14-link.md) remains provisional.
+
+Earlier research notes describe the evidence available before this family confirmation. The directories give addresses and occupations. Donald John’s [federal application](r14-mutual.md) names his own parents. None of those records directly names Donald Sr. as his son.
 
 ## Toronto, Ontario
 
@@ -24,15 +26,15 @@ The [1958 Fort Lauderdale directory](https://www.loc.gov/item/usteledirec06910/)
 
 The [1963 Fort Lauderdale directory](https://www.loc.gov/item/usteledirec06913/) has separate Betty and Donald J. Gasgarth entries in machine text. There is no age or relationship. By then two generations could answer to Donald, and the [1960 Boston register](https://archive.org/details/listofresidents604bost/page/n60) already places a man of the elder Donald’s birth year in Boston. I did not assign the Florida listing to either man.
 
-## The earlier line, conditional on the father-son link
+## Donald John’s parents and earlier generations
 
 - [1920 census, Waltham](https://archive.org/details/14thcensusofpopu719unit/page/n583) — Donald, son of William and Mae, with the two Douglas stepsons. The [earlier Social Security application research](brief-round2.md) gives William R. Gasgarth and Mary Lawler. [Toronto in 1938](https://archive.org/details/torontocitydirectory1938/page/n764) places Donald with Mary, widow of William.
 - [English records and references](r8-england.md) — William Rood Blackler, registered in Southampton in 1876, grew up as William Gasgarth. Jane Rood married John Blackler in 1875. John is the likely father. Her previous husband Peter Gasgarth died in 1873, before William was born.
 - [Jane’s family](https://attagab.co.uk/fam16350.html) — her parents were sea captain William Rood and Matilda Pugh. The [1869 marriage notice](https://www.old-merseytimes.co.uk/marriages1869.html) names William Rood as her father. Its reference to Charles Belcher differs from the compiled tree’s Thomas Belcher, so the first husband’s given name needs checking.
 - [The captain’s proposed parents](https://attagab.co.uk/fam16347.html) were William Henry Rood and Eleanor Lawrence. The same researcher names [Henry and Mary Ann](https://attagab.co.uk/fam16348.html) and one generation earlier [Andrew and Ann](https://attagab.co.uk/fam16349.html). The last two generations remain research leads. Check the Hamble baptism dated 15 August 1790 and then identify Henry’s baptism. The compiled source gives no place or date for the latter.
 
-## Records most likely to resolve the question
+## Records for further documentation
 
-1. If Don was born in Ontario, his [birth certificate with parental information or certified birth registration](https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate) is the best check. The public [Archives of Ontario](https://www.archives.gov.on.ca/topic/birth-marriage-and-death/) birth series ends in 1920. Don can request his own record.
+1. If Don was born in Ontario, his [birth certificate with parental information or certified birth registration](https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate) could document both parents’ names. The public [Archives of Ontario](https://www.archives.gov.on.ca/topic/birth-marriage-and-death/) birth series ends in 1920. Don can request his own record.
 2. [Broward County Clerk, Archives Division](https://www.browardclerk.org/GeneralInformation/RecordsRequest) — look for the divorce petition, final decree and any custody provisions for Donald and Betty Gasgarth, August 1958. The numbers in the Ancestry index are database identifiers, not court case numbers.
 3. [Archives of Ontario](https://www.archives.gov.on.ca/topic/birth-marriage-and-death/) — the archive holds marriages through 1945. The online Ancestry index stops at 1943. The [earlier index search](r8-marriage.md) did not cover 1944–45. A marriage record could identify Betty’s birth name, but would not by itself establish Don’s parentage.

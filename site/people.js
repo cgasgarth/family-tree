@@ -9,7 +9,7 @@ const PEOPLE = {
   last: "Gasgarth",
   story: [
     "The chart spans nine generations, counting you. One of them put a doughnut machine in his shop window and drew such crowds that the police ordered him to stop. Another worked in a Rhode Island iron foundry and was later found drowned in New York’s East River. There is also a mill girl who was spinning cotton at ten, and there are soldiers from both sides of the Civil War.",
-    "Your mother’s Houston and Rich lines and your father’s Overman line are the best documented, while the Gasgarth line is still broken at one link, because the father of Donald Sr. is likely but not confirmed."
+    "Your father, grandfather and great-grandfather all share the name Donald Gasgarth. Your great-grandfather Donald John was born in Boston and sold flowers in Toronto. His son Don came from Ontario and founded Gasgarth Ford in Florida."
   ],
   photos: [
     ["A1-richmond","Connor Gasgarth, University of Richmond ETF Fund profile"]
@@ -42,24 +42,27 @@ const PEOPLE = {
   last: "Gasgarth Sr.",
   conf: "high",
   story: [
-    "Don came from Ontario, Canada, and founded Gasgarth Ford in Port Charlotte, Florida.",
-    "He and Kay Cronin married in Broward County in 1976. His likely father was Donald John Gasgarth, a florist’s salesman in Toronto. William Buckley’s obituary lists Don and Kay Gasgarth among the family he left behind. William’s wife, Bette, had married him under the name Gasgarth. The records have yet to name Don’s father directly."
+    "Don came from Ontario, Canada. His parents were Donald John Gasgarth, a floral salesman in Toronto, and Betty Gasgarth, later known as Bette Buckley.",
+    "Don founded Gasgarth Ford in Port Charlotte, Florida. He and Kay Cronin married in Broward County in 1976. William Buckley’s obituary names Don and Kay among his surviving family."
   ],
-  next: "Don’s Ontario birth registration or a birth certificate with parental information.",
   src: [
     ["Florida marriage index, 1976","https://www.ancestry.com/search/collections/8784/records/7885735"],
     ["Silver Sands, 1963, p. 58","https://archive.org/details/silversands1963juni/page/n61"],
     ["Silver Sands, 1962, p. 116","https://archive.org/details/silversands1962juni/page/n119"],
     ["Silver Sands, 1963, p. 133","https://archive.org/details/silversands1963juni/page/n136"],
     ["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],
-    ["Daily Sun, 2020","https://www.yoursun.com/charlotte/long-time-gasgarth-ford-dealership-sold-employees-to-remain/article_c1fd9fa4-4952-11eb-814b-3fde952e20d4.html"]
+    [
+      "Daily Sun, 2020",
+      "https://www.yoursun.com/charlotte/long-time-gasgarth-ford-dealership-sold-employees-to-remain/article_c1fd9fa4-4952-11eb-814b-3fde952e20d4.html"
+    ]
   ],
   photos: [
     ["A4-ford","Don at his desk in Port Charlotte. Sun file photo, published in 2020"],
     ["A4-1963","Donald Gasgarth, Junior College of Broward County. Silver Sands, 1963, page 58"],
     ["A4-1962","Don kneels at the left with the Gunners. Silver Sands, 1962, page 116"],
     ["A4-1963-team","Donald stands in the middle of the back row with the Bad Guys intramural team. Silver Sands, 1963, page 133"]
-  ]
+  ],
+  familyConfirmation: "The family confirmed that Donald John and Betty Gasgarth were Don’s parents."
 },
 5: {
   living: true,
@@ -143,10 +146,9 @@ const PEOPLE = {
   last: "Gasgarth",
   full: "Donald John Gasgarth",
   years: "1917–1994",
-  open: true,
-  conf: "medium",
+  conf: "high",
   story: [
-    "Donald John Gasgarth is the strongest candidate for Don’s father. His family lived in Ontario for years. Donald himself was born in Boston. In 1920 the census taker found him in Waltham, Massachusetts, with his parents William and Mae and his two older half-brothers. Donald’s own Social Security application names his parents as William R. Gasgarth and Mary Lawler.",
+    "Donald John Gasgarth, father of Donald Gasgarth Sr., was born in Boston and spent much of his working life in Toronto. In 1920 the census taker found him in Waltham, Massachusetts, with his parents William and Mae and his two older half-brothers. Donald’s own Social Security application names his parents as William R. Gasgarth and Mary Lawler.",
     "His father grew up on Guernsey and his mother came from Ireland. His father’s birth was registered in Southampton as William Rood Blackler. The Gasgarth name came from William’s mother Jane, who had used it during an earlier marriage.",
     "By 1938 Donald was a clerk at Concord Floral in Toronto. He and his widowed mother Mary shared a home on Mutual Street. Five years later he was the company’s secretary-treasurer and lived at the Riviera Apartments on Maitland Street.",
     "Toronto’s 1951 directory gives two addresses for Donald. The street guide lists him in apartment 34 at the Windsor Apartments on Jarvis Street. The alphabetical section lists him as a roomer on Petman Avenue. In 1952 the two Gasgarth entries appear together. Donald was still on Petman and Betty, who worked at Dunlop Tires, was in apartment 34.",
@@ -171,7 +173,7 @@ const PEOPLE = {
     ["1994","Died in April. One record says April 15 and his grave memorial says April 7."],
     ["1994","Buried June 21 at St Joseph Cemetery, West Roxbury."]
   ],
-  next: "Don’s Ontario birth registration would be the most direct check. The 1958 divorce petition may also name children.",
+  next: "The 1958 Broward County divorce file could give Donald and Betty’s marriage date and place.",
   photos: [
     ["A16-holiday","Green River news, July 17 and August 2, 1919. The first item mentions three sons and the second names William.","doc"],
     [
@@ -211,18 +213,6 @@ const PEOPLE = {
         ["Donald, 1945, p. 519","https://archive.org/details/torontocitydirectory1945/page/n698"],
         ["John Link, 1945, p. 852","https://archive.org/details/torontocitydirectory1945/page/n1027"]
       ]
-    },
-    {
-      conf: "medium",
-      chain: ["Donald John Gasgarth (1917–1994)","Donald Gasgarth Sr."],
-      note: "The Toronto listings connect Donald and Betty to the same apartment in successive years. The Florida index connects a couple of those names, and the Buckley obituary connects Bette’s household with Don. None of these records names the Toronto salesman as Don’s father.",
-      src: [
-        ["Toronto directory, 1952","https://archive.org/details/torontocitydirectory1952/page/n744"],
-        ["Florida divorce index, 1958","https://www.ancestry.com/search/collections/8837/records/594782"],
-        ["William Buckley’s obituary, 2006","https://obits.nj.com/us/obituaries/southjerseytimes/name/william-buckley-obituary?id=14069481"],
-        ["Ontario birth records","https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate"],
-        ["Broward County court records","https://www.browardclerk.org/GeneralInformation/RecordsRequest"]
-      ]
     }
   ],
   src: [
@@ -241,8 +231,10 @@ const PEOPLE = {
     ["Fort Lauderdale phone book, 1958","https://www.loc.gov/item/usteledirec06910/"],
     ["Florida divorce index, 1958","https://www.ancestry.com/search/collections/8837/records/594782"],
     ["Boston residents, 1960","https://archive.org/details/listofresidents604bost/page/n60"],
-    ["Find a Grave","https://www.findagrave.com/memorial/241297138/donald-gasgarth"]
-  ]
+    ["Find a Grave","https://www.findagrave.com/memorial/241297138/donald-gasgarth"],
+    ["Broward County court records","https://www.browardclerk.org/GeneralInformation/RecordsRequest"]
+  ],
+  familyConfirmation: "The family confirmed that Donald John Gasgarth was the father of Donald Gasgarth Sr."
 },
 9: {
   key: "bette",
@@ -250,9 +242,9 @@ const PEOPLE = {
   given: "Bette L.",
   last: "Buckley",
   years: "1920–2010",
-  conf: "medium",
+  conf: "high",
   story: [
-    "The National Archives lists Bette Buckley under another name, Betty Gasgarth. The file description gives her birthplace as the United Kingdom and records an entry into the United States through Chicago on November 29, 1953.",
+    "Betty Gasgarth was the mother of Donald Gasgarth Sr. The National Archives lists Betty Gasgarth as another name for Bette Buckley. The file description gives her birthplace as the United Kingdom and records an entry into the United States through Chicago on November 29, 1953.",
     "Bette L. Gasgarth married William H. Buckley in Broward County, Florida, in 1971. His obituary names Bette as his wife of 35 years and lists Don and Gary Gasgarth among his sons.",
     "She was probably the Betty Gasgarth who divorced Donald Gasgarth in Broward County in 1958. An older family memory gives us a clue to her earlier life. It is the name Link.",
     "A Betty Link whose mother’s surname was Nelson was registered in Hunslet, Leeds, in the quarter that includes Bette’s birthday. Three years old when she sailed to Canada in 1924, Betty was ten when the census taker found her in Toronto with her parents, John and Mary. Her father was a painter.",
@@ -261,7 +253,7 @@ const PEOPLE = {
   events: [
     ["1920","Born August 23 in the United Kingdom."],
     ["1924","Possible match. Betty Link sailed with John and Mary from England to Canada aboard the Montcalm."],
-    ["1931","Betty Link was in public school in Toronto, living with her parents on Ann Street."],
+    ["1931","Possible match. Betty Link attended public school in Toronto and lived with her parents on Ann Street."],
     ["1952","A Betty Gasgarth worked for Dunlop Tires and lived at the Windsor Apartments in Toronto."],
     ["1953","Entered the United States through Chicago on November 29."],
     ["1958","A divorce index names Betty Gasgarth, probably Bette, and Donald Gasgarth."],
@@ -323,7 +315,8 @@ const PEOPLE = {
     ["The Links at 116 Ann Street, 1931, lines 21–23","https://central.bac-lac.gc.ca/.item?id=e011682994&op=img&app=census1931"],
     ["Betty Link, Hunslet, Sept. 1920, 9b 910","https://www.freebmd.org.uk/cgi/information.pl?r=144509055:5957&d=bmd_1795848739"],
     ["Leeds marriage index, 1915, CE25/H/375","https://www.yorkshirebmd.org.uk/marriagesearch.php"]
-  ]
+  ],
+  familyConfirmation: "The family confirmed that Betty was Don’s mother. Her birth surname is still under investigation."
 },
 10: {
   line: "overman",

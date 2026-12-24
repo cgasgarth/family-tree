@@ -43,7 +43,7 @@ const ancestors = ancestorIds.map(n => {
     status: p.living ? 'living' : p.open ? 'open' : p.conf === 'low' ? 'low_confidence' : 'partial',
     confidence: p.conf ?? 'high', childId: n > 1 ? `A-${n >> 1}` : null,
     parentIds: parentsOf(n).map(recordId),
-    summary: [p.years, ...(p.story ?? []), p.src?.length ? 'Sources: ' + p.src.map(s => s[1]).join(' ') : ''].filter(Boolean).join(' '),
+    summary: [p.years, ...(p.story ?? []), p.familyConfirmation, p.src?.length ? 'Sources: ' + p.src.map(s => s[1]).join(' ') : ''].filter(Boolean).join(' '),
     warmingEvidenceNeeded: p.next ?? '',
   };
 });

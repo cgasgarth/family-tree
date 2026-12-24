@@ -211,8 +211,9 @@ function familyHTML(id) {
   return rows && `<dl class="kin">${rows}</dl>`;
 }
 
-function proofHTML({ conf, next, src }) {
-  const body = (conf ? `<p>${CONFIDENCE[conf]}</p>` : '')
+function proofHTML({ conf, familyConfirmation, next, src }) {
+  const evidence = familyConfirmation ?? CONFIDENCE[conf];
+  const body = (evidence ? `<p>${esc(evidence)}</p>` : '')
     + (next ? `<p><b>Still to find:</b> ${esc(next)}</p>` : '')
     + (src ? `<p><b>Sources:</b> ${sourceLinks(src)}</p>` : '');
   return body && `<div class="proof">${body}</div>`;
