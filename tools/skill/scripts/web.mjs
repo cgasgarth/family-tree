@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Playwright-based web search, page fetch, Find a Grave, and image capture CLI.
- * Uses local Google Chrome via playwright-core in headless mode.
+ * Uses the Chromium that matches playwright-core, in headless mode. Install it with: npx playwright install chromium
  *
  * Root/cache: --root=<dir> | $GENEALOGY_ROOT | process.cwd() -> <root>/.cache
  * Playwright resolution: $PLAYWRIGHT_CORE_PATH | local import("playwright-core") | latest ~/.npm/_npx cache.
@@ -106,7 +106,7 @@ async function withBrowser(fn, { allowImages = false } = {}) {
   try {
     browser = await chromium.launch({
       headless: true,
-      channel: "chrome",
+      channel: "chromium",
       args: ["--headless=new", "--no-sandbox", "--disable-dev-shm-usage"],
     });
     const ctx = await browser.newContext({

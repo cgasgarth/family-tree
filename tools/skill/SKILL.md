@@ -42,7 +42,7 @@ Create a dedicated project directory `<ROOT>` (e.g. `~/Developer/<slug>-genealog
 
 ## Phase 1: Bootstrap & Verify Environment (1–2 min)
 
-1. Confirm `playwright-core` and local Google Chrome are available (used by `scripts/web.mjs`), and check whether `web_search` extensions exist. If using `researcher`, verify its tools are registered; otherwise use `delegate` (which has `bash`, `read`, `write`).
+1. Confirm `playwright-core` and its Chromium are available (used by `scripts/web.mjs`; install with `npx playwright install chromium`), and check whether `web_search` extensions exist. If using `researcher`, verify its tools are registered; otherwise use `delegate` (which has `bash`, `read`, `write`).
 2. Create `<ROOT>/{tickets,comms,nodes,notes,evidence/{portraits,census,vital-records,obituaries-and-clippings,headstones}}`.
 3. Seed `A-1` (proband) plus the user's known starting relatives via `scripts/tk.mjs create`. **Never assume seed clues are error-free** — operators frequently conflate a grandfather with a father or swap grandmothers. Leave uncertain grandparent slots unassigned until Wave 1 verifies them.
 4. Set `GENEALOGY_ROOT=<ROOT>` (or pass `--root=<ROOT>` on every script call).
